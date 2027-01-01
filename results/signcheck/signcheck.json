@@ -1,0 +1,398 @@
+{
+ "revisions": {
+  "prism-ml/Bonsai-4B-unpacked": "b2529e9641629dce5e6be5fa44492bc249f1a58a",
+  "prism-ml/Ternary-Bonsai-4B-unpacked": "4485fae7a00129467b9329b738110d88b2942a1a",
+  "Qwen/Qwen3-4B": "1cfa9a7208912126459214e8b04321603b3df60c",
+  "Qwen/Qwen3-4B-Base": "906bfd4b4dc7f14ee4320094d8b41684abff8539",
+  "Qwen/Qwen3-4B-Instruct-2507": "cdbee75f17c01a7cc42f958dc650907174af0554",
+  "prism-ml/Bonsai-8B-unpacked": "376f381570d6115bc03f82adcfa4af0c7672ae54",
+  "Qwen/Qwen3-8B": "b968826d9c46dd6066d109eabc6255188de91218",
+  "Qwen/Qwen3-8B-Base": "49e3418fbbbca6ecbdf9608b4d22e5a407081db4"
+ },
+ "rows": [
+  {
+   "compressed": "prism-ml/Bonsai-4B-unpacked",
+   "base": "Qwen/Qwen3-4B",
+   "tensor": "model.layers.0.self_attn.q_proj.weight",
+   "agree": 0.6959,
+   "control_shifted": 0.5001,
+   "nonzero_frac": 1.0
+  },
+  {
+   "compressed": "prism-ml/Bonsai-4B-unpacked",
+   "base": "Qwen/Qwen3-4B-Base",
+   "tensor": "model.layers.0.self_attn.q_proj.weight",
+   "agree": 0.6963,
+   "control_shifted": 0.5001,
+   "nonzero_frac": 1.0
+  },
+  {
+   "compressed": "prism-ml/Bonsai-4B-unpacked",
+   "base": "Qwen/Qwen3-4B-Instruct-2507",
+   "tensor": "model.layers.0.self_attn.q_proj.weight",
+   "agree": 0.6992,
+   "control_shifted": 0.5002,
+   "nonzero_frac": 1.0
+  },
+  {
+   "compressed": "prism-ml/Bonsai-4B-unpacked",
+   "base": "Qwen/Qwen3-4B",
+   "tensor": "model.layers.0.mlp.down_proj.weight",
+   "agree": 0.7997,
+   "control_shifted": 0.5002,
+   "nonzero_frac": 1.0
+  },
+  {
+   "compressed": "prism-ml/Bonsai-4B-unpacked",
+   "base": "Qwen/Qwen3-4B-Base",
+   "tensor": "model.layers.0.mlp.down_proj.weight",
+   "agree": 0.8006,
+   "control_shifted": 0.5003,
+   "nonzero_frac": 1.0
+  },
+  {
+   "compressed": "prism-ml/Bonsai-4B-unpacked",
+   "base": "Qwen/Qwen3-4B-Instruct-2507",
+   "tensor": "model.layers.0.mlp.down_proj.weight",
+   "agree": 0.8042,
+   "control_shifted": 0.5002,
+   "nonzero_frac": 1.0
+  },
+  {
+   "compressed": "prism-ml/Bonsai-4B-unpacked",
+   "base": "Qwen/Qwen3-4B",
+   "tensor": "model.layers.17.self_attn.q_proj.weight",
+   "agree": 0.7023,
+   "control_shifted": 0.4996,
+   "nonzero_frac": 1.0
+  },
+  {
+   "compressed": "prism-ml/Bonsai-4B-unpacked",
+   "base": "Qwen/Qwen3-4B-Base",
+   "tensor": "model.layers.17.self_attn.q_proj.weight",
+   "agree": 0.7015,
+   "control_shifted": 0.4997,
+   "nonzero_frac": 1.0
+  },
+  {
+   "compressed": "prism-ml/Bonsai-4B-unpacked",
+   "base": "Qwen/Qwen3-4B-Instruct-2507",
+   "tensor": "model.layers.17.self_attn.q_proj.weight",
+   "agree": 0.7088,
+   "control_shifted": 0.4997,
+   "nonzero_frac": 1.0
+  },
+  {
+   "compressed": "prism-ml/Bonsai-4B-unpacked",
+   "base": "Qwen/Qwen3-4B",
+   "tensor": "model.layers.17.mlp.down_proj.weight",
+   "agree": 0.7589,
+   "control_shifted": 0.5,
+   "nonzero_frac": 1.0
+  },
+  {
+   "compressed": "prism-ml/Bonsai-4B-unpacked",
+   "base": "Qwen/Qwen3-4B-Base",
+   "tensor": "model.layers.17.mlp.down_proj.weight",
+   "agree": 0.7583,
+   "control_shifted": 0.5,
+   "nonzero_frac": 1.0
+  },
+  {
+   "compressed": "prism-ml/Bonsai-4B-unpacked",
+   "base": "Qwen/Qwen3-4B-Instruct-2507",
+   "tensor": "model.layers.17.mlp.down_proj.weight",
+   "agree": 0.7633,
+   "control_shifted": 0.4999,
+   "nonzero_frac": 1.0
+  },
+  {
+   "compressed": "prism-ml/Bonsai-4B-unpacked",
+   "base": "Qwen/Qwen3-4B",
+   "tensor": "model.layers.35.self_attn.q_proj.weight",
+   "agree": 0.6492,
+   "control_shifted": 0.4999,
+   "nonzero_frac": 1.0
+  },
+  {
+   "compressed": "prism-ml/Bonsai-4B-unpacked",
+   "base": "Qwen/Qwen3-4B-Base",
+   "tensor": "model.layers.35.self_attn.q_proj.weight",
+   "agree": 0.649,
+   "control_shifted": 0.4999,
+   "nonzero_frac": 1.0
+  },
+  {
+   "compressed": "prism-ml/Bonsai-4B-unpacked",
+   "base": "Qwen/Qwen3-4B-Instruct-2507",
+   "tensor": "model.layers.35.self_attn.q_proj.weight",
+   "agree": 0.6535,
+   "control_shifted": 0.4999,
+   "nonzero_frac": 1.0
+  },
+  {
+   "compressed": "prism-ml/Bonsai-4B-unpacked",
+   "base": "Qwen/Qwen3-4B",
+   "tensor": "model.layers.35.mlp.down_proj.weight",
+   "agree": 0.7213,
+   "control_shifted": 0.5,
+   "nonzero_frac": 1.0
+  },
+  {
+   "compressed": "prism-ml/Bonsai-4B-unpacked",
+   "base": "Qwen/Qwen3-4B-Base",
+   "tensor": "model.layers.35.mlp.down_proj.weight",
+   "agree": 0.7215,
+   "control_shifted": 0.4999,
+   "nonzero_frac": 1.0
+  },
+  {
+   "compressed": "prism-ml/Bonsai-4B-unpacked",
+   "base": "Qwen/Qwen3-4B-Instruct-2507",
+   "tensor": "model.layers.35.mlp.down_proj.weight",
+   "agree": 0.7253,
+   "control_shifted": 0.5,
+   "nonzero_frac": 1.0
+  },
+  {
+   "compressed": "prism-ml/Ternary-Bonsai-4B-unpacked",
+   "base": "Qwen/Qwen3-4B",
+   "tensor": "model.layers.0.self_attn.q_proj.weight",
+   "agree": 0.8117,
+   "control_shifted": 0.4997,
+   "nonzero_frac": 0.6569
+  },
+  {
+   "compressed": "prism-ml/Ternary-Bonsai-4B-unpacked",
+   "base": "Qwen/Qwen3-4B-Base",
+   "tensor": "model.layers.0.self_attn.q_proj.weight",
+   "agree": 0.8124,
+   "control_shifted": 0.4997,
+   "nonzero_frac": 0.6569
+  },
+  {
+   "compressed": "prism-ml/Ternary-Bonsai-4B-unpacked",
+   "base": "Qwen/Qwen3-4B-Instruct-2507",
+   "tensor": "model.layers.0.self_attn.q_proj.weight",
+   "agree": 0.8166,
+   "control_shifted": 0.4998,
+   "nonzero_frac": 0.6569
+  },
+  {
+   "compressed": "prism-ml/Ternary-Bonsai-4B-unpacked",
+   "base": "Qwen/Qwen3-4B",
+   "tensor": "model.layers.0.mlp.down_proj.weight",
+   "agree": 0.932,
+   "control_shifted": 0.5001,
+   "nonzero_frac": 0.6436
+  },
+  {
+   "compressed": "prism-ml/Ternary-Bonsai-4B-unpacked",
+   "base": "Qwen/Qwen3-4B-Base",
+   "tensor": "model.layers.0.mlp.down_proj.weight",
+   "agree": 0.9332,
+   "control_shifted": 0.5001,
+   "nonzero_frac": 0.6436
+  },
+  {
+   "compressed": "prism-ml/Ternary-Bonsai-4B-unpacked",
+   "base": "Qwen/Qwen3-4B-Instruct-2507",
+   "tensor": "model.layers.0.mlp.down_proj.weight",
+   "agree": 0.9379,
+   "control_shifted": 0.5001,
+   "nonzero_frac": 0.6436
+  },
+  {
+   "compressed": "prism-ml/Ternary-Bonsai-4B-unpacked",
+   "base": "Qwen/Qwen3-4B",
+   "tensor": "model.layers.17.self_attn.q_proj.weight",
+   "agree": 0.8121,
+   "control_shifted": 0.4999,
+   "nonzero_frac": 0.629
+  },
+  {
+   "compressed": "prism-ml/Ternary-Bonsai-4B-unpacked",
+   "base": "Qwen/Qwen3-4B-Base",
+   "tensor": "model.layers.17.self_attn.q_proj.weight",
+   "agree": 0.8109,
+   "control_shifted": 0.4999,
+   "nonzero_frac": 0.629
+  },
+  {
+   "compressed": "prism-ml/Ternary-Bonsai-4B-unpacked",
+   "base": "Qwen/Qwen3-4B-Instruct-2507",
+   "tensor": "model.layers.17.self_attn.q_proj.weight",
+   "agree": 0.8224,
+   "control_shifted": 0.4999,
+   "nonzero_frac": 0.629
+  },
+  {
+   "compressed": "prism-ml/Ternary-Bonsai-4B-unpacked",
+   "base": "Qwen/Qwen3-4B",
+   "tensor": "model.layers.17.mlp.down_proj.weight",
+   "agree": 0.9065,
+   "control_shifted": 0.5,
+   "nonzero_frac": 0.6102
+  },
+  {
+   "compressed": "prism-ml/Ternary-Bonsai-4B-unpacked",
+   "base": "Qwen/Qwen3-4B-Base",
+   "tensor": "model.layers.17.mlp.down_proj.weight",
+   "agree": 0.9057,
+   "control_shifted": 0.4999,
+   "nonzero_frac": 0.6102
+  },
+  {
+   "compressed": "prism-ml/Ternary-Bonsai-4B-unpacked",
+   "base": "Qwen/Qwen3-4B-Instruct-2507",
+   "tensor": "model.layers.17.mlp.down_proj.weight",
+   "agree": 0.9142,
+   "control_shifted": 0.4998,
+   "nonzero_frac": 0.6102
+  },
+  {
+   "compressed": "prism-ml/Ternary-Bonsai-4B-unpacked",
+   "base": "Qwen/Qwen3-4B",
+   "tensor": "model.layers.35.self_attn.q_proj.weight",
+   "agree": 0.7442,
+   "control_shifted": 0.5002,
+   "nonzero_frac": 0.6411
+  },
+  {
+   "compressed": "prism-ml/Ternary-Bonsai-4B-unpacked",
+   "base": "Qwen/Qwen3-4B-Base",
+   "tensor": "model.layers.35.self_attn.q_proj.weight",
+   "agree": 0.7443,
+   "control_shifted": 0.5002,
+   "nonzero_frac": 0.6411
+  },
+  {
+   "compressed": "prism-ml/Ternary-Bonsai-4B-unpacked",
+   "base": "Qwen/Qwen3-4B-Instruct-2507",
+   "tensor": "model.layers.35.self_attn.q_proj.weight",
+   "agree": 0.7518,
+   "control_shifted": 0.5003,
+   "nonzero_frac": 0.6411
+  },
+  {
+   "compressed": "prism-ml/Ternary-Bonsai-4B-unpacked",
+   "base": "Qwen/Qwen3-4B",
+   "tensor": "model.layers.35.mlp.down_proj.weight",
+   "agree": 0.8811,
+   "control_shifted": 0.5,
+   "nonzero_frac": 0.6106
+  },
+  {
+   "compressed": "prism-ml/Ternary-Bonsai-4B-unpacked",
+   "base": "Qwen/Qwen3-4B-Base",
+   "tensor": "model.layers.35.mlp.down_proj.weight",
+   "agree": 0.8815,
+   "control_shifted": 0.5,
+   "nonzero_frac": 0.6106
+  },
+  {
+   "compressed": "prism-ml/Ternary-Bonsai-4B-unpacked",
+   "base": "Qwen/Qwen3-4B-Instruct-2507",
+   "tensor": "model.layers.35.mlp.down_proj.weight",
+   "agree": 0.8876,
+   "control_shifted": 0.5001,
+   "nonzero_frac": 0.6106
+  },
+  {
+   "compressed": "prism-ml/Bonsai-8B-unpacked",
+   "base": "Qwen/Qwen3-8B",
+   "tensor": "model.layers.0.self_attn.q_proj.weight",
+   "agree": 0.7517,
+   "control_shifted": 0.4999,
+   "nonzero_frac": 1.0
+  },
+  {
+   "compressed": "prism-ml/Bonsai-8B-unpacked",
+   "base": "Qwen/Qwen3-8B-Base",
+   "tensor": "model.layers.0.self_attn.q_proj.weight",
+   "agree": 0.7516,
+   "control_shifted": 0.5,
+   "nonzero_frac": 1.0
+  },
+  {
+   "compressed": "prism-ml/Bonsai-8B-unpacked",
+   "base": "Qwen/Qwen3-8B",
+   "tensor": "model.layers.0.mlp.down_proj.weight",
+   "agree": 0.8291,
+   "control_shifted": 0.4999,
+   "nonzero_frac": 1.0
+  },
+  {
+   "compressed": "prism-ml/Bonsai-8B-unpacked",
+   "base": "Qwen/Qwen3-8B-Base",
+   "tensor": "model.layers.0.mlp.down_proj.weight",
+   "agree": 0.8284,
+   "control_shifted": 0.4999,
+   "nonzero_frac": 1.0
+  },
+  {
+   "compressed": "prism-ml/Bonsai-8B-unpacked",
+   "base": "Qwen/Qwen3-8B",
+   "tensor": "model.layers.17.self_attn.q_proj.weight",
+   "agree": 0.7257,
+   "control_shifted": 0.5,
+   "nonzero_frac": 1.0
+  },
+  {
+   "compressed": "prism-ml/Bonsai-8B-unpacked",
+   "base": "Qwen/Qwen3-8B-Base",
+   "tensor": "model.layers.17.self_attn.q_proj.weight",
+   "agree": 0.7244,
+   "control_shifted": 0.5001,
+   "nonzero_frac": 1.0
+  },
+  {
+   "compressed": "prism-ml/Bonsai-8B-unpacked",
+   "base": "Qwen/Qwen3-8B",
+   "tensor": "model.layers.17.mlp.down_proj.weight",
+   "agree": 0.7727,
+   "control_shifted": 0.5001,
+   "nonzero_frac": 1.0
+  },
+  {
+   "compressed": "prism-ml/Bonsai-8B-unpacked",
+   "base": "Qwen/Qwen3-8B-Base",
+   "tensor": "model.layers.17.mlp.down_proj.weight",
+   "agree": 0.7715,
+   "control_shifted": 0.5001,
+   "nonzero_frac": 1.0
+  },
+  {
+   "compressed": "prism-ml/Bonsai-8B-unpacked",
+   "base": "Qwen/Qwen3-8B",
+   "tensor": "model.layers.35.self_attn.q_proj.weight",
+   "agree": 0.7262,
+   "control_shifted": 0.5,
+   "nonzero_frac": 1.0
+  },
+  {
+   "compressed": "prism-ml/Bonsai-8B-unpacked",
+   "base": "Qwen/Qwen3-8B-Base",
+   "tensor": "model.layers.35.self_attn.q_proj.weight",
+   "agree": 0.7247,
+   "control_shifted": 0.5,
+   "nonzero_frac": 1.0
+  },
+  {
+   "compressed": "prism-ml/Bonsai-8B-unpacked",
+   "base": "Qwen/Qwen3-8B",
+   "tensor": "model.layers.35.mlp.down_proj.weight",
+   "agree": 0.8113,
+   "control_shifted": 0.5,
+   "nonzero_frac": 1.0
+  },
+  {
+   "compressed": "prism-ml/Bonsai-8B-unpacked",
+   "base": "Qwen/Qwen3-8B-Base",
+   "tensor": "model.layers.35.mlp.down_proj.weight",
+   "agree": 0.8097,
+   "control_shifted": 0.5,
+   "nonzero_frac": 1.0
+  }
+ ]
+}

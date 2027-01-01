@@ -1,0 +1,1 @@
+{"g4": {"torch.float16": {"az": -2.557315826434703e-05, "en": -8.81406784056793e-05}}, "seconds": {"dev_az": 98, "dev_en": 50, "train": 3006}, "dtype": "torch.float16"}

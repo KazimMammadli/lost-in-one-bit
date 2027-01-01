@@ -1,0 +1,57 @@
+{
+ "run": "B",
+ "smoke": true,
+ "rank": 8,
+ "alpha": 16,
+ "lr": 0.0002,
+ "sequences_per_step": 2,
+ "micro_batch": 2,
+ "g4": {
+  "torch.float32": {
+   "az": -4.756650924697681e-05,
+   "en": 1.2058639526468795e-05
+  }
+ },
+ "steps": [
+  {
+   "step": 1,
+   "loss": 1.977372169494629,
+   "grad_norm": 5.826651096343994,
+   "lr": 6.666666666666667e-06,
+   "seconds": 60
+  },
+  {
+   "step": 2,
+   "loss": 1.9209821224212646,
+   "grad_norm": 5.497987747192383,
+   "lr": 1.3333333333333333e-05,
+   "seconds": 119
+  },
+  {
+   "step": 3,
+   "loss": 1.8147907257080078,
+   "grad_norm": 5.027856826782227,
+   "lr": 2e-05,
+   "seconds": 177
+  },
+  {
+   "step": 4,
+   "loss": 1.6635662317276,
+   "grad_norm": 4.837174892425537,
+   "lr": 2.6666666666666667e-05,
+   "seconds": 236
+  }
+ ],
+ "dev": [
+  {
+   "step": 4,
+   "dev_az": 1.8030881881713867,
+   "dev_az_sequences": 1,
+   "dev_en": 0.29098179936408997,
+   "dev_en_sequences": 1
+  }
+ ],
+ "dtype": "torch.float32",
+ "trainable": 15237120,
+ "peak_gpu_gib": null
+}

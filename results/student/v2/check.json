@@ -1,0 +1,2749 @@
+{
+ "text_sha256": {
+  "az": "90edee8c16867fbbf777687c4c59a6008aea7af0945bd331843ee69073f749a5",
+  "en": "389e8f5796c66db4f646dfad33e1ec622d74767af5ef112b42a1f2cd814df3cc"
+ },
+ "code_sha256": {
+  "student.py": "95931bd7e8a02264e2d64506c39712a2aa6b0d1654f1db43055633f9f14f5fb4",
+  "swap.py": "b93f00fe5e9e1a6c5501f5369e18d19a0d6e8f1e867fcc847990b1ea8f0d8b8c"
+ },
+ "g1": [
+  {
+   "name": "model.embed_tokens.weight",
+   "ternary": true,
+   "cos": 1.1331944465637207,
+   "cos_control": -0.0018409992335364223
+  },
+  {
+   "name": "model.layers.1.mlp.down_proj.weight",
+   "ternary": true,
+   "cos": 0.8259202241897583,
+   "cos_control": 5.183159373700619e-05
+  },
+  {
+   "name": "model.layers.1.mlp.gate_proj.weight",
+   "ternary": true,
+   "cos": 0.829048216342926,
+   "cos_control": -0.0006961853359825909
+  },
+  {
+   "name": "model.layers.1.mlp.up_proj.weight",
+   "ternary": true,
+   "cos": 0.81182461977005,
+   "cos_control": -0.00011964844452450052
+  },
+  {
+   "name": "model.layers.10.mlp.down_proj.weight",
+   "ternary": true,
+   "cos": 0.8269443511962891,
+   "cos_control": -0.0005589453503489494
+  },
+  {
+   "name": "model.layers.10.mlp.gate_proj.weight",
+   "ternary": true,
+   "cos": 0.8308209776878357,
+   "cos_control": -6.034223406459205e-05
+  },
+  {
+   "name": "model.layers.10.mlp.up_proj.weight",
+   "ternary": true,
+   "cos": 0.8223496675491333,
+   "cos_control": 0.00014861440286040306
+  },
+  {
+   "name": "model.layers.11.mlp.down_proj.weight",
+   "ternary": true,
+   "cos": 0.827226459980011,
+   "cos_control": 0.00012349517783150077
+  },
+  {
+   "name": "model.layers.11.mlp.gate_proj.weight",
+   "ternary": true,
+   "cos": 0.8292162418365479,
+   "cos_control": -0.0002797485503833741
+  },
+  {
+   "name": "model.layers.11.mlp.up_proj.weight",
+   "ternary": true,
+   "cos": 0.8227765560150146,
+   "cos_control": 4.796207940671593e-05
+  },
+  {
+   "name": "model.layers.12.mlp.down_proj.weight",
+   "ternary": true,
+   "cos": 0.8270057439804077,
+   "cos_control": -0.00017722370103001595
+  },
+  {
+   "name": "model.layers.12.mlp.gate_proj.weight",
+   "ternary": true,
+   "cos": 0.8280255198478699,
+   "cos_control": -0.0003434393438510597
+  },
+  {
+   "name": "model.layers.12.mlp.up_proj.weight",
+   "ternary": true,
+   "cos": 0.8230915069580078,
+   "cos_control": 0.00020032183965668082
+  },
+  {
+   "name": "model.layers.13.mlp.down_proj.weight",
+   "ternary": true,
+   "cos": 0.8260685205459595,
+   "cos_control": -0.00017307772941421717
+  },
+  {
+   "name": "model.layers.13.mlp.gate_proj.weight",
+   "ternary": true,
+   "cos": 0.8284733295440674,
+   "cos_control": -0.000389604625524953
+  },
+  {
+   "name": "model.layers.13.mlp.up_proj.weight",
+   "ternary": true,
+   "cos": 0.8233629465103149,
+   "cos_control": -0.00025721272686496377
+  },
+  {
+   "name": "model.layers.14.mlp.down_proj.weight",
+   "ternary": true,
+   "cos": 0.8251925706863403,
+   "cos_control": 0.0001273604721063748
+  },
+  {
+   "name": "model.layers.14.mlp.gate_proj.weight",
+   "ternary": true,
+   "cos": 0.8267545700073242,
+   "cos_control": -0.00044862672802992165
+  },
+  {
+   "name": "model.layers.14.mlp.up_proj.weight",
+   "ternary": true,
+   "cos": 0.8243812322616577,
+   "cos_control": -0.00011354424350429326
+  },
+  {
+   "name": "model.layers.15.mlp.down_proj.weight",
+   "ternary": true,
+   "cos": 0.8253399133682251,
+   "cos_control": 0.00022368351346813142
+  },
+  {
+   "name": "model.layers.15.mlp.gate_proj.weight",
+   "ternary": true,
+   "cos": 0.8265291452407837,
+   "cos_control": 0.0002237503504147753
+  },
+  {
+   "name": "model.layers.15.mlp.up_proj.weight",
+   "ternary": true,
+   "cos": 0.8250909447669983,
+   "cos_control": 0.00016165216220542789
+  },
+  {
+   "name": "model.layers.16.mlp.down_proj.weight",
+   "ternary": true,
+   "cos": 0.8257007002830505,
+   "cos_control": -0.0001898647751659155
+  },
+  {
+   "name": "model.layers.16.mlp.gate_proj.weight",
+   "ternary": true,
+   "cos": 0.8273740410804749,
+   "cos_control": -0.000168583748745732
+  },
+  {
+   "name": "model.layers.16.mlp.up_proj.weight",
+   "ternary": true,
+   "cos": 0.8252116441726685,
+   "cos_control": 0.00017192795348819345
+  },
+  {
+   "name": "model.layers.17.mlp.down_proj.weight",
+   "ternary": true,
+   "cos": 0.8258543014526367,
+   "cos_control": 7.285403262358159e-05
+  },
+  {
+   "name": "model.layers.17.mlp.gate_proj.weight",
+   "ternary": true,
+   "cos": 0.8251591324806213,
+   "cos_control": 4.559785520541482e-05
+  },
+  {
+   "name": "model.layers.17.mlp.up_proj.weight",
+   "ternary": true,
+   "cos": 0.8250302076339722,
+   "cos_control": 0.00021631586423609406
+  },
+  {
+   "name": "model.layers.18.mlp.down_proj.weight",
+   "ternary": true,
+   "cos": 0.8261163234710693,
+   "cos_control": -0.0001929473946802318
+  },
+  {
+   "name": "model.layers.18.mlp.gate_proj.weight",
+   "ternary": true,
+   "cos": 0.828606367111206,
+   "cos_control": 0.00018702427041716874
+  },
+  {
+   "name": "model.layers.18.mlp.up_proj.weight",
+   "ternary": true,
+   "cos": 0.8229081034660339,
+   "cos_control": -5.852326285094023e-05
+  },
+  {
+   "name": "model.layers.19.mlp.down_proj.weight",
+   "ternary": true,
+   "cos": 0.8293752074241638,
+   "cos_control": 0.00020175000827293843
+  },
+  {
+   "name": "model.layers.19.mlp.gate_proj.weight",
+   "ternary": true,
+   "cos": 0.8279287815093994,
+   "cos_control": 0.000989909516647458
+  },
+  {
+   "name": "model.layers.19.mlp.up_proj.weight",
+   "ternary": true,
+   "cos": 0.8236070275306702,
+   "cos_control": -6.158007454359904e-05
+  },
+  {
+   "name": "model.layers.2.mlp.down_proj.weight",
+   "ternary": true,
+   "cos": 0.8288565278053284,
+   "cos_control": 3.543986167642288e-05
+  },
+  {
+   "name": "model.layers.2.mlp.gate_proj.weight",
+   "ternary": true,
+   "cos": 0.8354716300964355,
+   "cos_control": -0.001093542668968439
+  },
+  {
+   "name": "model.layers.2.mlp.up_proj.weight",
+   "ternary": true,
+   "cos": 0.8072202801704407,
+   "cos_control": -2.43074227910256e-05
+  },
+  {
+   "name": "model.layers.20.mlp.down_proj.weight",
+   "ternary": true,
+   "cos": 0.8263549208641052,
+   "cos_control": -0.0001436709426343441
+  },
+  {
+   "name": "model.layers.20.mlp.gate_proj.weight",
+   "ternary": true,
+   "cos": 0.8367990255355835,
+   "cos_control": 0.0003147803363390267
+  },
+  {
+   "name": "model.layers.20.mlp.up_proj.weight",
+   "ternary": true,
+   "cos": 0.8179808259010315,
+   "cos_control": 8.570268619223498e-06
+  },
+  {
+   "name": "model.layers.21.mlp.down_proj.weight",
+   "ternary": true,
+   "cos": 0.8243293762207031,
+   "cos_control": 0.0001790261740097776
+  },
+  {
+   "name": "model.layers.21.mlp.gate_proj.weight",
+   "ternary": true,
+   "cos": 0.8387908935546875,
+   "cos_control": -0.00013650499749928713
+  },
+  {
+   "name": "model.layers.21.mlp.up_proj.weight",
+   "ternary": true,
+   "cos": 0.8171879649162292,
+   "cos_control": -0.00011953362263739109
+  },
+  {
+   "name": "model.layers.22.mlp.down_proj.weight",
+   "ternary": true,
+   "cos": 0.8279756307601929,
+   "cos_control": -0.00028424954507499933
+  },
+  {
+   "name": "model.layers.22.mlp.gate_proj.weight",
+   "ternary": true,
+   "cos": 0.8451562523841858,
+   "cos_control": 0.00010391515388619155
+  },
+  {
+   "name": "model.layers.22.mlp.up_proj.weight",
+   "ternary": true,
+   "cos": 0.8180628418922424,
+   "cos_control": -0.000268275267444551
+  },
+  {
+   "name": "model.layers.23.mlp.down_proj.weight",
+   "ternary": true,
+   "cos": 0.8274390697479248,
+   "cos_control": 0.0002968612243421376
+  },
+  {
+   "name": "model.layers.23.mlp.gate_proj.weight",
+   "ternary": true,
+   "cos": 0.8412653207778931,
+   "cos_control": 1.8701113731367514e-05
+  },
+  {
+   "name": "model.layers.23.mlp.up_proj.weight",
+   "ternary": true,
+   "cos": 0.8160143494606018,
+   "cos_control": 0.00020112315542064607
+  },
+  {
+   "name": "model.layers.24.mlp.down_proj.weight",
+   "ternary": true,
+   "cos": 0.8241845369338989,
+   "cos_control": 1.7429052604711615e-05
+  },
+  {
+   "name": "model.layers.24.mlp.gate_proj.weight",
+   "ternary": true,
+   "cos": 0.8436657786369324,
+   "cos_control": -4.801888280780986e-05
+  },
+  {
+   "name": "model.layers.24.mlp.up_proj.weight",
+   "ternary": true,
+   "cos": 0.8114722371101379,
+   "cos_control": -0.00014136642857920378
+  },
+  {
+   "name": "model.layers.25.mlp.down_proj.weight",
+   "ternary": true,
+   "cos": 0.8227566480636597,
+   "cos_control": 0.000193659114302136
+  },
+  {
+   "name": "model.layers.25.mlp.gate_proj.weight",
+   "ternary": true,
+   "cos": 0.8463352918624878,
+   "cos_control": -0.0006471783271990716
+  },
+  {
+   "name": "model.layers.25.mlp.up_proj.weight",
+   "ternary": true,
+   "cos": 0.8098300695419312,
+   "cos_control": 0.0003286596038378775
+  },
+  {
+   "name": "model.layers.26.mlp.down_proj.weight",
+   "ternary": true,
+   "cos": 0.8235618472099304,
+   "cos_control": -0.0003089680103585124
+  },
+  {
+   "name": "model.layers.29.mlp.down_proj.weight",
+   "ternary": true,
+   "cos": 0.8229774236679077,
+   "cos_control": -5.002866600989364e-05
+  },
+  {
+   "name": "model.layers.3.mlp.down_proj.weight",
+   "ternary": true,
+   "cos": 0.8266829252243042,
+   "cos_control": 4.6617806219728664e-05
+  },
+  {
+   "name": "model.layers.3.mlp.gate_proj.weight",
+   "ternary": true,
+   "cos": 0.8312774300575256,
+   "cos_control": -0.0005267186206765473
+  },
+  {
+   "name": "model.layers.3.mlp.up_proj.weight",
+   "ternary": true,
+   "cos": 0.8146815896034241,
+   "cos_control": -3.0802853871136904e-05
+  },
+  {
+   "name": "model.layers.30.mlp.down_proj.weight",
+   "ternary": true,
+   "cos": 0.82682204246521,
+   "cos_control": -9.693142055766657e-05
+  },
+  {
+   "name": "model.layers.30.mlp.gate_proj.weight",
+   "ternary": true,
+   "cos": 0.8494976162910461,
+   "cos_control": -0.0006558129098266363
+  },
+  {
+   "name": "model.layers.30.mlp.up_proj.weight",
+   "ternary": true,
+   "cos": 0.8219509124755859,
+   "cos_control": -0.000464010750874877
+  },
+  {
+   "name": "model.layers.31.mlp.down_proj.weight",
+   "ternary": true,
+   "cos": 0.8477010726928711,
+   "cos_control": 0.0003552304406184703
+  },
+  {
+   "name": "model.layers.31.mlp.gate_proj.weight",
+   "ternary": true,
+   "cos": 0.8607556223869324,
+   "cos_control": -0.0007703136652708054
+  },
+  {
+   "name": "model.layers.31.mlp.up_proj.weight",
+   "ternary": true,
+   "cos": 0.8414000272750854,
+   "cos_control": 0.00011219310545129701
+  },
+  {
+   "name": "model.layers.4.mlp.down_proj.weight",
+   "ternary": true,
+   "cos": 0.8247888088226318,
+   "cos_control": 0.00015906928456388414
+  },
+  {
+   "name": "model.layers.4.mlp.gate_proj.weight",
+   "ternary": true,
+   "cos": 0.8324893712997437,
+   "cos_control": -0.00018583096971269697
+  },
+  {
+   "name": "model.layers.4.mlp.up_proj.weight",
+   "ternary": true,
+   "cos": 0.816321074962616,
+   "cos_control": 0.0003898878348991275
+  },
+  {
+   "name": "model.layers.5.mlp.down_proj.weight",
+   "ternary": true,
+   "cos": 0.8269015550613403,
+   "cos_control": -0.0003978428430855274
+  },
+  {
+   "name": "model.layers.5.mlp.gate_proj.weight",
+   "ternary": true,
+   "cos": 0.8384416103363037,
+   "cos_control": -0.00016567444254178554
+  },
+  {
+   "name": "model.layers.5.mlp.up_proj.weight",
+   "ternary": true,
+   "cos": 0.8167641758918762,
+   "cos_control": 8.964852895587683e-05
+  },
+  {
+   "name": "model.layers.6.mlp.down_proj.weight",
+   "ternary": true,
+   "cos": 0.8272388577461243,
+   "cos_control": 5.073317515780218e-05
+  },
+  {
+   "name": "model.layers.6.mlp.gate_proj.weight",
+   "ternary": true,
+   "cos": 0.8426110148429871,
+   "cos_control": -0.00025493063731119037
+  },
+  {
+   "name": "model.layers.6.mlp.up_proj.weight",
+   "ternary": true,
+   "cos": 0.8156375288963318,
+   "cos_control": -5.1741320930887014e-05
+  },
+  {
+   "name": "model.layers.7.mlp.down_proj.weight",
+   "ternary": true,
+   "cos": 0.8283403515815735,
+   "cos_control": -4.325203553889878e-05
+  },
+  {
+   "name": "model.layers.7.mlp.gate_proj.weight",
+   "ternary": true,
+   "cos": 0.8453338146209717,
+   "cos_control": -0.0002272665296914056
+  },
+  {
+   "name": "model.layers.7.mlp.up_proj.weight",
+   "ternary": true,
+   "cos": 0.814330518245697,
+   "cos_control": 6.089695307309739e-05
+  },
+  {
+   "name": "model.layers.8.mlp.down_proj.weight",
+   "ternary": true,
+   "cos": 0.8288350701332092,
+   "cos_control": 0.00022948878176975995
+  },
+  {
+   "name": "model.layers.8.mlp.gate_proj.weight",
+   "ternary": true,
+   "cos": 0.8405360579490662,
+   "cos_control": -0.00018694082973524928
+  },
+  {
+   "name": "model.layers.8.mlp.up_proj.weight",
+   "ternary": true,
+   "cos": 0.8167056441307068,
+   "cos_control": -0.0004116440250072628
+  },
+  {
+   "name": "model.layers.9.mlp.down_proj.weight",
+   "ternary": true,
+   "cos": 0.8275412917137146,
+   "cos_control": 0.000144296427606605
+  },
+  {
+   "name": "model.layers.9.mlp.gate_proj.weight",
+   "ternary": true,
+   "cos": 0.8350240588188171,
+   "cos_control": -0.0003040391602553427
+  },
+  {
+   "name": "model.layers.9.mlp.up_proj.weight",
+   "ternary": true,
+   "cos": 0.8194808959960938,
+   "cos_control": -6.69082292006351e-05
+  },
+  {
+   "name": "model.layers.0.input_layernorm.weight",
+   "ternary": false,
+   "cos": 0.9954978823661804,
+   "cos_control": 0.7299238443374634
+  },
+  {
+   "name": "model.layers.0.linear_attn.A_log",
+   "ternary": false,
+   "cos": 0.9999905824661255,
+   "cos_control": 0.9587517380714417
+  },
+  {
+   "name": "model.layers.0.linear_attn.conv1d.weight",
+   "ternary": false,
+   "cos": 0.9956405758857727,
+   "cos_control": 0.1659272164106369
+  },
+  {
+   "name": "model.layers.0.linear_attn.dt_bias",
+   "ternary": false,
+   "cos": 0.9999998211860657,
+   "cos_control": -0.02568875253200531
+  },
+  {
+   "name": "model.layers.0.linear_attn.in_proj_a.weight",
+   "ternary": false,
+   "cos": 0.986967921257019,
+   "cos_control": -0.009934806264936924
+  },
+  {
+   "name": "model.layers.0.linear_attn.in_proj_b.weight",
+   "ternary": false,
+   "cos": 0.9146742224693298,
+   "cos_control": -0.010532697662711143
+  },
+  {
+   "name": "model.layers.0.linear_attn.in_proj_qkv.weight",
+   "ternary": true,
+   "cos": 0.8549864888191223,
+   "cos_control": -0.002561408095061779
+  },
+  {
+   "name": "model.layers.0.linear_attn.in_proj_z.weight",
+   "ternary": true,
+   "cos": 0.857348620891571,
+   "cos_control": -0.0019816975109279156
+  },
+  {
+   "name": "model.layers.0.linear_attn.norm.weight",
+   "ternary": false,
+   "cos": 0.9993401765823364,
+   "cos_control": 0.9889612197875977
+  },
+  {
+   "name": "model.layers.0.linear_attn.out_proj.weight",
+   "ternary": true,
+   "cos": 0.8640141487121582,
+   "cos_control": 0.00666050473228097
+  },
+  {
+   "name": "model.layers.0.mlp.down_proj.weight",
+   "ternary": true,
+   "cos": 0.825308084487915,
+   "cos_control": -0.00010134890180779621
+  },
+  {
+   "name": "model.layers.0.mlp.gate_proj.weight",
+   "ternary": true,
+   "cos": 0.8229441046714783,
+   "cos_control": -0.0006874740938656032
+  },
+  {
+   "name": "model.layers.0.mlp.up_proj.weight",
+   "ternary": true,
+   "cos": 0.8058270215988159,
+   "cos_control": -0.0003153646248392761
+  },
+  {
+   "name": "model.layers.0.post_attention_layernorm.weight",
+   "ternary": false,
+   "cos": 0.9941851496696472,
+   "cos_control": 0.5005902051925659
+  },
+  {
+   "name": "model.layers.1.input_layernorm.weight",
+   "ternary": false,
+   "cos": 0.9979937672615051,
+   "cos_control": 0.9024931192398071
+  },
+  {
+   "name": "model.layers.1.linear_attn.A_log",
+   "ternary": false,
+   "cos": 0.999998927116394,
+   "cos_control": 0.407809317111969
+  },
+  {
+   "name": "model.layers.1.linear_attn.conv1d.weight",
+   "ternary": false,
+   "cos": 0.9934835433959961,
+   "cos_control": 0.08382440358400345
+  },
+  {
+   "name": "model.layers.1.linear_attn.dt_bias",
+   "ternary": false,
+   "cos": 0.9999999403953552,
+   "cos_control": 0.6385881304740906
+  },
+  {
+   "name": "model.layers.1.linear_attn.in_proj_a.weight",
+   "ternary": false,
+   "cos": 0.9875575304031372,
+   "cos_control": -0.005740239284932613
+  },
+  {
+   "name": "model.layers.1.linear_attn.in_proj_b.weight",
+   "ternary": false,
+   "cos": 0.9774087071418762,
+   "cos_control": -0.004415676463395357
+  },
+  {
+   "name": "model.layers.1.linear_attn.in_proj_qkv.weight",
+   "ternary": true,
+   "cos": 0.8541420698165894,
+   "cos_control": -0.0007569193840026855
+  },
+  {
+   "name": "model.layers.1.linear_attn.in_proj_z.weight",
+   "ternary": true,
+   "cos": 0.8538348078727722,
+   "cos_control": -0.00014211116649676114
+  },
+  {
+   "name": "model.layers.1.linear_attn.norm.weight",
+   "ternary": false,
+   "cos": 0.9999265670776367,
+   "cos_control": 0.9757063984870911
+  },
+  {
+   "name": "model.layers.1.linear_attn.out_proj.weight",
+   "ternary": true,
+   "cos": 0.85535728931427,
+   "cos_control": 0.003947495017200708
+  },
+  {
+   "name": "model.layers.1.post_attention_layernorm.weight",
+   "ternary": false,
+   "cos": 0.9950646162033081,
+   "cos_control": 0.7608711123466492
+  },
+  {
+   "name": "model.layers.10.input_layernorm.weight",
+   "ternary": false,
+   "cos": 0.9978603720664978,
+   "cos_control": 0.5743981003761292
+  },
+  {
+   "name": "model.layers.10.linear_attn.A_log",
+   "ternary": false,
+   "cos": 0.9999978542327881,
+   "cos_control": -0.186759814620018
+  },
+  {
+   "name": "model.layers.10.linear_attn.conv1d.weight",
+   "ternary": false,
+   "cos": 0.9971437454223633,
+   "cos_control": 0.04851101338863373
+  },
+  {
+   "name": "model.layers.10.linear_attn.dt_bias",
+   "ternary": false,
+   "cos": 1.0,
+   "cos_control": 0.8122437000274658
+  },
+  {
+   "name": "model.layers.10.linear_attn.in_proj_a.weight",
+   "ternary": false,
+   "cos": 0.9667502641677856,
+   "cos_control": 0.0029026430565863848
+  },
+  {
+   "name": "model.layers.10.linear_attn.in_proj_b.weight",
+   "ternary": false,
+   "cos": 0.9555792212486267,
+   "cos_control": 0.00010437089804327115
+  },
+  {
+   "name": "model.layers.10.linear_attn.in_proj_qkv.weight",
+   "ternary": true,
+   "cos": 0.8557060360908508,
+   "cos_control": 0.0010205922881141305
+  },
+  {
+   "name": "model.layers.10.linear_attn.in_proj_z.weight",
+   "ternary": true,
+   "cos": 0.8480360507965088,
+   "cos_control": 0.0007611513719893992
+  },
+  {
+   "name": "model.layers.10.linear_attn.norm.weight",
+   "ternary": false,
+   "cos": 0.9999092817306519,
+   "cos_control": 0.9832985401153564
+  },
+  {
+   "name": "model.layers.10.linear_attn.out_proj.weight",
+   "ternary": true,
+   "cos": 0.8505932688713074,
+   "cos_control": 0.001399947446770966
+  },
+  {
+   "name": "model.layers.10.post_attention_layernorm.weight",
+   "ternary": false,
+   "cos": 0.9916402697563171,
+   "cos_control": 0.5800103545188904
+  },
+  {
+   "name": "model.layers.11.input_layernorm.weight",
+   "ternary": false,
+   "cos": 0.9944647550582886,
+   "cos_control": 0.4497578740119934
+  },
+  {
+   "name": "model.layers.11.post_attention_layernorm.weight",
+   "ternary": false,
+   "cos": 0.9914430379867554,
+   "cos_control": 0.5849782824516296
+  },
+  {
+   "name": "model.layers.11.self_attn.k_norm.weight",
+   "ternary": false,
+   "cos": 0.9994945526123047,
+   "cos_control": 0.8918076753616333
+  },
+  {
+   "name": "model.layers.11.self_attn.k_proj.weight",
+   "ternary": true,
+   "cos": 0.8355160355567932,
+   "cos_control": 0.00013219738320913166
+  },
+  {
+   "name": "model.layers.11.self_attn.o_proj.weight",
+   "ternary": true,
+   "cos": 0.857300341129303,
+   "cos_control": -0.001383167807944119
+  },
+  {
+   "name": "model.layers.11.self_attn.q_norm.weight",
+   "ternary": false,
+   "cos": 0.9994885921478271,
+   "cos_control": 0.9544292092323303
+  },
+  {
+   "name": "model.layers.11.self_attn.q_proj.weight",
+   "ternary": true,
+   "cos": 0.8605077862739563,
+   "cos_control": -0.0001047575133270584
+  },
+  {
+   "name": "model.layers.11.self_attn.v_proj.weight",
+   "ternary": true,
+   "cos": 0.842897891998291,
+   "cos_control": 0.0019493262516334653
+  },
+  {
+   "name": "model.layers.12.input_layernorm.weight",
+   "ternary": false,
+   "cos": 0.9975746273994446,
+   "cos_control": 0.6273255944252014
+  },
+  {
+   "name": "model.layers.12.linear_attn.A_log",
+   "ternary": false,
+   "cos": 0.9999986886978149,
+   "cos_control": 0.0019662901759147644
+  },
+  {
+   "name": "model.layers.12.linear_attn.conv1d.weight",
+   "ternary": false,
+   "cos": 0.99760502576828,
+   "cos_control": 0.06194649264216423
+  },
+  {
+   "name": "model.layers.12.linear_attn.dt_bias",
+   "ternary": false,
+   "cos": 1.0,
+   "cos_control": 0.88595050573349
+  },
+  {
+   "name": "model.layers.12.linear_attn.in_proj_a.weight",
+   "ternary": false,
+   "cos": 0.9758926630020142,
+   "cos_control": 0.019673338159918785
+  },
+  {
+   "name": "model.layers.12.linear_attn.in_proj_b.weight",
+   "ternary": false,
+   "cos": 0.9509574174880981,
+   "cos_control": 0.0032832645811140537
+  },
+  {
+   "name": "model.layers.12.linear_attn.in_proj_qkv.weight",
+   "ternary": true,
+   "cos": 0.8583921194076538,
+   "cos_control": 0.0005601285374723375
+  },
+  {
+   "name": "model.layers.12.linear_attn.in_proj_z.weight",
+   "ternary": true,
+   "cos": 0.8463049530982971,
+   "cos_control": 0.0008315410814248025
+  },
+  {
+   "name": "model.layers.12.linear_attn.norm.weight",
+   "ternary": false,
+   "cos": 0.9999285340309143,
+   "cos_control": 0.9877989292144775
+  },
+  {
+   "name": "model.layers.12.linear_attn.out_proj.weight",
+   "ternary": true,
+   "cos": 0.849638819694519,
+   "cos_control": 0.002009439282119274
+  },
+  {
+   "name": "model.layers.12.post_attention_layernorm.weight",
+   "ternary": false,
+   "cos": 0.9926548004150391,
+   "cos_control": 0.6170164942741394
+  },
+  {
+   "name": "model.layers.13.input_layernorm.weight",
+   "ternary": false,
+   "cos": 0.9989216327667236,
+   "cos_control": 0.7602555155754089
+  },
+  {
+   "name": "model.layers.13.linear_attn.A_log",
+   "ternary": false,
+   "cos": 0.9999991655349731,
+   "cos_control": 0.10911521315574646
+  },
+  {
+   "name": "model.layers.13.linear_attn.conv1d.weight",
+   "ternary": false,
+   "cos": 0.9973320364952087,
+   "cos_control": 0.01187393069267273
+  },
+  {
+   "name": "model.layers.13.linear_attn.dt_bias",
+   "ternary": false,
+   "cos": 1.0,
+   "cos_control": 0.8129881620407104
+  },
+  {
+   "name": "model.layers.13.linear_attn.in_proj_a.weight",
+   "ternary": false,
+   "cos": 0.9635306000709534,
+   "cos_control": 0.007518489379435778
+  },
+  {
+   "name": "model.layers.13.linear_attn.in_proj_b.weight",
+   "ternary": false,
+   "cos": 0.9583914279937744,
+   "cos_control": 0.000477316090837121
+  },
+  {
+   "name": "model.layers.13.linear_attn.in_proj_qkv.weight",
+   "ternary": true,
+   "cos": 0.8555073142051697,
+   "cos_control": -0.0003525185165926814
+  },
+  {
+   "name": "model.layers.13.linear_attn.in_proj_z.weight",
+   "ternary": true,
+   "cos": 0.8449755907058716,
+   "cos_control": 0.0010428983950987458
+  },
+  {
+   "name": "model.layers.13.linear_attn.norm.weight",
+   "ternary": false,
+   "cos": 0.9999306797981262,
+   "cos_control": 0.9918243288993835
+  },
+  {
+   "name": "model.layers.13.linear_attn.out_proj.weight",
+   "ternary": true,
+   "cos": 0.8490681052207947,
+   "cos_control": 0.0038201292045414448
+  },
+  {
+   "name": "model.layers.13.post_attention_layernorm.weight",
+   "ternary": false,
+   "cos": 0.9944562315940857,
+   "cos_control": 0.6323114037513733
+  },
+  {
+   "name": "model.layers.14.input_layernorm.weight",
+   "ternary": false,
+   "cos": 0.9987785220146179,
+   "cos_control": 0.7027434706687927
+  },
+  {
+   "name": "model.layers.14.linear_attn.A_log",
+   "ternary": false,
+   "cos": 0.9999974966049194,
+   "cos_control": 0.5162076354026794
+  },
+  {
+   "name": "model.layers.14.linear_attn.conv1d.weight",
+   "ternary": false,
+   "cos": 0.9974697232246399,
+   "cos_control": 0.05667787045240402
+  },
+  {
+   "name": "model.layers.14.linear_attn.dt_bias",
+   "ternary": false,
+   "cos": 1.0,
+   "cos_control": 0.8583487868309021
+  },
+  {
+   "name": "model.layers.14.linear_attn.in_proj_a.weight",
+   "ternary": false,
+   "cos": 0.9673559069633484,
+   "cos_control": 0.0012193756410852075
+  },
+  {
+   "name": "model.layers.14.linear_attn.in_proj_b.weight",
+   "ternary": false,
+   "cos": 0.9513285756111145,
+   "cos_control": -0.0014700297033414245
+  },
+  {
+   "name": "model.layers.14.linear_attn.in_proj_qkv.weight",
+   "ternary": true,
+   "cos": 0.8580189943313599,
+   "cos_control": 0.00010396423022029921
+  },
+  {
+   "name": "model.layers.14.linear_attn.in_proj_z.weight",
+   "ternary": true,
+   "cos": 0.845953106880188,
+   "cos_control": 0.0005093567306175828
+  },
+  {
+   "name": "model.layers.14.linear_attn.norm.weight",
+   "ternary": false,
+   "cos": 0.9999082684516907,
+   "cos_control": 0.9906816482543945
+  },
+  {
+   "name": "model.layers.14.linear_attn.out_proj.weight",
+   "ternary": true,
+   "cos": 0.8493279218673706,
+   "cos_control": 0.004964921157807112
+  },
+  {
+   "name": "model.layers.14.post_attention_layernorm.weight",
+   "ternary": false,
+   "cos": 0.9945877194404602,
+   "cos_control": 0.6094603538513184
+  },
+  {
+   "name": "model.layers.15.input_layernorm.weight",
+   "ternary": false,
+   "cos": 0.9977685213088989,
+   "cos_control": 0.4906357526779175
+  },
+  {
+   "name": "model.layers.15.post_attention_layernorm.weight",
+   "ternary": false,
+   "cos": 0.9924838542938232,
+   "cos_control": 0.5979889631271362
+  },
+  {
+   "name": "model.layers.15.self_attn.k_norm.weight",
+   "ternary": false,
+   "cos": 0.9997364282608032,
+   "cos_control": 0.8409234285354614
+  },
+  {
+   "name": "model.layers.15.self_attn.k_proj.weight",
+   "ternary": true,
+   "cos": 0.8344923257827759,
+   "cos_control": 0.0008173517999239266
+  },
+  {
+   "name": "model.layers.15.self_attn.o_proj.weight",
+   "ternary": true,
+   "cos": 0.8569599390029907,
+   "cos_control": 0.002579518361017108
+  },
+  {
+   "name": "model.layers.15.self_attn.q_norm.weight",
+   "ternary": false,
+   "cos": 0.9997382760047913,
+   "cos_control": 0.8860892057418823
+  },
+  {
+   "name": "model.layers.15.self_attn.q_proj.weight",
+   "ternary": true,
+   "cos": 0.8600566387176514,
+   "cos_control": 0.00014064525021240115
+  },
+  {
+   "name": "model.layers.15.self_attn.v_proj.weight",
+   "ternary": true,
+   "cos": 0.8494394421577454,
+   "cos_control": -0.000506897340528667
+  },
+  {
+   "name": "model.layers.16.input_layernorm.weight",
+   "ternary": false,
+   "cos": 0.9991945624351501,
+   "cos_control": 0.7032878398895264
+  },
+  {
+   "name": "model.layers.16.linear_attn.A_log",
+   "ternary": false,
+   "cos": 0.9999994039535522,
+   "cos_control": 0.47670990228652954
+  },
+  {
+   "name": "model.layers.16.linear_attn.conv1d.weight",
+   "ternary": false,
+   "cos": 0.9974375367164612,
+   "cos_control": 0.042258162051439285
+  },
+  {
+   "name": "model.layers.16.linear_attn.dt_bias",
+   "ternary": false,
+   "cos": 1.0,
+   "cos_control": 0.7539544701576233
+  },
+  {
+   "name": "model.layers.16.linear_attn.in_proj_a.weight",
+   "ternary": false,
+   "cos": 0.9722054600715637,
+   "cos_control": 0.0037191289011389017
+  },
+  {
+   "name": "model.layers.16.linear_attn.in_proj_b.weight",
+   "ternary": false,
+   "cos": 0.950093686580658,
+   "cos_control": 0.003297186689451337
+  },
+  {
+   "name": "model.layers.16.linear_attn.in_proj_qkv.weight",
+   "ternary": true,
+   "cos": 0.8598352670669556,
+   "cos_control": 0.000258431100519374
+  },
+  {
+   "name": "model.layers.16.linear_attn.in_proj_z.weight",
+   "ternary": true,
+   "cos": 0.8427361249923706,
+   "cos_control": 0.001853085937909782
+  },
+  {
+   "name": "model.layers.16.linear_attn.norm.weight",
+   "ternary": false,
+   "cos": 0.9999622106552124,
+   "cos_control": 0.9933153986930847
+  },
+  {
+   "name": "model.layers.16.linear_attn.out_proj.weight",
+   "ternary": true,
+   "cos": 0.8468638062477112,
+   "cos_control": 0.005260291043668985
+  },
+  {
+   "name": "model.layers.16.post_attention_layernorm.weight",
+   "ternary": false,
+   "cos": 0.9935317635536194,
+   "cos_control": 0.6042299866676331
+  },
+  {
+   "name": "model.layers.17.input_layernorm.weight",
+   "ternary": false,
+   "cos": 0.9994152188301086,
+   "cos_control": 0.8033327460289001
+  },
+  {
+   "name": "model.layers.17.linear_attn.A_log",
+   "ternary": false,
+   "cos": 0.999998152256012,
+   "cos_control": 0.22552113234996796
+  },
+  {
+   "name": "model.layers.17.linear_attn.conv1d.weight",
+   "ternary": false,
+   "cos": 0.9975230693817139,
+   "cos_control": 0.06869309395551682
+  },
+  {
+   "name": "model.layers.17.linear_attn.dt_bias",
+   "ternary": false,
+   "cos": 0.9999998807907104,
+   "cos_control": 0.8412391543388367
+  },
+  {
+   "name": "model.layers.17.linear_attn.in_proj_a.weight",
+   "ternary": false,
+   "cos": 0.9706811308860779,
+   "cos_control": 0.0021740603260695934
+  },
+  {
+   "name": "model.layers.17.linear_attn.in_proj_b.weight",
+   "ternary": false,
+   "cos": 0.9535353183746338,
+   "cos_control": 0.0026162771973758936
+  },
+  {
+   "name": "model.layers.17.linear_attn.in_proj_qkv.weight",
+   "ternary": true,
+   "cos": 0.8577848076820374,
+   "cos_control": -0.00015573843847960234
+  },
+  {
+   "name": "model.layers.17.linear_attn.in_proj_z.weight",
+   "ternary": true,
+   "cos": 0.8349838852882385,
+   "cos_control": 0.0011753183789551258
+  },
+  {
+   "name": "model.layers.17.linear_attn.norm.weight",
+   "ternary": false,
+   "cos": 0.9999690055847168,
+   "cos_control": 0.995640754699707
+  },
+  {
+   "name": "model.layers.17.linear_attn.out_proj.weight",
+   "ternary": true,
+   "cos": 0.8461553454399109,
+   "cos_control": 0.0006335193756967783
+  },
+  {
+   "name": "model.layers.17.post_attention_layernorm.weight",
+   "ternary": false,
+   "cos": 0.9892924427986145,
+   "cos_control": 0.5953025221824646
+  },
+  {
+   "name": "model.layers.18.input_layernorm.weight",
+   "ternary": false,
+   "cos": 0.9993452429771423,
+   "cos_control": 0.8098054528236389
+  },
+  {
+   "name": "model.layers.18.linear_attn.A_log",
+   "ternary": false,
+   "cos": 0.9999985694885254,
+   "cos_control": 0.3282906115055084
+  },
+  {
+   "name": "model.layers.18.linear_attn.conv1d.weight",
+   "ternary": false,
+   "cos": 0.9974191188812256,
+   "cos_control": 0.126331627368927
+  },
+  {
+   "name": "model.layers.18.linear_attn.dt_bias",
+   "ternary": false,
+   "cos": 0.9999999403953552,
+   "cos_control": 0.756150484085083
+  },
+  {
+   "name": "model.layers.18.linear_attn.in_proj_a.weight",
+   "ternary": false,
+   "cos": 0.969505250453949,
+   "cos_control": 0.001304588164202869
+  },
+  {
+   "name": "model.layers.18.linear_attn.in_proj_b.weight",
+   "ternary": false,
+   "cos": 0.9454996585845947,
+   "cos_control": -0.0014156867982819676
+  },
+  {
+   "name": "model.layers.18.linear_attn.in_proj_qkv.weight",
+   "ternary": true,
+   "cos": 0.8589292764663696,
+   "cos_control": -0.00036242688656784594
+  },
+  {
+   "name": "model.layers.18.linear_attn.in_proj_z.weight",
+   "ternary": true,
+   "cos": 0.8394587635993958,
+   "cos_control": -0.00031429354567080736
+  },
+  {
+   "name": "model.layers.18.linear_attn.norm.weight",
+   "ternary": false,
+   "cos": 0.9999690651893616,
+   "cos_control": 0.9947214722633362
+  },
+  {
+   "name": "model.layers.18.linear_attn.out_proj.weight",
+   "ternary": true,
+   "cos": 0.8450539708137512,
+   "cos_control": 0.0028445653151720762
+  },
+  {
+   "name": "model.layers.18.post_attention_layernorm.weight",
+   "ternary": false,
+   "cos": 0.9831964373588562,
+   "cos_control": 0.6323513984680176
+  },
+  {
+   "name": "model.layers.19.input_layernorm.weight",
+   "ternary": false,
+   "cos": 0.9948206543922424,
+   "cos_control": 0.8008224964141846
+  },
+  {
+   "name": "model.layers.19.post_attention_layernorm.weight",
+   "ternary": false,
+   "cos": 0.994438648223877,
+   "cos_control": 0.8016853928565979
+  },
+  {
+   "name": "model.layers.19.self_attn.k_norm.weight",
+   "ternary": false,
+   "cos": 0.9997103214263916,
+   "cos_control": 0.8314881324768066
+  },
+  {
+   "name": "model.layers.19.self_attn.k_proj.weight",
+   "ternary": true,
+   "cos": 0.8276140689849854,
+   "cos_control": 0.0023822204675525427
+  },
+  {
+   "name": "model.layers.19.self_attn.o_proj.weight",
+   "ternary": true,
+   "cos": 0.856234610080719,
+   "cos_control": 0.0008035170030780137
+  },
+  {
+   "name": "model.layers.19.self_attn.q_norm.weight",
+   "ternary": false,
+   "cos": 0.9996553063392639,
+   "cos_control": 0.8914579153060913
+  },
+  {
+   "name": "model.layers.19.self_attn.q_proj.weight",
+   "ternary": true,
+   "cos": 0.8554446697235107,
+   "cos_control": 0.00019951752619817853
+  },
+  {
+   "name": "model.layers.19.self_attn.v_proj.weight",
+   "ternary": true,
+   "cos": 0.8522256016731262,
+   "cos_control": 0.0001558249641675502
+  },
+  {
+   "name": "model.layers.2.input_layernorm.weight",
+   "ternary": false,
+   "cos": 0.9984803795814514,
+   "cos_control": 0.7786852121353149
+  },
+  {
+   "name": "model.layers.2.linear_attn.A_log",
+   "ternary": false,
+   "cos": 0.9999997019767761,
+   "cos_control": 0.35762670636177063
+  },
+  {
+   "name": "model.layers.2.linear_attn.conv1d.weight",
+   "ternary": false,
+   "cos": 0.9940273761749268,
+   "cos_control": 0.0945153683423996
+  },
+  {
+   "name": "model.layers.2.linear_attn.dt_bias",
+   "ternary": false,
+   "cos": 1.0,
+   "cos_control": 0.8436918258666992
+  },
+  {
+   "name": "model.layers.2.linear_attn.in_proj_a.weight",
+   "ternary": false,
+   "cos": 0.9800690412521362,
+   "cos_control": -0.0018403436988592148
+  },
+  {
+   "name": "model.layers.2.linear_attn.in_proj_b.weight",
+   "ternary": false,
+   "cos": 0.969540536403656,
+   "cos_control": -0.00484844483435154
+  },
+  {
+   "name": "model.layers.2.linear_attn.in_proj_qkv.weight",
+   "ternary": true,
+   "cos": 0.8554922342300415,
+   "cos_control": -0.0003791681956499815
+  },
+  {
+   "name": "model.layers.2.linear_attn.in_proj_z.weight",
+   "ternary": true,
+   "cos": 0.8542979955673218,
+   "cos_control": -0.0006680261576548219
+  },
+  {
+   "name": "model.layers.2.linear_attn.norm.weight",
+   "ternary": false,
+   "cos": 0.9999268054962158,
+   "cos_control": 0.9823065996170044
+  },
+  {
+   "name": "model.layers.2.linear_attn.out_proj.weight",
+   "ternary": true,
+   "cos": 0.8555024266242981,
+   "cos_control": 0.0015010203933343291
+  },
+  {
+   "name": "model.layers.2.post_attention_layernorm.weight",
+   "ternary": false,
+   "cos": 0.9968534708023071,
+   "cos_control": 0.43114185333251953
+  },
+  {
+   "name": "model.layers.20.input_layernorm.weight",
+   "ternary": false,
+   "cos": 0.9997269511222839,
+   "cos_control": 0.945737361907959
+  },
+  {
+   "name": "model.layers.20.linear_attn.A_log",
+   "ternary": false,
+   "cos": 0.9999975562095642,
+   "cos_control": 0.726063072681427
+  },
+  {
+   "name": "model.layers.20.linear_attn.conv1d.weight",
+   "ternary": false,
+   "cos": 0.9981223940849304,
+   "cos_control": 0.13306397199630737
+  },
+  {
+   "name": "model.layers.20.linear_attn.dt_bias",
+   "ternary": false,
+   "cos": 1.0000001192092896,
+   "cos_control": 0.7113515138626099
+  },
+  {
+   "name": "model.layers.20.linear_attn.in_proj_a.weight",
+   "ternary": false,
+   "cos": 0.9764554500579834,
+   "cos_control": -0.0036075906828045845
+  },
+  {
+   "name": "model.layers.20.linear_attn.in_proj_b.weight",
+   "ternary": false,
+   "cos": 0.9445154666900635,
+   "cos_control": 0.0044219293631613255
+  },
+  {
+   "name": "model.layers.20.linear_attn.in_proj_qkv.weight",
+   "ternary": true,
+   "cos": 0.8587688207626343,
+   "cos_control": 0.00016906665405258536
+  },
+  {
+   "name": "model.layers.20.linear_attn.in_proj_z.weight",
+   "ternary": true,
+   "cos": 0.848690390586853,
+   "cos_control": 0.0014311287086457014
+  },
+  {
+   "name": "model.layers.20.linear_attn.norm.weight",
+   "ternary": false,
+   "cos": 0.9999746680259705,
+   "cos_control": 0.9910983443260193
+  },
+  {
+   "name": "model.layers.20.linear_attn.out_proj.weight",
+   "ternary": true,
+   "cos": 0.8443899750709534,
+   "cos_control": 0.0016447606030851603
+  },
+  {
+   "name": "model.layers.20.post_attention_layernorm.weight",
+   "ternary": false,
+   "cos": 0.996905505657196,
+   "cos_control": 0.8902170658111572
+  },
+  {
+   "name": "model.layers.21.input_layernorm.weight",
+   "ternary": false,
+   "cos": 0.9997087717056274,
+   "cos_control": 0.9725620150566101
+  },
+  {
+   "name": "model.layers.21.linear_attn.A_log",
+   "ternary": false,
+   "cos": 0.9999969005584717,
+   "cos_control": 0.7845816612243652
+  },
+  {
+   "name": "model.layers.21.linear_attn.conv1d.weight",
+   "ternary": false,
+   "cos": 0.9977827072143555,
+   "cos_control": 0.15632599592208862
+  },
+  {
+   "name": "model.layers.21.linear_attn.dt_bias",
+   "ternary": false,
+   "cos": 1.0000001192092896,
+   "cos_control": 0.25339534878730774
+  },
+  {
+   "name": "model.layers.21.linear_attn.in_proj_a.weight",
+   "ternary": false,
+   "cos": 0.975296676158905,
+   "cos_control": -0.009017805568873882
+  },
+  {
+   "name": "model.layers.21.linear_attn.in_proj_b.weight",
+   "ternary": false,
+   "cos": 0.9404053688049316,
+   "cos_control": 0.006409938912838697
+  },
+  {
+   "name": "model.layers.21.linear_attn.in_proj_qkv.weight",
+   "ternary": true,
+   "cos": 0.8604893684387207,
+   "cos_control": 0.00058514199918136
+  },
+  {
+   "name": "model.layers.21.linear_attn.in_proj_z.weight",
+   "ternary": true,
+   "cos": 0.8507917523384094,
+   "cos_control": 0.0009795761434361339
+  },
+  {
+   "name": "model.layers.21.linear_attn.norm.weight",
+   "ternary": false,
+   "cos": 0.9999736547470093,
+   "cos_control": 0.9905434846878052
+  },
+  {
+   "name": "model.layers.21.linear_attn.out_proj.weight",
+   "ternary": true,
+   "cos": 0.8433945775032043,
+   "cos_control": 0.001522423350252211
+  },
+  {
+   "name": "model.layers.21.post_attention_layernorm.weight",
+   "ternary": false,
+   "cos": 0.9975872039794922,
+   "cos_control": 0.9250728487968445
+  },
+  {
+   "name": "model.layers.22.input_layernorm.weight",
+   "ternary": false,
+   "cos": 0.9997637867927551,
+   "cos_control": 0.9630534648895264
+  },
+  {
+   "name": "model.layers.22.linear_attn.A_log",
+   "ternary": false,
+   "cos": 0.9999988675117493,
+   "cos_control": 0.8450727462768555
+  },
+  {
+   "name": "model.layers.22.linear_attn.conv1d.weight",
+   "ternary": false,
+   "cos": 0.997475266456604,
+   "cos_control": 0.14962461590766907
+  },
+  {
+   "name": "model.layers.22.linear_attn.dt_bias",
+   "ternary": false,
+   "cos": 1.0,
+   "cos_control": 0.13759389519691467
+  },
+  {
+   "name": "model.layers.22.linear_attn.in_proj_a.weight",
+   "ternary": false,
+   "cos": 0.9674760699272156,
+   "cos_control": -0.0141165005043149
+  },
+  {
+   "name": "model.layers.22.linear_attn.in_proj_b.weight",
+   "ternary": false,
+   "cos": 0.9341839551925659,
+   "cos_control": 0.009063780307769775
+  },
+  {
+   "name": "model.layers.22.linear_attn.in_proj_qkv.weight",
+   "ternary": true,
+   "cos": 0.8549519777297974,
+   "cos_control": -1.0724875210144091e-05
+  },
+  {
+   "name": "model.layers.22.linear_attn.in_proj_z.weight",
+   "ternary": true,
+   "cos": 0.853352427482605,
+   "cos_control": 0.0007275367388501763
+  },
+  {
+   "name": "model.layers.22.linear_attn.norm.weight",
+   "ternary": false,
+   "cos": 0.9999740719795227,
+   "cos_control": 0.9953015446662903
+  },
+  {
+   "name": "model.layers.22.linear_attn.out_proj.weight",
+   "ternary": true,
+   "cos": 0.8427841067314148,
+   "cos_control": 0.001246924977749586
+  },
+  {
+   "name": "model.layers.22.post_attention_layernorm.weight",
+   "ternary": false,
+   "cos": 0.9984714388847351,
+   "cos_control": 0.9522722959518433
+  },
+  {
+   "name": "model.layers.23.input_layernorm.weight",
+   "ternary": false,
+   "cos": 0.9957953691482544,
+   "cos_control": 0.810296356678009
+  },
+  {
+   "name": "model.layers.23.post_attention_layernorm.weight",
+   "ternary": false,
+   "cos": 0.9989840984344482,
+   "cos_control": 0.9196121096611023
+  },
+  {
+   "name": "model.layers.23.self_attn.k_norm.weight",
+   "ternary": false,
+   "cos": 0.9998513460159302,
+   "cos_control": 0.7717040777206421
+  },
+  {
+   "name": "model.layers.23.self_attn.k_proj.weight",
+   "ternary": true,
+   "cos": 0.815107524394989,
+   "cos_control": 0.003537100972607732
+  },
+  {
+   "name": "model.layers.23.self_attn.o_proj.weight",
+   "ternary": true,
+   "cos": 0.8540955185890198,
+   "cos_control": -6.037980710971169e-05
+  },
+  {
+   "name": "model.layers.23.self_attn.q_norm.weight",
+   "ternary": false,
+   "cos": 0.9998108744621277,
+   "cos_control": 0.8504467010498047
+  },
+  {
+   "name": "model.layers.23.self_attn.q_proj.weight",
+   "ternary": true,
+   "cos": 0.8562036752700806,
+   "cos_control": -0.001426373259164393
+  },
+  {
+   "name": "model.layers.23.self_attn.v_proj.weight",
+   "ternary": true,
+   "cos": 0.8537341952323914,
+   "cos_control": 9.989675891119987e-05
+  },
+  {
+   "name": "model.layers.24.input_layernorm.weight",
+   "ternary": false,
+   "cos": 0.9998162388801575,
+   "cos_control": 0.9721723794937134
+  },
+  {
+   "name": "model.layers.24.linear_attn.A_log",
+   "ternary": false,
+   "cos": 0.9999986290931702,
+   "cos_control": 0.9564720392227173
+  },
+  {
+   "name": "model.layers.24.linear_attn.conv1d.weight",
+   "ternary": false,
+   "cos": 0.9981192350387573,
+   "cos_control": 0.17713768780231476
+  },
+  {
+   "name": "model.layers.24.linear_attn.dt_bias",
+   "ternary": false,
+   "cos": 1.0000001192092896,
+   "cos_control": 0.4105628430843353
+  },
+  {
+   "name": "model.layers.24.linear_attn.in_proj_a.weight",
+   "ternary": false,
+   "cos": 0.9800263047218323,
+   "cos_control": -0.011005355045199394
+  },
+  {
+   "name": "model.layers.24.linear_attn.in_proj_b.weight",
+   "ternary": false,
+   "cos": 0.9428007006645203,
+   "cos_control": 0.009566268883645535
+  },
+  {
+   "name": "model.layers.24.linear_attn.in_proj_qkv.weight",
+   "ternary": true,
+   "cos": 0.8598525524139404,
+   "cos_control": 0.00028375035617500544
+  },
+  {
+   "name": "model.layers.24.linear_attn.in_proj_z.weight",
+   "ternary": true,
+   "cos": 0.8530847430229187,
+   "cos_control": 0.00038903174572624266
+  },
+  {
+   "name": "model.layers.24.linear_attn.norm.weight",
+   "ternary": false,
+   "cos": 0.9999666810035706,
+   "cos_control": 0.9908813238143921
+  },
+  {
+   "name": "model.layers.24.linear_attn.out_proj.weight",
+   "ternary": true,
+   "cos": 0.8447948694229126,
+   "cos_control": 0.0005156579427421093
+  },
+  {
+   "name": "model.layers.24.post_attention_layernorm.weight",
+   "ternary": false,
+   "cos": 0.9993506073951721,
+   "cos_control": 0.9438818693161011
+  },
+  {
+   "name": "model.layers.25.input_layernorm.weight",
+   "ternary": false,
+   "cos": 0.9998829960823059,
+   "cos_control": 0.9818118810653687
+  },
+  {
+   "name": "model.layers.25.linear_attn.A_log",
+   "ternary": false,
+   "cos": 0.9999983310699463,
+   "cos_control": 0.8487758040428162
+  },
+  {
+   "name": "model.layers.25.linear_attn.conv1d.weight",
+   "ternary": false,
+   "cos": 0.9981440901756287,
+   "cos_control": 0.18440531194210052
+  },
+  {
+   "name": "model.layers.25.linear_attn.dt_bias",
+   "ternary": false,
+   "cos": 0.9999999403953552,
+   "cos_control": 0.36362871527671814
+  },
+  {
+   "name": "model.layers.25.linear_attn.in_proj_a.weight",
+   "ternary": false,
+   "cos": 0.9824045300483704,
+   "cos_control": -0.013164229691028595
+  },
+  {
+   "name": "model.layers.25.linear_attn.in_proj_b.weight",
+   "ternary": false,
+   "cos": 0.9557556509971619,
+   "cos_control": 0.011129497550427914
+  },
+  {
+   "name": "model.layers.25.linear_attn.in_proj_qkv.weight",
+   "ternary": true,
+   "cos": 0.8565691113471985,
+   "cos_control": 0.0012661697110161185
+  },
+  {
+   "name": "model.layers.25.linear_attn.in_proj_z.weight",
+   "ternary": true,
+   "cos": 0.8527504205703735,
+   "cos_control": 0.0003849997010547668
+  },
+  {
+   "name": "model.layers.25.linear_attn.norm.weight",
+   "ternary": false,
+   "cos": 0.9999617338180542,
+   "cos_control": 0.9879968762397766
+  },
+  {
+   "name": "model.layers.25.linear_attn.out_proj.weight",
+   "ternary": true,
+   "cos": 0.8430220484733582,
+   "cos_control": 0.0006207184051163495
+  },
+  {
+   "name": "model.layers.25.post_attention_layernorm.weight",
+   "ternary": false,
+   "cos": 0.9995445013046265,
+   "cos_control": 0.959743320941925
+  },
+  {
+   "name": "model.layers.26.input_layernorm.weight",
+   "ternary": false,
+   "cos": 0.9998454451560974,
+   "cos_control": 0.9807591438293457
+  },
+  {
+   "name": "model.layers.26.linear_attn.A_log",
+   "ternary": false,
+   "cos": 0.9999969005584717,
+   "cos_control": 0.9189255237579346
+  },
+  {
+   "name": "model.layers.26.linear_attn.conv1d.weight",
+   "ternary": false,
+   "cos": 0.9980118274688721,
+   "cos_control": 0.18406321108341217
+  },
+  {
+   "name": "model.layers.26.linear_attn.dt_bias",
+   "ternary": false,
+   "cos": 1.0000001192092896,
+   "cos_control": 0.26766374707221985
+  },
+  {
+   "name": "model.layers.26.linear_attn.in_proj_a.weight",
+   "ternary": false,
+   "cos": 0.981914222240448,
+   "cos_control": -0.020821252837777138
+  },
+  {
+   "name": "model.layers.26.linear_attn.in_proj_b.weight",
+   "ternary": false,
+   "cos": 0.9499011635780334,
+   "cos_control": 0.026093361899256706
+  },
+  {
+   "name": "model.layers.26.linear_attn.in_proj_qkv.weight",
+   "ternary": true,
+   "cos": 0.8535785675048828,
+   "cos_control": 0.0011656712740659714
+  },
+  {
+   "name": "model.layers.26.linear_attn.in_proj_z.weight",
+   "ternary": true,
+   "cos": 0.8543618321418762,
+   "cos_control": -0.00021291682787705213
+  },
+  {
+   "name": "model.layers.26.linear_attn.norm.weight",
+   "ternary": false,
+   "cos": 0.9999684691429138,
+   "cos_control": 0.9929795861244202
+  },
+  {
+   "name": "model.layers.26.linear_attn.out_proj.weight",
+   "ternary": true,
+   "cos": 0.8425589799880981,
+   "cos_control": -0.0005107257748022676
+  },
+  {
+   "name": "model.layers.26.mlp.gate_proj.weight",
+   "ternary": true,
+   "cos": 0.8485565781593323,
+   "cos_control": -0.0005844220286235213
+  },
+  {
+   "name": "model.layers.26.mlp.up_proj.weight",
+   "ternary": true,
+   "cos": 0.8117085099220276,
+   "cos_control": 0.0004075238248333335
+  },
+  {
+   "name": "model.layers.26.post_attention_layernorm.weight",
+   "ternary": false,
+   "cos": 0.9995399117469788,
+   "cos_control": 0.9721993803977966
+  },
+  {
+   "name": "model.layers.27.input_layernorm.weight",
+   "ternary": false,
+   "cos": 0.9941785335540771,
+   "cos_control": 0.6842852234840393
+  },
+  {
+   "name": "model.layers.27.mlp.down_proj.weight",
+   "ternary": true,
+   "cos": 0.8220519423484802,
+   "cos_control": 0.00016044970834627748
+  },
+  {
+   "name": "model.layers.27.mlp.gate_proj.weight",
+   "ternary": true,
+   "cos": 0.8476741909980774,
+   "cos_control": -0.00038171003689058125
+  },
+  {
+   "name": "model.layers.27.mlp.up_proj.weight",
+   "ternary": true,
+   "cos": 0.8108385801315308,
+   "cos_control": 0.0003410367062315345
+  },
+  {
+   "name": "model.layers.27.post_attention_layernorm.weight",
+   "ternary": false,
+   "cos": 0.9996518492698669,
+   "cos_control": 0.9730842709541321
+  },
+  {
+   "name": "model.layers.27.self_attn.k_norm.weight",
+   "ternary": false,
+   "cos": 0.9998613595962524,
+   "cos_control": 0.7592323422431946
+  },
+  {
+   "name": "model.layers.27.self_attn.k_proj.weight",
+   "ternary": true,
+   "cos": 0.8176561594009399,
+   "cos_control": 0.0020400735083967447
+  },
+  {
+   "name": "model.layers.27.self_attn.o_proj.weight",
+   "ternary": true,
+   "cos": 0.8600060343742371,
+   "cos_control": 2.7058194973506033e-05
+  },
+  {
+   "name": "model.layers.27.self_attn.q_norm.weight",
+   "ternary": false,
+   "cos": 0.999839186668396,
+   "cos_control": 0.875532865524292
+  },
+  {
+   "name": "model.layers.27.self_attn.q_proj.weight",
+   "ternary": true,
+   "cos": 0.8520156741142273,
+   "cos_control": -0.0009261803352274001
+  },
+  {
+   "name": "model.layers.27.self_attn.v_proj.weight",
+   "ternary": true,
+   "cos": 0.8662658333778381,
+   "cos_control": -2.1333857148420066e-05
+  },
+  {
+   "name": "model.layers.28.input_layernorm.weight",
+   "ternary": false,
+   "cos": 0.9998893737792969,
+   "cos_control": 0.9838253855705261
+  },
+  {
+   "name": "model.layers.28.linear_attn.A_log",
+   "ternary": false,
+   "cos": 0.9999958872795105,
+   "cos_control": 0.7532106637954712
+  },
+  {
+   "name": "model.layers.28.linear_attn.conv1d.weight",
+   "ternary": false,
+   "cos": 0.9982516765594482,
+   "cos_control": 0.2445002794265747
+  },
+  {
+   "name": "model.layers.28.linear_attn.dt_bias",
+   "ternary": false,
+   "cos": 1.0,
+   "cos_control": 0.15488211810588837
+  },
+  {
+   "name": "model.layers.28.linear_attn.in_proj_a.weight",
+   "ternary": false,
+   "cos": 0.9812662601470947,
+   "cos_control": -0.00378204183652997
+  },
+  {
+   "name": "model.layers.28.linear_attn.in_proj_b.weight",
+   "ternary": false,
+   "cos": 0.9518030285835266,
+   "cos_control": 0.014310904778540134
+  },
+  {
+   "name": "model.layers.28.linear_attn.in_proj_qkv.weight",
+   "ternary": true,
+   "cos": 0.8598103523254395,
+   "cos_control": 0.0006639686180278659
+  },
+  {
+   "name": "model.layers.28.linear_attn.in_proj_z.weight",
+   "ternary": true,
+   "cos": 0.8527465462684631,
+   "cos_control": -0.00034193010651506484
+  },
+  {
+   "name": "model.layers.28.linear_attn.norm.weight",
+   "ternary": false,
+   "cos": 0.9999702572822571,
+   "cos_control": 0.9951877593994141
+  },
+  {
+   "name": "model.layers.28.linear_attn.out_proj.weight",
+   "ternary": true,
+   "cos": 0.8459339737892151,
+   "cos_control": 0.000891944277100265
+  },
+  {
+   "name": "model.layers.28.mlp.down_proj.weight",
+   "ternary": true,
+   "cos": 0.8218558430671692,
+   "cos_control": -0.0001237731776200235
+  },
+  {
+   "name": "model.layers.28.mlp.gate_proj.weight",
+   "ternary": true,
+   "cos": 0.8477473258972168,
+   "cos_control": -0.0001372638944303617
+  },
+  {
+   "name": "model.layers.28.mlp.up_proj.weight",
+   "ternary": true,
+   "cos": 0.812311589717865,
+   "cos_control": 0.0003461793530732393
+  },
+  {
+   "name": "model.layers.28.post_attention_layernorm.weight",
+   "ternary": false,
+   "cos": 0.9996852278709412,
+   "cos_control": 0.9786700010299683
+  },
+  {
+   "name": "model.layers.29.input_layernorm.weight",
+   "ternary": false,
+   "cos": 0.9998464584350586,
+   "cos_control": 0.9795014262199402
+  },
+  {
+   "name": "model.layers.29.linear_attn.A_log",
+   "ternary": false,
+   "cos": 0.9999964833259583,
+   "cos_control": 0.8846423029899597
+  },
+  {
+   "name": "model.layers.29.linear_attn.conv1d.weight",
+   "ternary": false,
+   "cos": 0.9978159070014954,
+   "cos_control": 0.18797175586223602
+  },
+  {
+   "name": "model.layers.29.linear_attn.dt_bias",
+   "ternary": false,
+   "cos": 1.0000001192092896,
+   "cos_control": -0.11932343989610672
+  },
+  {
+   "name": "model.layers.29.linear_attn.in_proj_a.weight",
+   "ternary": false,
+   "cos": 0.9860275983810425,
+   "cos_control": -0.002438437659293413
+  },
+  {
+   "name": "model.layers.29.linear_attn.in_proj_b.weight",
+   "ternary": false,
+   "cos": 0.9593207836151123,
+   "cos_control": 0.010465382598340511
+  },
+  {
+   "name": "model.layers.29.linear_attn.in_proj_qkv.weight",
+   "ternary": true,
+   "cos": 0.8564429879188538,
+   "cos_control": 0.0008047943119890988
+  },
+  {
+   "name": "model.layers.29.linear_attn.in_proj_z.weight",
+   "ternary": true,
+   "cos": 0.8514075875282288,
+   "cos_control": 0.000674294657073915
+  },
+  {
+   "name": "model.layers.29.linear_attn.norm.weight",
+   "ternary": false,
+   "cos": 0.9999732375144958,
+   "cos_control": 0.9956531524658203
+  },
+  {
+   "name": "model.layers.29.linear_attn.out_proj.weight",
+   "ternary": true,
+   "cos": 0.8429903984069824,
+   "cos_control": 0.00014799521886743605
+  },
+  {
+   "name": "model.layers.29.mlp.gate_proj.weight",
+   "ternary": true,
+   "cos": 0.8492763638496399,
+   "cos_control": -9.588788816472515e-05
+  },
+  {
+   "name": "model.layers.29.mlp.up_proj.weight",
+   "ternary": true,
+   "cos": 0.8164008259773254,
+   "cos_control": 0.00017910439055413008
+  },
+  {
+   "name": "model.layers.29.post_attention_layernorm.weight",
+   "ternary": false,
+   "cos": 0.9997262358665466,
+   "cos_control": 0.9850949048995972
+  },
+  {
+   "name": "model.layers.3.input_layernorm.weight",
+   "ternary": false,
+   "cos": 0.9992547631263733,
+   "cos_control": 0.9351892471313477
+  },
+  {
+   "name": "model.layers.3.post_attention_layernorm.weight",
+   "ternary": false,
+   "cos": 0.9969984292984009,
+   "cos_control": 0.4453883767127991
+  },
+  {
+   "name": "model.layers.3.self_attn.k_norm.weight",
+   "ternary": false,
+   "cos": 0.9997010231018066,
+   "cos_control": 0.7869946360588074
+  },
+  {
+   "name": "model.layers.3.self_attn.k_proj.weight",
+   "ternary": true,
+   "cos": 0.8405141234397888,
+   "cos_control": 0.0006332703051157296
+  },
+  {
+   "name": "model.layers.3.self_attn.o_proj.weight",
+   "ternary": true,
+   "cos": 0.8602772951126099,
+   "cos_control": 0.0005231104441918433
+  },
+  {
+   "name": "model.layers.3.self_attn.q_norm.weight",
+   "ternary": false,
+   "cos": 0.9996407628059387,
+   "cos_control": 0.8909524083137512
+  },
+  {
+   "name": "model.layers.3.self_attn.q_proj.weight",
+   "ternary": true,
+   "cos": 0.8699946403503418,
+   "cos_control": -0.0024687780532985926
+  },
+  {
+   "name": "model.layers.3.self_attn.v_proj.weight",
+   "ternary": true,
+   "cos": 0.8487838506698608,
+   "cos_control": -0.0010927574476227164
+  },
+  {
+   "name": "model.layers.30.input_layernorm.weight",
+   "ternary": false,
+   "cos": 0.9997744560241699,
+   "cos_control": 0.9744067788124084
+  },
+  {
+   "name": "model.layers.30.linear_attn.A_log",
+   "ternary": false,
+   "cos": 0.9999943375587463,
+   "cos_control": 0.8496118187904358
+  },
+  {
+   "name": "model.layers.30.linear_attn.conv1d.weight",
+   "ternary": false,
+   "cos": 0.9979649186134338,
+   "cos_control": 0.26411983370780945
+  },
+  {
+   "name": "model.layers.30.linear_attn.dt_bias",
+   "ternary": false,
+   "cos": 1.0,
+   "cos_control": 0.04393664374947548
+  },
+  {
+   "name": "model.layers.30.linear_attn.in_proj_a.weight",
+   "ternary": false,
+   "cos": 0.9845540523529053,
+   "cos_control": -0.0061979591846466064
+  },
+  {
+   "name": "model.layers.30.linear_attn.in_proj_b.weight",
+   "ternary": false,
+   "cos": 0.9525542855262756,
+   "cos_control": 0.0007412852137349546
+  },
+  {
+   "name": "model.layers.30.linear_attn.in_proj_qkv.weight",
+   "ternary": true,
+   "cos": 0.8640902638435364,
+   "cos_control": 0.0002778313937596977
+  },
+  {
+   "name": "model.layers.30.linear_attn.in_proj_z.weight",
+   "ternary": true,
+   "cos": 0.8491060733795166,
+   "cos_control": 8.086852903943509e-05
+  },
+  {
+   "name": "model.layers.30.linear_attn.norm.weight",
+   "ternary": false,
+   "cos": 0.9999761581420898,
+   "cos_control": 0.9973975419998169
+  },
+  {
+   "name": "model.layers.30.linear_attn.out_proj.weight",
+   "ternary": true,
+   "cos": 0.8479706645011902,
+   "cos_control": -0.0006193853914737701
+  },
+  {
+   "name": "model.layers.30.post_attention_layernorm.weight",
+   "ternary": false,
+   "cos": 0.9996745586395264,
+   "cos_control": 0.9820264577865601
+  },
+  {
+   "name": "model.layers.31.input_layernorm.weight",
+   "ternary": false,
+   "cos": 0.9985048174858093,
+   "cos_control": 0.8558154702186584
+  },
+  {
+   "name": "model.layers.31.post_attention_layernorm.weight",
+   "ternary": false,
+   "cos": 0.9993854761123657,
+   "cos_control": 0.964123547077179
+  },
+  {
+   "name": "model.layers.31.self_attn.k_norm.weight",
+   "ternary": false,
+   "cos": 0.9996221661567688,
+   "cos_control": 0.7801980972290039
+  },
+  {
+   "name": "model.layers.31.self_attn.k_proj.weight",
+   "ternary": true,
+   "cos": 0.8244785666465759,
+   "cos_control": 0.00047796920989640057
+  },
+  {
+   "name": "model.layers.31.self_attn.o_proj.weight",
+   "ternary": true,
+   "cos": 0.8640182614326477,
+   "cos_control": -0.0006808090256527066
+  },
+  {
+   "name": "model.layers.31.self_attn.q_norm.weight",
+   "ternary": false,
+   "cos": 0.9996227622032166,
+   "cos_control": 0.8537806868553162
+  },
+  {
+   "name": "model.layers.31.self_attn.q_proj.weight",
+   "ternary": true,
+   "cos": 0.856465220451355,
+   "cos_control": -0.0004054455494042486
+  },
+  {
+   "name": "model.layers.31.self_attn.v_proj.weight",
+   "ternary": true,
+   "cos": 0.8650826811790466,
+   "cos_control": -0.0007909725536592305
+  },
+  {
+   "name": "model.layers.4.input_layernorm.weight",
+   "ternary": false,
+   "cos": 0.9984402060508728,
+   "cos_control": 0.818437397480011
+  },
+  {
+   "name": "model.layers.4.linear_attn.A_log",
+   "ternary": false,
+   "cos": 0.9999991655349731,
+   "cos_control": 0.3124109208583832
+  },
+  {
+   "name": "model.layers.4.linear_attn.conv1d.weight",
+   "ternary": false,
+   "cos": 0.9953533411026001,
+   "cos_control": 0.1187533438205719
+  },
+  {
+   "name": "model.layers.4.linear_attn.dt_bias",
+   "ternary": false,
+   "cos": 1.0000001192092896,
+   "cos_control": 0.6610366702079773
+  },
+  {
+   "name": "model.layers.4.linear_attn.in_proj_a.weight",
+   "ternary": false,
+   "cos": 0.9767622947692871,
+   "cos_control": 0.014930959790945053
+  },
+  {
+   "name": "model.layers.4.linear_attn.in_proj_b.weight",
+   "ternary": false,
+   "cos": 0.9591968655586243,
+   "cos_control": 0.0016832833644002676
+  },
+  {
+   "name": "model.layers.4.linear_attn.in_proj_qkv.weight",
+   "ternary": true,
+   "cos": 0.8547669649124146,
+   "cos_control": -0.0004815229622181505
+  },
+  {
+   "name": "model.layers.4.linear_attn.in_proj_z.weight",
+   "ternary": true,
+   "cos": 0.856336236000061,
+   "cos_control": -0.0008467839797958732
+  },
+  {
+   "name": "model.layers.4.linear_attn.norm.weight",
+   "ternary": false,
+   "cos": 0.9998970031738281,
+   "cos_control": 0.9747617244720459
+  },
+  {
+   "name": "model.layers.4.linear_attn.out_proj.weight",
+   "ternary": true,
+   "cos": 0.8533932566642761,
+   "cos_control": 0.0014589829370379448
+  },
+  {
+   "name": "model.layers.4.post_attention_layernorm.weight",
+   "ternary": false,
+   "cos": 0.9943660497665405,
+   "cos_control": 0.4361133873462677
+  },
+  {
+   "name": "model.layers.5.input_layernorm.weight",
+   "ternary": false,
+   "cos": 0.9977349042892456,
+   "cos_control": 0.8618680238723755
+  },
+  {
+   "name": "model.layers.5.linear_attn.A_log",
+   "ternary": false,
+   "cos": 0.9999979138374329,
+   "cos_control": 0.19531750679016113
+  },
+  {
+   "name": "model.layers.5.linear_attn.conv1d.weight",
+   "ternary": false,
+   "cos": 0.9955110549926758,
+   "cos_control": 0.09063007682561874
+  },
+  {
+   "name": "model.layers.5.linear_attn.dt_bias",
+   "ternary": false,
+   "cos": 1.0,
+   "cos_control": 0.6909325122833252
+  },
+  {
+   "name": "model.layers.5.linear_attn.in_proj_a.weight",
+   "ternary": false,
+   "cos": 0.9690300226211548,
+   "cos_control": 0.004253526218235493
+  },
+  {
+   "name": "model.layers.5.linear_attn.in_proj_b.weight",
+   "ternary": false,
+   "cos": 0.9515040516853333,
+   "cos_control": 0.005152610130608082
+  },
+  {
+   "name": "model.layers.5.linear_attn.in_proj_qkv.weight",
+   "ternary": true,
+   "cos": 0.8543704748153687,
+   "cos_control": 5.5894623073982075e-05
+  },
+  {
+   "name": "model.layers.5.linear_attn.in_proj_z.weight",
+   "ternary": true,
+   "cos": 0.8546788692474365,
+   "cos_control": -0.0006463592289946973
+  },
+  {
+   "name": "model.layers.5.linear_attn.norm.weight",
+   "ternary": false,
+   "cos": 0.9998975992202759,
+   "cos_control": 0.989933431148529
+  },
+  {
+   "name": "model.layers.5.linear_attn.out_proj.weight",
+   "ternary": true,
+   "cos": 0.8524377346038818,
+   "cos_control": 0.0026332733687013388
+  },
+  {
+   "name": "model.layers.5.post_attention_layernorm.weight",
+   "ternary": false,
+   "cos": 0.9869469404220581,
+   "cos_control": 0.3545283377170563
+  },
+  {
+   "name": "model.layers.6.input_layernorm.weight",
+   "ternary": false,
+   "cos": 0.9960767030715942,
+   "cos_control": 0.6374467015266418
+  },
+  {
+   "name": "model.layers.6.linear_attn.A_log",
+   "ternary": false,
+   "cos": 0.999997079372406,
+   "cos_control": -0.14148172736167908
+  },
+  {
+   "name": "model.layers.6.linear_attn.conv1d.weight",
+   "ternary": false,
+   "cos": 0.9969388842582703,
+   "cos_control": 0.1049175038933754
+  },
+  {
+   "name": "model.layers.6.linear_attn.dt_bias",
+   "ternary": false,
+   "cos": 1.0,
+   "cos_control": 0.7908037304878235
+  },
+  {
+   "name": "model.layers.6.linear_attn.in_proj_a.weight",
+   "ternary": false,
+   "cos": 0.9697883129119873,
+   "cos_control": 0.0051067848689854145
+  },
+  {
+   "name": "model.layers.6.linear_attn.in_proj_b.weight",
+   "ternary": false,
+   "cos": 0.947464644908905,
+   "cos_control": -0.0021114677656441927
+  },
+  {
+   "name": "model.layers.6.linear_attn.in_proj_qkv.weight",
+   "ternary": true,
+   "cos": 0.8585264682769775,
+   "cos_control": 5.367145149648422e-06
+  },
+  {
+   "name": "model.layers.6.linear_attn.in_proj_z.weight",
+   "ternary": true,
+   "cos": 0.8489511013031006,
+   "cos_control": -0.00031139241764321923
+  },
+  {
+   "name": "model.layers.6.linear_attn.norm.weight",
+   "ternary": false,
+   "cos": 0.9999068379402161,
+   "cos_control": 0.9874783158302307
+  },
+  {
+   "name": "model.layers.6.linear_attn.out_proj.weight",
+   "ternary": true,
+   "cos": 0.8539828062057495,
+   "cos_control": 0.0022042137570679188
+  },
+  {
+   "name": "model.layers.6.post_attention_layernorm.weight",
+   "ternary": false,
+   "cos": 0.9656469225883484,
+   "cos_control": 0.6534916758537292
+  },
+  {
+   "name": "model.layers.7.input_layernorm.weight",
+   "ternary": false,
+   "cos": 0.9891080856323242,
+   "cos_control": 0.5718992948532104
+  },
+  {
+   "name": "model.layers.7.post_attention_layernorm.weight",
+   "ternary": false,
+   "cos": 0.9949511289596558,
+   "cos_control": 0.49936720728874207
+  },
+  {
+   "name": "model.layers.7.self_attn.k_norm.weight",
+   "ternary": false,
+   "cos": 0.9997550249099731,
+   "cos_control": 0.8471605181694031
+  },
+  {
+   "name": "model.layers.7.self_attn.k_proj.weight",
+   "ternary": true,
+   "cos": 0.8335599899291992,
+   "cos_control": 0.000157553018652834
+  },
+  {
+   "name": "model.layers.7.self_attn.o_proj.weight",
+   "ternary": true,
+   "cos": 0.8577330112457275,
+   "cos_control": -0.0011507082963362336
+  },
+  {
+   "name": "model.layers.7.self_attn.q_norm.weight",
+   "ternary": false,
+   "cos": 0.9997288584709167,
+   "cos_control": 0.9137586951255798
+  },
+  {
+   "name": "model.layers.7.self_attn.q_proj.weight",
+   "ternary": true,
+   "cos": 0.8627650141716003,
+   "cos_control": -0.0002576376427896321
+  },
+  {
+   "name": "model.layers.7.self_attn.v_proj.weight",
+   "ternary": true,
+   "cos": 0.8422809839248657,
+   "cos_control": 0.0010882980423048139
+  },
+  {
+   "name": "model.layers.8.input_layernorm.weight",
+   "ternary": false,
+   "cos": 0.9976258277893066,
+   "cos_control": 0.6659981608390808
+  },
+  {
+   "name": "model.layers.8.linear_attn.A_log",
+   "ternary": false,
+   "cos": 0.9999995827674866,
+   "cos_control": 0.3561525344848633
+  },
+  {
+   "name": "model.layers.8.linear_attn.conv1d.weight",
+   "ternary": false,
+   "cos": 0.9973915815353394,
+   "cos_control": 0.16293282806873322
+  },
+  {
+   "name": "model.layers.8.linear_attn.dt_bias",
+   "ternary": false,
+   "cos": 1.0,
+   "cos_control": 0.7161552309989929
+  },
+  {
+   "name": "model.layers.8.linear_attn.in_proj_a.weight",
+   "ternary": false,
+   "cos": 0.9713108539581299,
+   "cos_control": 0.0118417888879776
+  },
+  {
+   "name": "model.layers.8.linear_attn.in_proj_b.weight",
+   "ternary": false,
+   "cos": 0.945087730884552,
+   "cos_control": 0.004512209445238113
+  },
+  {
+   "name": "model.layers.8.linear_attn.in_proj_qkv.weight",
+   "ternary": true,
+   "cos": 0.8550757169723511,
+   "cos_control": 0.0005231879185885191
+  },
+  {
+   "name": "model.layers.8.linear_attn.in_proj_z.weight",
+   "ternary": true,
+   "cos": 0.8520112633705139,
+   "cos_control": -0.0004310437652748078
+  },
+  {
+   "name": "model.layers.8.linear_attn.norm.weight",
+   "ternary": false,
+   "cos": 0.9999184012413025,
+   "cos_control": 0.9797045588493347
+  },
+  {
+   "name": "model.layers.8.linear_attn.out_proj.weight",
+   "ternary": true,
+   "cos": 0.8517239689826965,
+   "cos_control": 0.0021844939328730106
+  },
+  {
+   "name": "model.layers.8.post_attention_layernorm.weight",
+   "ternary": false,
+   "cos": 0.9956554174423218,
+   "cos_control": 0.5729543566703796
+  },
+  {
+   "name": "model.layers.9.input_layernorm.weight",
+   "ternary": false,
+   "cos": 0.998219907283783,
+   "cos_control": 0.646507740020752
+  },
+  {
+   "name": "model.layers.9.linear_attn.A_log",
+   "ternary": false,
+   "cos": 0.9999972581863403,
+   "cos_control": 0.3027399182319641
+  },
+  {
+   "name": "model.layers.9.linear_attn.conv1d.weight",
+   "ternary": false,
+   "cos": 0.997616708278656,
+   "cos_control": 0.04823855310678482
+  },
+  {
+   "name": "model.layers.9.linear_attn.dt_bias",
+   "ternary": false,
+   "cos": 1.0,
+   "cos_control": 0.8746939897537231
+  },
+  {
+   "name": "model.layers.9.linear_attn.in_proj_a.weight",
+   "ternary": false,
+   "cos": 0.9707884192466736,
+   "cos_control": 0.004750804975628853
+  },
+  {
+   "name": "model.layers.9.linear_attn.in_proj_b.weight",
+   "ternary": false,
+   "cos": 0.9485437870025635,
+   "cos_control": -0.002133561298251152
+  },
+  {
+   "name": "model.layers.9.linear_attn.in_proj_qkv.weight",
+   "ternary": true,
+   "cos": 0.8565621376037598,
+   "cos_control": -0.0003265476552769542
+  },
+  {
+   "name": "model.layers.9.linear_attn.in_proj_z.weight",
+   "ternary": true,
+   "cos": 0.851113498210907,
+   "cos_control": -0.000679851567838341
+  },
+  {
+   "name": "model.layers.9.linear_attn.norm.weight",
+   "ternary": false,
+   "cos": 0.9999465942382812,
+   "cos_control": 0.9865213632583618
+  },
+  {
+   "name": "model.layers.9.linear_attn.out_proj.weight",
+   "ternary": true,
+   "cos": 0.8520849943161011,
+   "cos_control": 0.0016608971636742353
+  },
+  {
+   "name": "model.layers.9.post_attention_layernorm.weight",
+   "ternary": false,
+   "cos": 0.9941726922988892,
+   "cos_control": 0.5890887379646301
+  },
+  {
+   "name": "model.norm.weight",
+   "ternary": false,
+   "cos": 0.9999688863754272,
+   "cos_control": 0.9826211929321289
+  }
+ ],
+ "g1_failed": [],
+ "nll": {
+  "az": {
+   "llama_bf16": [
+    1.6685555169171893,
+    1.9631775722253868,
+    2.3968125076469255,
+    2.0120346139192167
+   ],
+   "llama_ternary": [
+    2.659091022650669,
+    3.350174074030752,
+    4.334758332324821,
+    3.3814471606226366
+   ],
+   "torch_bf16": [
+    1.6681241989135742,
+    1.9632353782653809,
+    2.3976166248321533,
+    2.012491226196289
+   ],
+   "torch_student": [
+    2.6616172790527344,
+    3.351243495941162,
+    4.333249568939209,
+    3.3820993900299072
+   ]
+  },
+  "en": {
+   "llama_bf16": [
+    2.476076108403184,
+    2.1907149691715295,
+    2.402155168670327,
+    2.41004692035521
+   ],
+   "llama_ternary": [
+    2.801838010567418,
+    2.599662565672185,
+    2.9795496436427404,
+    2.9598656137134807
+   ],
+   "torch_bf16": [
+    2.476093053817749,
+    2.190727472305298,
+    2.4017608165740967,
+    2.4100944995880127
+   ],
+   "torch_student": [
+    2.8033030033111572,
+    2.598961353302002,
+    2.9807755947113037,
+    2.9594082832336426
+   ]
+  }
+ },
+ "g2": {
+  "az_teacher": {
+   "diff": 0.0002218043746697873,
+   "tolerance": 0.02,
+   "passed": true
+  },
+  "az_student": {
+   "diff": 0.0006847860835335062,
+   "tolerance": 0.03,
+   "passed": true
+  },
+  "en_teacher": {
+   "diff": -7.933107877367007e-05,
+   "tolerance": 0.02,
+   "passed": true
+  },
+  "en_student": {
+   "diff": 0.000383100240570311,
+   "tolerance": 0.03,
+   "passed": true
+  }
+ },
+ "g3": {
+  "A": {
+   "calibration": [
+    -0.0015723705291748047,
+    -0.004077911376953125,
+    0.06424474716186523,
+    1.438676357269287,
+    0.2558019161224365,
+    0.6887974739074707,
+    0.3353548049926758
+   ],
+   "lang": {
+    "az": {
+     "torch": [
+      2.99697208404541,
+      3.7267158031463623,
+      4.641217231750488,
+      3.5290725231170654
+     ],
+     "llama": [
+      3.0001275999392694,
+      3.729948621744279,
+      4.640994600003575,
+      3.5257804326999125
+     ],
+     "diff": -0.0007184030819273879,
+     "moved": 0.29144197702407837,
+     "moved_llama": 0.29284516618953926,
+     "passed": false
+    },
+    "en": {
+     "torch": [
+      2.809075355529785,
+      2.669746160507202,
+      2.9329206943511963,
+      3.1357362270355225
+     ],
+     "llama": [
+      2.8115690218806653,
+      2.6707560832241595,
+      2.935219473371707,
+      3.135310924670618
+     ],
+     "diff": -0.0013442664308609409,
+     "moved": 0.051257550716400146,
+     "moved_llama": 0.0529849173878314,
+     "passed": false
+    }
+   }
+  },
+  "B": {
+   "calibration": [
+    0.009610414505004883,
+    0.048186302185058594,
+    0.33210301399230957
+   ],
+   "lang": {
+    "az": {
+     "torch": [
+      2.993720293045044,
+      3.7684810161590576,
+      4.564015865325928,
+      3.5457355976104736
+     ],
+     "llama": [
+      3.00089890350535,
+      3.7680443284321763,
+      4.5625449587529685,
+      3.5431288190859913
+     ],
+     "diff": -0.0006660594089957783,
+     "moved": 0.28593575954437256,
+     "moved_llama": 0.28728660503690184,
+     "passed": false
+    },
+    "en": {
+     "torch": [
+      2.8571970462799072,
+      2.7693886756896973,
+      3.1355364322662354,
+      3.2287254333496094
+     ],
+     "llama": [
+      2.8601244409049515,
+      2.7722492785086246,
+      3.134674549740601,
+      3.231251255931589
+     ],
+     "diff": -0.0018629843750792574,
+     "moved": 0.16209983825683594,
+     "moved_llama": 0.1643459228724855,
+     "passed": false
+    }
+   }
+  }
+ },
+ "errors": [],
+ "base": "Qwen/Qwen3.5-4B@851bf6e806efd8d0a36b00ddf55e13ccb7b8cd0a",
+ "fork_commit": "30256a29ac568755d53fc5ee2eea3facd0a780a9",
+ "pins": "numpy==2.5.5 transformers==5.16.1 peft==0.20.0 accelerate==1.14.0",
+ "ctx": 512,
+ "chunks": 4,
+ "skip": 200,
+ "add_bos": false
+}

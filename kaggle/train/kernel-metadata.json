@@ -1,0 +1,15 @@
+{
+  "id": "<kaggle-user>/az-1bit-train",
+  "title": "az-1bit-train",
+  "code_file": "train.py",
+  "language": "python",
+  "kernel_type": "script",
+  "is_private": true,
+  "enable_gpu": true,
+  "machine_shape": "NvidiaTeslaT4",
+  "enable_tpu": false,
+  "enable_internet": true,
+  "dataset_sources": ["<kaggle-user>/az-1bit-code"],
+  "competition_sources": [],
+  "kernel_sources": ["<kaggle-user>/az-1bit-teacher"]
+}

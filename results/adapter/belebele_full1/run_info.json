@@ -1,0 +1,44 @@
+{
+  "family": "qwen35_4b",
+  "fork_commit": "30256a29ac568755d53fc5ee2eea3facd0a780a9",
+  "models": {
+    "ternary": {
+      "file": "Ternary-Bonsai-2-4B-PQ2_0.gguf",
+      "sha256": "d406b1e912c0d2a4c124ad10bf38a76ae662fdc4d24b176451403dc7b7f30409",
+      "size": 1146465120,
+      "seconds": 957
+    },
+    "ternary_A": {
+      "file": "Ternary-Bonsai-2-4B-PQ2_0.gguf",
+      "sha256": "d406b1e912c0d2a4c124ad10bf38a76ae662fdc4d24b176451403dc7b7f30409",
+      "size": 1146465120,
+      "seconds": 957,
+      "lora": {
+        "file": "results/train/full1/lora_A.gguf",
+        "sha256": "8d6614ece89cbf44c942f87b13b44e9f0ff45814b555846a9f1b2915f0dae8d8",
+        "size": 30292768
+      }
+    },
+    "ternary_B": {
+      "file": "Ternary-Bonsai-2-4B-PQ2_0.gguf",
+      "sha256": "d406b1e912c0d2a4c124ad10bf38a76ae662fdc4d24b176451403dc7b7f30409",
+      "size": 1146465120,
+      "seconds": 1159,
+      "lora": {
+        "file": "results/train/full1/lora_B.gguf",
+        "sha256": "be2232282d42d3bcd5b3d3c18a1b20b43be7b69e0acfa4c686f4f98a374a7876",
+        "size": 30501952
+      }
+    }
+  },
+  "errors": [],
+  "data": {
+    "facebook/belebele": "c8e56b6fb6e58e7000e648ffb8828375ac7c059b",
+    "jafarisbarov/TUMLU-mini": "3523de73e1d1d784118d328f40b49d53afd6f334",
+    "az_eval_sha256": "231d191315a96cb71c37bfd9bbe732f04140a32bc9e5f1ae88aa8c542cd68cdc"
+  },
+  "gpus": [
+    "NVIDIA GeForce RTX 3060 Laptop GPU, 6144 MiB"
+  ],
+  "build_seconds": 0
+}

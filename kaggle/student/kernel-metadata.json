@@ -1,0 +1,14 @@
+{
+  "id": "<kaggle-user>/az-1bit-student",
+  "title": "az-1bit-student",
+  "code_file": "check.py",
+  "language": "python",
+  "kernel_type": "script",
+  "is_private": true,
+  "enable_gpu": false,
+  "enable_tpu": false,
+  "enable_internet": true,
+  "dataset_sources": ["<kaggle-user>/az-1bit-code"],
+  "competition_sources": [],
+  "kernel_sources": []
+}

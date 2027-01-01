@@ -1,0 +1,222 @@
+[{"stream_name":"stdout","time":4.480005002,"data":"+ git clone -q https://github.com/PrismML-Eng/llama.cpp /tmp/w/llama.cpp \u0026\u0026 git -C /tmp/w/llama.cpp checkout -q 30256a29ac568755d53fc5ee2eea3facd0a780a9 \u0026\u0026 pip install -q numpy==2.5.5 /tmp/w/llama.cpp/gguf-py\n"}
+,{"stream_name":"stderr","time":55.447300185,"data":"ERROR: pip's dependency resolver does not currently take into account all the packages that are installed. This behaviour is the source of the following dependency conflicts.\n"}
+,{"stream_name":"stderr","time":55.44733163,"data":"bigframes 2.51.0 requires google-cloud-bigquery-storage\u003c3.0.0,\u003e=2.30.0, which is not installed.\n"}
+,{"stream_name":"stderr","time":55.44734056,"data":"ydata-profiling 4.18.4 requires numpy\u003c2.4,\u003e=1.22, but you have numpy 2.5.5 which is incompatible.\n"}
+,{"stream_name":"stderr","time":55.447346378,"data":"dopamine-rl 4.1.2 requires gym\u003c=0.25.2, but you have gym 0.26.2 which is incompatible.\n"}
+,{"stream_name":"stderr","time":55.447362395,"data":"moviepy 1.0.3 requires decorator\u003c5.0,\u003e=4.0.2, but you have decorator 5.3.1 which is incompatible.\n"}
+,{"stream_name":"stderr","time":55.447368554,"data":"ydf 0.15.0 requires protobuf\u003c7.0.0,\u003e=5.29.1, but you have protobuf 7.36.2 which is incompatible.\n"}
+,{"stream_name":"stderr","time":55.447373806,"data":"numba 0.61.2 requires numpy\u003c2.3,\u003e=1.24, but you have numpy 2.5.5 which is incompatible.\n"}
+,{"stream_name":"stderr","time":55.447378851,"data":"gradio 6.30.0 requires pillow\u003c13.0,\u003e=8.0, but you have pillow 13.0.0 which is incompatible.\n"}
+,{"stream_name":"stdout","time":55.823543424,"data":"+ cmake -S . -B build -DCMAKE_BUILD_TYPE=Release -DLLAMA_CURL=OFF \u0026\u0026 cmake --build build -j4 --target llama-perplexity\n"}
+,{"stream_name":"stdout","time":56.726948097,"data":"-- The C compiler identification is GNU 13.3.0\n"}
+,{"stream_name":"stdout","time":57.100562782,"data":"-- The CXX compiler identification is GNU 13.3.0\n"}
+,{"stream_name":"stdout","time":57.133703697,"data":"-- Detecting C compiler ABI info\n"}
+,{"stream_name":"stdout","time":57.276811428,"data":"-- Detecting C compiler ABI info - done\n"}
+,{"stream_name":"stdout","time":57.300503932,"data":"-- Check for working C compiler: /usr/bin/cc - skipped\n"}
+,{"stream_name":"stdout","time":57.302005354,"data":"-- Detecting C compile features\n"}
+,{"stream_name":"stdout","time":57.303689363,"data":"-- Detecting C compile features - done\n"}
+,{"stream_name":"stdout","time":57.332702318,"data":"-- Detecting CXX compiler ABI info\n"}
+,{"stream_name":"stdout","time":57.439025981,"data":"-- Detecting CXX compiler ABI info - done\n"}
+,{"stream_name":"stdout","time":57.46366049,"data":"-- Check for working CXX compiler: /usr/bin/c++ - skipped\n"}
+,{"stream_name":"stdout","time":57.464252482,"data":"-- Detecting CXX compile features\n"}
+,{"stream_name":"stdout","time":57.465205176,"data":"-- Detecting CXX compile features - done\n"}
+,{"stream_name":"stderr","time":57.479082328,"data":"CMAKE_BUILD_TYPE=Release\n"}
+,{"stream_name":"stdout","time":57.479105802,"data":"-- llama.cpp version: 0.7.0-dev\n"}
+,{"stream_name":"stdout","time":57.486294609,"data":"-- Found Git: /usr/bin/git (found version \"2.43.0\")\n"}
+,{"stream_name":"stdout","time":57.865350696,"data":"-- The ASM compiler identification is GNU\n"}
+,{"stream_name":"stdout","time":57.868969613,"data":"-- Found assembler: /usr/bin/cc\n"}
+,{"stream_name":"stdout","time":57.895048574,"data":"-- Performing Test CMAKE_HAVE_LIBC_PTHREAD\n"}
+,{"stream_name":"stdout","time":58.03696871,"data":"-- Performing Test CMAKE_HAVE_LIBC_PTHREAD - Success\n"}
+,{"stream_name":"stdout","time":58.038612917,"data":"-- Found Threads: TRUE\n"}
+,{"stream_name":"stdout","time":58.050935339,"data":"-- Warning: ccache not found - consider installing it for faster compilation or disable this warning with GGML_CCACHE=OFF\n"}
+,{"stream_name":"stdout","time":58.077928019,"data":"-- CMAKE_SYSTEM_PROCESSOR: x86_64\n"}
+,{"stream_name":"stdout","time":58.078077216,"data":"-- GGML_SYSTEM_ARCH: x86\n"}
+,{"stream_name":"stdout","time":58.427450289,"data":"-- Found OpenMP_C: -fopenmp (found version \"4.5\")\n"}
+,{"stream_name":"stdout","time":58.536088752,"data":"-- Found OpenMP_CXX: -fopenmp (found version \"4.5\")\n"}
+,{"stream_name":"stdout","time":58.53678463,"data":"-- Found OpenMP: TRUE (found version \"4.5\")\n"}
+,{"stream_name":"stdout","time":58.542856834,"data":"-- Including CPU backend\n"}
+,{"stream_name":"stdout","time":58.543637209,"data":"-- x86 detected\n"}
+,{"stream_name":"stdout","time":58.543665204,"data":"-- Adding CPU backend variant ggml-cpu: -march=native \n"}
+,{"stream_name":"stdout","time":58.555285097,"data":"-- ggml version: 0.27.0\n"}
+,{"stream_name":"stdout","time":58.555312396,"data":"-- ggml commit:  30256a29a\n"}
+,{"stream_name":"stdout","time":58.653905889,"data":"-- Found OpenSSL: /usr/lib/x86_64-linux-gnu/libcrypto.so (found version \"3.0.13\")\n"}
+,{"stream_name":"stdout","time":58.654796625,"data":"-- Performing Test OPENSSL_VERSION_SUPPORTED\n"}
+,{"stream_name":"stdout","time":58.737958667,"data":"-- Performing Test OPENSSL_VERSION_SUPPORTED - Success\n"}
+,{"stream_name":"stdout","time":58.738046657,"data":"-- OpenSSL found: 3.0.13\n"}
+,{"stream_name":"stdout","time":58.827231715,"data":"-- Generating embedded license file for target: llama-app\n"}
+,{"stream_name":"stdout","time":58.839324131,"data":"-- Configuring done (2.6s)\n"}
+,{"stream_name":"stdout","time":59.328798289,"data":"-- Generating done (0.5s)\n"}
+,{"stream_name":"stdout","time":59.329799485,"data":"-- Build files have been written to: /tmp/w/llama.cpp/build\n"}
+,{"stream_name":"stdout","time":59.622444686,"data":"[  0%] Building CXX object common/CMakeFiles/llama-common-base.dir/build-info.cpp.o\n"}
+,{"stream_name":"stdout","time":59.622798059,"data":"[  0%] Building CXX object vendor/cpp-httplib/CMakeFiles/cpp-httplib.dir/httplib.cpp.o\n"}
+,{"stream_name":"stdout","time":59.623241182,"data":"[  0%] Building C object ggml/src/CMakeFiles/ggml-base.dir/ggml.c.o\n"}
+,{"stream_name":"stdout","time":59.623750609,"data":"[  0%] Building CXX object ggml/src/CMakeFiles/ggml-base.dir/ggml.cpp.o\n"}
+,{"stream_name":"stdout","time":60.236505894,"data":"[  0%] Building C object ggml/src/CMakeFiles/ggml-base.dir/ggml-alloc.c.o\n"}
+,{"stream_name":"stdout","time":60.337971846,"data":"[  0%] Linking CXX static library libllama-common-base.a\n"}
+,{"stream_name":"stdout","time":60.37397418,"data":"[  0%] Built target llama-common-base\n"}
+,{"stream_name":"stdout","time":60.380170246,"data":"[  0%] Building CXX object ggml/src/CMakeFiles/ggml-base.dir/ggml-backend.cpp.o\n"}
+,{"stream_name":"stdout","time":61.176908545,"data":"[  3%] Building CXX object ggml/src/CMakeFiles/ggml-base.dir/ggml-backend-meta.cpp.o\n"}
+,{"stream_name":"stdout","time":64.718439272,"data":"[  3%] Building CXX object ggml/src/CMakeFiles/ggml-base.dir/ggml-opt.cpp.o\n"}
+,{"stream_name":"stdout","time":65.145979785,"data":"[  3%] Building CXX object ggml/src/CMakeFiles/ggml-base.dir/ggml-threading.cpp.o\n"}
+,{"stream_name":"stdout","time":65.409548781,"data":"[  3%] Building C object ggml/src/CMakeFiles/ggml-base.dir/ggml-quants.c.o\n"}
+,{"stream_name":"stdout","time":67.294916004,"data":"[  3%] Building CXX object ggml/src/CMakeFiles/ggml-base.dir/gguf.cpp.o\n"}
+,{"stream_name":"stdout","time":77.662064573,"data":"[  7%] Linking CXX shared library ../../bin/libggml-base.so\n"}
+,{"stream_name":"stdout","time":77.793535959,"data":"[  7%] Built target ggml-base\n"}
+,{"stream_name":"stdout","time":77.809197989,"data":"[  7%] Building C object ggml/src/CMakeFiles/ggml-cpu.dir/ggml-cpu/ggml-cpu.c.o\n"}
+,{"stream_name":"stdout","time":77.809227672,"data":"[  7%] Building CXX object ggml/src/CMakeFiles/ggml-cpu.dir/ggml-cpu/ggml-cpu.cpp.o\n"}
+,{"stream_name":"stdout","time":77.809232634,"data":"[  7%] Building CXX object ggml/src/CMakeFiles/ggml-cpu.dir/ggml-cpu/repack.cpp.o\n"}
+,{"stream_name":"stdout","time":80.323095025,"data":"[  7%] Building CXX object ggml/src/CMakeFiles/ggml-cpu.dir/ggml-cpu/hbm.cpp.o\n"}
+,{"stream_name":"stdout","time":80.351249801,"data":"[ 10%] Building C object ggml/src/CMakeFiles/ggml-cpu.dir/ggml-cpu/quants.c.o\n"}
+,{"stream_name":"stdout","time":80.763859557,"data":"[ 10%] Building CXX object ggml/src/CMakeFiles/ggml-cpu.dir/ggml-cpu/traits.cpp.o\n"}
+,{"stream_name":"stdout","time":82.586519153,"data":"[ 10%] Building CXX object ggml/src/CMakeFiles/ggml-cpu.dir/ggml-cpu/amx/amx.cpp.o\n"}
+,{"stream_name":"stdout","time":84.503087692,"data":"[ 10%] Building CXX object ggml/src/CMakeFiles/ggml-cpu.dir/ggml-cpu/amx/mmq.cpp.o\n"}
+,{"stream_name":"stdout","time":84.511914469,"data":"[ 10%] Building CXX object ggml/src/CMakeFiles/ggml-cpu.dir/ggml-cpu/tiled/tiled.cpp.o\n"}
+,{"stream_name":"stdout","time":86.324399893,"data":"[ 14%] Building CXX object ggml/src/CMakeFiles/ggml-cpu.dir/ggml-cpu/tiled/tiled-kernel.cpp.o\n"}
+,{"stream_name":"stdout","time":88.931068226,"data":"[ 14%] Building CXX object ggml/src/CMakeFiles/ggml-cpu.dir/ggml-cpu/binary-ops.cpp.o\n"}
+,{"stream_name":"stdout","time":93.858343823,"data":"[ 14%] Building CXX object ggml/src/CMakeFiles/ggml-cpu.dir/ggml-cpu/unary-ops.cpp.o\n"}
+,{"stream_name":"stdout","time":94.605260827,"data":"[ 14%] Building CXX object ggml/src/CMakeFiles/ggml-cpu.dir/ggml-cpu/vec.cpp.o\n"}
+,{"stream_name":"stdout","time":96.452936957,"data":"[ 14%] Building CXX object ggml/src/CMakeFiles/ggml-cpu.dir/ggml-cpu/ops.cpp.o\n"}
+,{"stream_name":"stdout","time":96.593322974,"data":"[ 17%] Building CXX object ggml/src/CMakeFiles/ggml-cpu.dir/ggml-cpu/llamafile/sgemm.cpp.o\n"}
+,{"stream_name":"stdout","time":100.446068939,"data":"[ 17%] Building C object ggml/src/CMakeFiles/ggml-cpu.dir/ggml-cpu/arch/x86/quants.c.o\n"}
+,{"stream_name":"stdout","time":103.420033036,"data":"[ 17%] Building CXX object ggml/src/CMakeFiles/ggml-cpu.dir/ggml-cpu/arch/x86/repack.cpp.o\n"}
+,{"stream_name":"stdout","time":106.501323519,"data":"[ 17%] Linking CXX static library libcpp-httplib.a\n"}
+,{"stream_name":"stdout","time":106.551942239,"data":"[ 17%] Built target cpp-httplib\n"}
+,{"stream_name":"stdout","time":114.38303091,"data":"[ 17%] Linking CXX shared library ../../bin/libggml-cpu.so\n"}
+,{"stream_name":"stdout","time":114.517411484,"data":"[ 17%] Built target ggml-cpu\n"}
+,{"stream_name":"stdout","time":114.529975726,"data":"[ 17%] Building CXX object ggml/src/CMakeFiles/ggml.dir/ggml-backend-dl.cpp.o\n"}
+,{"stream_name":"stdout","time":114.530277458,"data":"[ 17%] Building CXX object ggml/src/CMakeFiles/ggml.dir/ggml-backend-reg.cpp.o\n"}
+,{"stream_name":"stdout","time":116.451352131,"data":"[ 21%] Linking CXX shared library ../../bin/libggml.so\n"}
+,{"stream_name":"stdout","time":116.562054246,"data":"[ 21%] Built target ggml\n"}
+,{"stream_name":"stdout","time":116.578711794,"data":"[ 21%] Building CXX object src/CMakeFiles/llama.dir/Unity/unity_10_cxx.cxx.o\n"}
+,{"stream_name":"stdout","time":116.578743796,"data":"[ 21%] Building CXX object src/CMakeFiles/llama.dir/Unity/unity_9_cxx.cxx.o\n"}
+,{"stream_name":"stdout","time":116.578841689,"data":"[ 21%] Building CXX object src/CMakeFiles/llama.dir/Unity/unity_8_cxx.cxx.o\n"}
+,{"stream_name":"stdout","time":116.580449727,"data":"[ 21%] Building CXX object src/CMakeFiles/llama.dir/Unity/unity_7_cxx.cxx.o\n"}
+,{"stream_name":"stdout","time":121.506231374,"data":"[ 25%] Building CXX object src/CMakeFiles/llama.dir/Unity/unity_6_cxx.cxx.o\n"}
+,{"stream_name":"stdout","time":122.371188541,"data":"[ 25%] Building CXX object src/CMakeFiles/llama.dir/Unity/unity_5_cxx.cxx.o\n"}
+,{"stream_name":"stdout","time":125.022984321,"data":"[ 25%] Building CXX object src/CMakeFiles/llama.dir/Unity/unity_4_cxx.cxx.o\n"}
+,{"stream_name":"stdout","time":125.624786869,"data":"[ 25%] Building CXX object src/CMakeFiles/llama.dir/Unity/unity_3_cxx.cxx.o\n"}
+,{"stream_name":"stdout","time":130.07830876,"data":"[ 25%] Building CXX object src/CMakeFiles/llama.dir/Unity/unity_2_cxx.cxx.o\n"}
+,{"stream_name":"stdout","time":130.475428344,"data":"[ 28%] Building CXX object src/CMakeFiles/llama.dir/Unity/unity_1_cxx.cxx.o\n"}
+,{"stream_name":"stdout","time":132.074996783,"data":"[ 28%] Building CXX object src/CMakeFiles/llama.dir/Unity/unity_0_cxx.cxx.o\n"}
+,{"stream_name":"stdout","time":136.701166213,"data":"[ 28%] Building CXX object src/CMakeFiles/llama.dir/llama.cpp.o\n"}
+,{"stream_name":"stdout","time":138.031070975,"data":"[ 28%] Building CXX object src/CMakeFiles/llama.dir/llama-adapter.cpp.o\n"}
+,{"stream_name":"stdout","time":140.284308013,"data":"[ 28%] Building CXX object src/CMakeFiles/llama.dir/llama-arch.cpp.o\n"}
+,{"stream_name":"stdout","time":140.406977663,"data":"[ 32%] Building CXX object src/CMakeFiles/llama.dir/llama-batch.cpp.o\n"}
+,{"stream_name":"stdout","time":142.809152635,"data":"[ 32%] Building CXX object src/CMakeFiles/llama.dir/llama-chat.cpp.o\n"}
+,{"stream_name":"stdout","time":145.425308119,"data":"[ 32%] Building CXX object src/CMakeFiles/llama.dir/llama-context.cpp.o\n"}
+,{"stream_name":"stdout","time":145.885083386,"data":"[ 32%] Building CXX object src/CMakeFiles/llama.dir/llama-cparams.cpp.o\n"}
+,{"stream_name":"stdout","time":146.652832058,"data":"[ 32%] Building CXX object src/CMakeFiles/llama.dir/llama-grammar.cpp.o\n"}
+,{"stream_name":"stdout","time":147.286186743,"data":"[ 35%] Building CXX object src/CMakeFiles/llama.dir/llama-graph.cpp.o\n"}
+,{"stream_name":"stdout","time":148.206255805,"data":"[ 35%] Building CXX object src/CMakeFiles/llama.dir/llama-hparams.cpp.o\n"}
+,{"stream_name":"stdout","time":149.177236949,"data":"[ 35%] Building CXX object src/CMakeFiles/llama.dir/llama-impl.cpp.o\n"}
+,{"stream_name":"stdout","time":150.593258023,"data":"[ 35%] Building CXX object src/CMakeFiles/llama.dir/llama-io.cpp.o\n"}
+,{"stream_name":"stdout","time":151.128296317,"data":"[ 39%] Building CXX object src/CMakeFiles/llama.dir/llama-kv-cache.cpp.o\n"}
+,{"stream_name":"stdout","time":158.396075429,"data":"[ 39%] Building CXX object src/CMakeFiles/llama.dir/llama-kv-cache-iswa.cpp.o\n"}
+,{"stream_name":"stdout","time":161.14492948,"data":"[ 39%] Building CXX object src/CMakeFiles/llama.dir/llama-kv-cache-dsa.cpp.o\n"}
+,{"stream_name":"stdout","time":161.165947862,"data":"[ 39%] Building CXX object src/CMakeFiles/llama.dir/llama-kv-cache-dsa-iswa.cpp.o\n"}
+,{"stream_name":"stdout","time":162.001069029,"data":"[ 39%] Building CXX object src/CMakeFiles/llama.dir/llama-kv-cache-msa.cpp.o\n"}
+,{"stream_name":"stdout","time":164.473614243,"data":"[ 42%] Building CXX object src/CMakeFiles/llama.dir/llama-kv-cache-dsv4.cpp.o\n"}
+,{"stream_name":"stdout","time":164.92518478,"data":"[ 42%] Building CXX object src/CMakeFiles/llama.dir/llama-memory.cpp.o\n"}
+,{"stream_name":"stdout","time":165.437602937,"data":"[ 42%] Building CXX object src/CMakeFiles/llama.dir/llama-moe-cache.cpp.o\n"}
+,{"stream_name":"stdout","time":166.611659537,"data":"[ 42%] Building CXX object src/CMakeFiles/llama.dir/llama-memory-hybrid.cpp.o\n"}
+,{"stream_name":"stdout","time":167.999341605,"data":"[ 42%] Building CXX object src/CMakeFiles/llama.dir/llama-memory-hybrid-iswa.cpp.o\n"}
+,{"stream_name":"stdout","time":170.39038854,"data":"[ 46%] Building CXX object src/CMakeFiles/llama.dir/llama-memory-hybrid-idx.cpp.o\n"}
+,{"stream_name":"stdout","time":170.419610042,"data":"[ 46%] Building CXX object src/CMakeFiles/llama.dir/llama-memory-recurrent.cpp.o\n"}
+,{"stream_name":"stdout","time":171.935682776,"data":"[ 46%] Building CXX object src/CMakeFiles/llama.dir/llama-mmap.cpp.o\n"}
+,{"stream_name":"stdout","time":173.993847558,"data":"[ 46%] Building CXX object src/CMakeFiles/llama.dir/llama-model-loader.cpp.o\n"}
+,{"stream_name":"stdout","time":175.339860394,"data":"[ 46%] Building CXX object src/CMakeFiles/llama.dir/llama-model-saver.cpp.o\n"}
+,{"stream_name":"stdout","time":176.495299565,"data":"[ 50%] Building CXX object src/CMakeFiles/llama.dir/llama-model.cpp.o\n"}
+,{"stream_name":"stdout","time":176.582906718,"data":"[ 50%] Building CXX object src/CMakeFiles/llama.dir/llama-quant.cpp.o\n"}
+,{"stream_name":"stdout","time":179.157446117,"data":"[ 50%] Building CXX object src/CMakeFiles/llama.dir/llama-sampler.cpp.o\n"}
+,{"stream_name":"stdout","time":190.209599163,"data":"[ 50%] Building CXX object src/CMakeFiles/llama.dir/llama-vocab.cpp.o\n"}
+,{"stream_name":"stdout","time":192.075174854,"data":"[ 50%] Building CXX object src/CMakeFiles/llama.dir/unicode-data.cpp.o\n"}
+,{"stream_name":"stdout","time":194.638090841,"data":"[ 53%] Building CXX object src/CMakeFiles/llama.dir/unicode.cpp.o\n"}
+,{"stream_name":"stdout","time":210.750030066,"data":"[ 53%] Linking CXX shared library ../bin/libllama.so\n"}
+,{"stream_name":"stdout","time":211.037327861,"data":"[ 53%] Built target llama\n"}
+,{"stream_name":"stdout","time":211.054443598,"data":"[ 53%] Building CXX object common/CMakeFiles/llama-common.dir/parsers/parsers.cpp.o\n"}
+,{"stream_name":"stdout","time":211.054474878,"data":"[ 53%] Building CXX object common/CMakeFiles/llama-common.dir/parsers/cohere2moe.cpp.o\n"}
+,{"stream_name":"stdout","time":211.054735787,"data":"[ 53%] Building CXX object common/CMakeFiles/llama-common.dir/parsers/deepseek.cpp.o\n"}
+,{"stream_name":"stdout","time":211.055497687,"data":"[ 57%] Building CXX object common/CMakeFiles/llama-common.dir/parsers/functionary-v3-2.cpp.o\n"}
+,{"stream_name":"stdout","time":215.352539676,"data":"[ 57%] Building CXX object common/CMakeFiles/llama-common.dir/parsers/gemma4.cpp.o\n"}
+,{"stream_name":"stdout","time":217.355756332,"data":"[ 57%] Building CXX object common/CMakeFiles/llama-common.dir/parsers/gigachat-v3.cpp.o\n"}
+,{"stream_name":"stdout","time":217.662025651,"data":"[ 57%] Building CXX object common/CMakeFiles/llama-common.dir/parsers/gpt-oss.cpp.o\n"}
+,{"stream_name":"stdout","time":219.708855795,"data":"[ 57%] Building CXX object common/CMakeFiles/llama-common.dir/parsers/harmony-xml.cpp.o\n"}
+,{"stream_name":"stdout","time":222.649157699,"data":"[ 60%] Building CXX object common/CMakeFiles/llama-common.dir/parsers/k2-horizon.cpp.o\n"}
+,{"stream_name":"stdout","time":223.636234804,"data":"[ 60%] Building CXX object common/CMakeFiles/llama-common.dir/parsers/kimi-k2.cpp.o\n"}
+,{"stream_name":"stdout","time":224.36244115,"data":"[ 60%] Building CXX object common/CMakeFiles/llama-common.dir/parsers/kimi-k3.cpp.o\n"}
+,{"stream_name":"stdout","time":227.665223056,"data":"[ 60%] Building CXX object common/CMakeFiles/llama-common.dir/parsers/ling3.cpp.o\n"}
+,{"stream_name":"stdout","time":229.993317695,"data":"[ 64%] Building CXX object common/CMakeFiles/llama-common.dir/parsers/lfm2.cpp.o\n"}
+,{"stream_name":"stdout","time":230.317670087,"data":"[ 64%] Building CXX object common/CMakeFiles/llama-common.dir/parsers/llm-jp-harmony.cpp.o\n"}
+,{"stream_name":"stdout","time":231.32357634,"data":"[ 64%] Building CXX object common/CMakeFiles/llama-common.dir/parsers/minicpm5.cpp.o\n"}
+,{"stream_name":"stdout","time":234.886379101,"data":"[ 64%] Building CXX object common/CMakeFiles/llama-common.dir/parsers/minimax-m3.cpp.o\n"}
+,{"stream_name":"stdout","time":236.325285693,"data":"[ 64%] Building CXX object common/CMakeFiles/llama-common.dir/parsers/ministral3.cpp.o\n"}
+,{"stream_name":"stdout","time":236.943938445,"data":"[ 67%] Building CXX object common/CMakeFiles/llama-common.dir/parsers/muse-glimmer.cpp.o\n"}
+,{"stream_name":"stdout","time":238.095290931,"data":"[ 67%] Building CXX object common/CMakeFiles/llama-common.dir/parsers/muse-spark.cpp.o\n"}
+,{"stream_name":"stdout","time":242.696794829,"data":"[ 67%] Building CXX object common/CMakeFiles/llama-common.dir/parsers/qwen3-coder.cpp.o\n"}
+,{"stream_name":"stdout","time":242.893753442,"data":"[ 67%] Building CXX object common/CMakeFiles/llama-common.dir/parsers/translate-gemma.cpp.o\n"}
+,{"stream_name":"stdout","time":243.888696094,"data":"[ 67%] Building CXX object common/CMakeFiles/llama-common.dir/arg.cpp.o\n"}
+,{"stream_name":"stdout","time":245.014687653,"data":"[ 71%] Building CXX object common/CMakeFiles/llama-common.dir/chat-auto-parser-generator.cpp.o\n"}
+,{"stream_name":"stdout","time":248.520945607,"data":"[ 71%] Building CXX object common/CMakeFiles/llama-common.dir/chat-auto-parser-helpers.cpp.o\n"}
+,{"stream_name":"stdout","time":249.869050738,"data":"[ 71%] Building CXX object common/CMakeFiles/llama-common.dir/chat-diff-analyzer.cpp.o\n"}
+,{"stream_name":"stdout","time":252.505580689,"data":"[ 71%] Building CXX object common/CMakeFiles/llama-common.dir/chat-peg-parser.cpp.o\n"}
+,{"stream_name":"stdout","time":254.092410191,"data":"[ 71%] Building CXX object common/CMakeFiles/llama-common.dir/chat.cpp.o\n"}
+,{"stream_name":"stdout","time":262.611057584,"data":"[ 75%] Building CXX object common/CMakeFiles/llama-common.dir/common.cpp.o\n"}
+,{"stream_name":"stdout","time":264.415027085,"data":"[ 75%] Building CXX object common/CMakeFiles/llama-common.dir/console.cpp.o\n"}
+,{"stream_name":"stdout","time":267.733514374,"data":"[ 75%] Building CXX object common/CMakeFiles/llama-common.dir/debug.cpp.o\n"}
+,{"stream_name":"stdout","time":269.668174589,"data":"[ 75%] Building CXX object common/CMakeFiles/llama-common.dir/download.cpp.o\n"}
+,{"stream_name":"stdout","time":276.599002105,"data":"[ 75%] Building CXX object common/CMakeFiles/llama-common.dir/fit.cpp.o\n"}
+,{"stream_name":"stdout","time":277.969873339,"data":"[ 78%] Building CXX object common/CMakeFiles/llama-common.dir/file-lock.cpp.o\n"}
+,{"stream_name":"stdout","time":279.399910632,"data":"[ 78%] Building CXX object common/CMakeFiles/llama-common.dir/hf-cache.cpp.o\n"}
+,{"stream_name":"stdout","time":282.843885271,"data":"[ 78%] Building CXX object common/CMakeFiles/llama-common.dir/imatrix-loader.cpp.o\n"}
+,{"stream_name":"stdout","time":283.257233359,"data":"[ 78%] Building CXX object common/CMakeFiles/llama-common.dir/json-schema-to-grammar.cpp.o\n"}
+,{"stream_name":"stdout","time":285.884975766,"data":"[ 78%] Building CXX object common/CMakeFiles/llama-common.dir/json-schema.cpp.o\n"}
+,{"stream_name":"stdout","time":286.715909347,"data":"[ 82%] Building CXX object common/CMakeFiles/llama-common.dir/json.cpp.o\n"}
+,{"stream_name":"stdout","time":287.809312326,"data":"[ 82%] Building CXX object common/CMakeFiles/llama-common.dir/kv-mean-center.cpp.o\n"}
+,{"stream_name":"stdout","time":288.600049383,"data":"[ 82%] Building CXX object common/CMakeFiles/llama-common.dir/llguidance.cpp.o\n"}
+,{"stream_name":"stdout","time":290.059657319,"data":"[ 82%] Building CXX object common/CMakeFiles/llama-common.dir/log.cpp.o\n"}
+,{"stream_name":"stdout","time":291.849392117,"data":"[ 82%] Building CXX object common/CMakeFiles/llama-common.dir/ngram-cache.cpp.o\n"}
+,{"stream_name":"stdout","time":292.911011874,"data":"[ 85%] Building CXX object common/CMakeFiles/llama-common.dir/ngram-map.cpp.o\n"}
+,{"stream_name":"stdout","time":294.796512892,"data":"[ 85%] Building CXX object common/CMakeFiles/llama-common.dir/ngram-mod.cpp.o\n"}
+,{"stream_name":"stdout","time":295.146715443,"data":"[ 85%] Building CXX object common/CMakeFiles/llama-common.dir/peg-parser.cpp.o\n"}
+,{"stream_name":"stdout","time":295.248199978,"data":"[ 85%] Building CXX object common/CMakeFiles/llama-common.dir/preset.cpp.o\n"}
+,{"stream_name":"stdout","time":298.542504504,"data":"[ 85%] Building CXX object common/CMakeFiles/llama-common.dir/reasoning-budget.cpp.o\n"}
+,{"stream_name":"stdout","time":301.191871639,"data":"[ 89%] Building CXX object common/CMakeFiles/llama-common.dir/sampling.cpp.o\n"}
+,{"stream_name":"stdout","time":301.897192918,"data":"[ 89%] Building CXX object common/CMakeFiles/llama-common.dir/speculative.cpp.o\n"}
+,{"stream_name":"stdout","time":307.707006902,"data":"[ 89%] Building CXX object common/CMakeFiles/llama-common.dir/subproc.cpp.o\n"}
+,{"stream_name":"stdout","time":308.453605032,"data":"[ 89%] Building CXX object common/CMakeFiles/llama-common.dir/trie.cpp.o\n"}
+,{"stream_name":"stdout","time":308.638558591,"data":"[ 89%] Building CXX object common/CMakeFiles/llama-common.dir/unicode.cpp.o\n"}
+,{"stream_name":"stdout","time":309.310887835,"data":"[ 92%] Building CXX object common/CMakeFiles/llama-common.dir/jinja/lexer.cpp.o\n"}
+,{"stream_name":"stdout","time":310.057750412,"data":"[ 92%] Building CXX object common/CMakeFiles/llama-common.dir/jinja/parser.cpp.o\n"}
+,{"stream_name":"stdout","time":310.114443602,"data":"[ 92%] Building CXX object common/CMakeFiles/llama-common.dir/jinja/runtime.cpp.o\n"}
+,{"stream_name":"stdout","time":312.831331314,"data":"[ 92%] Building CXX object common/CMakeFiles/llama-common.dir/jinja/value.cpp.o\n"}
+,{"stream_name":"stdout","time":317.437259671,"data":"[ 92%] Building CXX object common/CMakeFiles/llama-common.dir/jinja/string.cpp.o\n"}
+,{"stream_name":"stdout","time":319.807248849,"data":"[ 96%] Building CXX object common/CMakeFiles/llama-common.dir/jinja/caps.cpp.o\n"}
+,{"stream_name":"stdout","time":325.078674396,"data":"[ 96%] Linking CXX shared library ../bin/libllama-common.so\n"}
+,{"stream_name":"stdout","time":325.497174639,"data":"[ 96%] Built target llama-common\n"}
+,{"stream_name":"stdout","time":325.510099188,"data":"[ 96%] Building CXX object tools/perplexity/CMakeFiles/llama-perplexity-impl.dir/perplexity.cpp.o\n"}
+,{"stream_name":"stdout","time":331.559479879,"data":"[100%] Linking CXX shared library ../../bin/libllama-perplexity-impl.so\n"}
+,{"stream_name":"stdout","time":331.718296008,"data":"[100%] Built target llama-perplexity-impl\n"}
+,{"stream_name":"stdout","time":331.731561549,"data":"[100%] Building CXX object tools/perplexity/CMakeFiles/llama-perplexity.dir/main.cpp.o\n"}
+,{"stream_name":"stdout","time":331.767517426,"data":"[100%] Linking CXX executable ../../bin/llama-perplexity\n"}
+,{"stream_name":"stdout","time":331.944632732,"data":"[100%] Built target llama-perplexity\n"}
+,{"stream_name":"stderr","time":342.160359382,"data":"\rFetching 14 files:   0%|          | 0/14 [00:00\u003c?, ?it/s]Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.\n"}
+,{"stream_name":"stderr","time":377.659100399,"data":"\rFetching 14 files:   7%|▋         | 1/14 [00:00\u003c00:01,  7.00it/s]\rFetching 14 files:  29%|██▊       | 4/14 [00:00\u003c00:00, 16.63it/s]\rFetching 14 files:  64%|██████▍   | 9/14 [00:00\u003c00:00, 26.22it/s]\rFetching 14 files:  86%|████████▌ | 12/14 [00:03\u003c00:00,  2.47it/s]\rFetching 14 files:  86%|████████▌ | 12/14 [00:20\u003c00:00,  2.47it/s]\rFetching 14 files:  93%|█████████▎| 13/14 [00:24\u003c00:03,  3.48s/it]\rFetching 14 files: 100%|██████████| 14/14 [00:35\u003c00:00,  4.73s/it]\rFetching 14 files: 100%|██████████| 14/14 [00:35\u003c00:00,  2.54s/it]\n"}
+,{"stream_name":"stdout","time":393.652947401,"data":"+ /usr/bin/python3 /tmp/w/llama.cpp/convert_hf_to_gguf.py /tmp/w/base --outtype bf16 --outfile /tmp/w/bf16.gguf \u003e /kaggle/working/convert.log 2\u003e\u00261\n"}
+,{"stream_name":"stdout","time":3232.295275032,"data":"break_b0-7_ffn {'az': [1.9527013224612093, 2.270632055487937, 3.067595597805198, 2.471426900793155, 2.543360067132239, 2.670253736960788, 2.542339404340888, 2.5673906244428757], 'ky': [1.8505785404499648, 2.3133481779967258, 1.9670888820667365, 2.119742425855007, 2.583584260238169, 2.5660323552396793, 2.611712343225422, 2.2296472319845932], 'tr': [2.4754790156384394, 2.668966667217631, 2.407046535684535, 3.0141260721938217, 3.25451759215494, 2.982072294095687, 3.1555286844358434, 3.1032644481577805], 'en': [2.6389287499206726, 2.4157419558003315, 2.68545701023732, 2.6292622842355717, 2.4977534533342762, 3.337680611051251, 2.343524585232764, 2.758862945654439], 'ka': [1.6938158248979283, 2.0739192913219524, 1.7224156726624535, 1.8832067679226023, 1.8937366912689768, 2.5454738280806275, 1.8742956317008268, 2.259411053973924], 'et': [2.896569180804117, 2.635200924742205, 2.9143482663543754, 3.0878520083543304, 3.141294433455675, 3.0877901423529064, 3.434815620269209, 2.9907764346570254], 'is': [2.188071706205285, 2.9192695061687215, 3.2378430299642567, 2.9464694484282994, 3.2191891481118162, 3.3002485246842497, 3.374605856895382, 3.272909480013972], 'seconds': 2538}\n"}
+,{"stream_name":"stdout","time":5763.33297603,"data":"break_b0-7_mixer {'az': [1.909112782937557, 2.330037815901406, 2.826467418279803, 2.209239242576901, 2.4244989592041737, 2.5272628918468385, 2.629308143040621, 2.485156822664706], 'ky': [1.8402480006093038, 2.599680128002114, 2.030841713076664, 2.2283279523064277, 2.7184741948566025, 2.5657887158462316, 2.7418951553878586, 2.3711098965877184], 'tr': [2.5237987833238855, 2.67713119752066, 2.406201992638973, 2.9686210490563454, 3.1478288381505237, 3.073116422730056, 3.029203787386244, 3.251699122242357], 'en': [2.5684509121649306, 2.32001351548485, 2.5198992080374554, 2.5631025731417107, 2.4436832400467523, 3.138755922797298, 2.3303877795832477, 2.666011918893375], 'ka': [1.9896809344722128, 2.5154904615270435, 2.015638609205028, 2.182558138660321, 2.256295970587649, 2.722986255397883, 2.2717050649065875, 2.5992941173255275], 'et': [2.7823100664814766, 2.7538219538761077, 2.6963392706288936, 3.044010251149972, 3.08085043088796, 2.853810267853282, 3.3616207090568224, 2.840952264101759], 'is': [2.225531247551731, 2.8133425378179147, 2.8356971552727064, 2.858136014662394, 2.9697509253329706, 2.9101557361837784, 3.3279529738661964, 3.1760049111154736], 'seconds': 2531}\n"}
+,{"stream_name":"stdout","time":8350.743629998,"data":"break_b0 {'az': [1.7636000207674816, 2.1013838891652235, 2.4720851601402285, 2.042910761020016, 2.195089070476385, 2.2812598500745427, 2.2916779454862244, 2.1970137616357075], 'ky': [1.732681567290143, 2.2484844431010265, 1.8728913565876315, 2.023444745286322, 2.5039307376675524, 2.3690705474185467, 2.488570327250395, 2.0586780204976165], 'tr': [2.292090213901394, 2.5404693515822516, 2.234794142901224, 2.762548288240346, 3.040786920954501, 2.870013837836641, 2.931693070736447, 2.9221012551185943], 'en': [2.472631618912388, 2.2231161739930902, 2.427182892432443, 2.444468365642142, 2.3833825152308865, 2.9793227069323827, 2.23085272889422, 2.576581721460233], 'ka': [1.9876551460491276, 2.4285420017270676, 2.0322094859945246, 2.1348974232301554, 2.266590875229193, 2.7059781523334046, 2.2989636711457937, 2.533137220974245], 'et': [2.435296149234666, 2.3330524438330493, 2.362223419038184, 2.777866649837204, 2.5807579765555015, 2.5216317786346885, 2.8087139650704103, 2.5549913743713333], 'is': [1.9556482933249502, 2.4204726924068423, 2.536879704852695, 2.5510412887920904, 2.621995939777138, 2.660613475222082, 2.789915559480468, 2.850740156715233], 'seconds': 2587}\n"}
+,{"stream_name":"stdout","time":10970.269761995,"data":"break_b1 {'az': [1.714842427123955, 2.0288542322414234, 2.6279702098800146, 2.102020496037486, 2.118542061082449, 2.2889696816024223, 2.2334404187193915, 2.219758341490788], 'ky': [1.7041661047347292, 2.252948104326058, 1.83322966726511, 2.04405896658971, 2.409542239791402, 2.289509413741623, 2.457870804296949, 2.0489914547978376], 'tr': [2.2785997302435343, 2.4803258644053163, 2.2511062848365953, 2.7745621057312135, 3.035535285986338, 2.7286993688931833, 2.930819878691766, 2.8905559655263886], 'en': [2.4818854238108563, 2.1923774496824016, 2.410251324734216, 2.399002016304662, 2.4149551419952093, 2.980089217283382, 2.212327350613105, 2.6106730629584085], 'ka': [1.3690719023243048, 1.7528095083727975, 1.389884076664992, 1.6196713054448102, 1.621671479900928, 2.0130336421992805, 1.5788567614917994, 1.8394996753680317], 'et': [2.5255046192165085, 2.446973570827049, 2.4546654042136984, 2.746564800142778, 2.68473230182199, 2.546927271239108, 2.8989065622776806, 2.578577600971183], 'is': [2.0214680899043342, 2.525359341483197, 2.629764323663667, 2.5766595325697654, 2.6371238824625554, 2.770952662085092, 2.804723756855564, 2.8714499158322795], 'seconds': 2620}\n"}
+,{"stream_name":"stdout","time":13563.616764767,"data":"break_b2 {'az': [1.7459423810849104, 2.102146122562572, 2.6148975198367728, 2.090543551756486, 2.114639200450572, 2.2864054983737763, 2.3318001344821813, 2.142670013203354], 'ky': [1.7318679119874492, 2.285499529469247, 1.8290931479574981, 2.0346680216452473, 2.3930144560134785, 2.35022281809543, 2.5036718561063545, 2.08485049106544], 'tr': [2.2886585675460975, 2.40538731730313, 2.2054179466647152, 2.7831107534761585, 3.028269224783875, 2.764499665651453, 2.9626685250853555, 2.9173499734885304], 'en': [2.4936103293067458, 2.231133104151902, 2.4413247426798845, 2.4424225770977834, 2.4527409827815045, 3.0433985127250907, 2.2114638696330537, 2.6393946816570732], 'ka': [1.3860693358035931, 1.6738107768004096, 1.3176389069933863, 1.5643239108601685, 1.637637909671123, 2.0062898867189363, 1.4907103813228915, 1.8339856770425733], 'et': [2.5291547684364124, 2.267435617202983, 2.471678771173205, 2.63438711687167, 2.6212985917826064, 2.587012381531057, 2.747497426296512, 2.482661916883057], 'is': [1.9341845290226973, 2.3733590920820684, 2.5445891867615726, 2.593320413585092, 2.4488040207860475, 2.7199361484095927, 2.938417157894939, 2.802410773697879], 'seconds': 2593}\n"}
+,{"stream_name":"stdout","time":16189.099790324,"data":"break_b3 {'az': [1.6634903967536827, 2.032694688382749, 2.4642624223927885, 2.044029391171769, 2.084760905636898, 2.182234212738308, 2.101224063698046, 2.105124288098347], 'ky': [1.7174130070993983, 2.2196907519728777, 1.81211956230722, 2.091944469451821, 2.3850233108603707, 2.359191916942793, 2.4819157604087856, 2.0239062617586328], 'tr': [2.2577969102039117, 2.4440772216633424, 2.2382855081964506, 2.7681029603288962, 3.0080868650319754, 2.7052004359004496, 2.948492065578371, 2.860117986609719], 'en': [2.487353653431052, 2.226129914460949, 2.4329225473641634, 2.4482646914281965, 2.4621679255812907, 2.967150707995474, 2.186128950029765, 2.6707346480344434], 'ka': [1.344847171205717, 1.5465893535138961, 1.2920206357189254, 1.5657282919051525, 1.561185294135389, 1.9974304277458632, 1.4552353429918004, 1.7417693805891368], 'et': [2.3289640877204616, 2.2320420519752244, 2.4105949135449434, 2.6055540555764054, 2.5047792944639298, 2.4216856031521683, 2.696489777663791, 2.4307948491553866], 'is': [1.8279949618101505, 2.269325272870646, 2.3533931236548513, 2.4494237535662986, 2.3510032638906555, 2.5335712695011843, 2.7073731203444993, 2.5946439867197633], 'seconds': 2625}\n"}
+,{"stream_name":"stdout","time":18801.045045415,"data":"break_b4 {'az': [1.6481392599711753, 1.9642371517891766, 2.4492846643928856, 2.0720864015395897, 2.0850004978063925, 2.152811299052182, 2.1080780233035465, 2.136671958653258], 'ky': [1.7047480922384253, 2.239994371408149, 1.8051428901751985, 2.026949455840451, 2.400939991703402, 2.2767838322976353, 2.4056300629954492, 2.0002523060503705], 'tr': [2.252343876557299, 2.4227496218965885, 2.1780782175507616, 2.769560487985803, 3.020330206249888, 2.759496859415309, 2.9660109735493894, 2.905558052113186], 'en': [2.4799527327116535, 2.204120364798293, 2.4348338921314605, 2.4479066722825555, 2.418843061655865, 3.02300816698175, 2.2278744902434706, 2.622889274494632], 'ka': [1.3634094885824317, 1.5197648051547672, 1.2540306543472535, 1.5290222489026624, 1.5883278240422003, 1.9486859523553441, 1.429214571384609, 1.722813288939392], 'et': [2.3450313676568006, 2.132831659370022, 2.350552301910364, 2.6569310791511693, 2.5176117636422113, 2.400537235521126, 2.6481123879194293, 2.4083115453318342], 'is': [1.8303389511955301, 2.2626452943819433, 2.25296169617065, 2.368576269127189, 2.2823114178325667, 2.5022582863446807, 2.5398782127060144, 2.513184339901155], 'seconds': 2612}\n"}
+,{"stream_name":"stdout","time":21428.931884851,"data":"break_b5 {'az': [1.689855934283844, 2.0164489122214944, 2.448672635496814, 2.061825133254011, 2.090985247650213, 2.127619973513603, 2.1467095109177485, 2.1030606238729916], 'ky': [1.6932274381637837, 2.1548026585332676, 1.7868821151876708, 2.0370112903281203, 2.3597418470831455, 2.239608751479066, 2.43183690060175, 1.99834893127451], 'tr': [2.282014971249336, 2.406072398437098, 2.230478408064574, 2.7428029678573562, 3.005249896875087, 2.7818654802432867, 2.8942043277207237, 2.8454114566406474], 'en': [2.507532086591586, 2.2202609888427127, 2.40177607665409, 2.425628791149518, 2.4608892992549922, 2.9901181478046848, 2.2529694184769227, 2.605398261963657], 'ka': [1.3454202819099181, 1.524701149054206, 1.284558709648663, 1.54083634517586, 1.5828859572358436, 1.9418975807730865, 1.4181302436630236, 1.7611109537251899], 'et': [2.298888268149756, 2.1280511036559457, 2.343375111557796, 2.571907695292321, 2.504882687245683, 2.3824829197844988, 2.6547564567062665, 2.3879918167041865], 'is': [1.783945687660425, 2.2240350326032514, 2.2718677033412735, 2.3857924140914726, 2.3090244869891325, 2.4284092400656334, 2.6062402134350027, 2.5452788938003863], 'seconds': 2628}\n"}
+,{"stream_name":"stdout","time":23998.598131001,"data":"break_b6 {'az': [1.681646939875891, 2.044031161942123, 2.462962365823818, 2.062727648080454, 2.0972921683824275, 2.1544803968147583, 2.0959552369750956, 2.097800465977878], 'ky': [1.7084865500342334, 2.2404531285921934, 1.7725682835902217, 2.0533802082224533, 2.396809668397978, 2.2874509137535277, 2.4645080463350872, 1.9743231483144115], 'tr': [2.25709597437361, 2.3987663267850134, 2.195964877008394, 2.78293814396171, 2.988274761069036, 2.737879471777463, 2.9224248288699286, 2.8851461422990248], 'en': [2.515185257632242, 2.2318336050292467, 2.4614124760747256, 2.450363680241801, 2.451660420760369, 3.0305094583629923, 2.221283169023227, 2.660706734172777], 'ka': [1.3216758367821486, 1.5029305238197346, 1.2709888328735857, 1.5798382144971441, 1.5302545770393872, 1.9656311171498189, 1.4414911842572735, 1.7624114466448617], 'et': [2.2868214978145676, 2.164219395167566, 2.3390882463241613, 2.6422149521133846, 2.535814163642261, 2.4248289348566985, 2.632843764733561, 2.3887161814472755], 'is': [1.7879355005035642, 2.1965884369521884, 2.247193416918155, 2.404665495002819, 2.312322601670722, 2.3898179701242306, 2.5701814751383694, 2.4939555672159663], 'seconds': 2570}\n"}
+,{"stream_name":"stdout","time":26614.402984553,"data":"break_b7 {'az': [1.6956523052495316, 1.9788328624114022, 2.414298540194829, 2.0464294123152182, 2.0817857314918715, 2.095962761724982, 2.1644638123833904, 2.102614891657071], 'ky': [1.704438953550894, 2.225865837004523, 1.8000555568832852, 2.023339903371734, 2.366142106968942, 2.262392940483249, 2.4552961264963535, 1.9904670294242752], 'tr': [2.2695349029451166, 2.4296314493641398, 2.2182035035196153, 2.7463566853090047, 2.9810904929530473, 2.7138296793800905, 2.952488303194709, 2.867052858427069], 'en': [2.5535772471279947, 2.221763652332418, 2.4486819207294426, 2.4312664077485575, 2.457206720358503, 2.991698688350306, 2.2517802668841114, 2.606312548731619], 'ka': [1.3628210049342484, 1.5252675283873405, 1.2519857109972965, 1.5517807375887234, 1.5560164083292296, 1.9578280427632002, 1.4078792819834138, 1.7338317397380312], 'et': [2.2937360554946737, 2.155208321941748, 2.337750838498067, 2.600057180482474, 2.4517398479953343, 2.379941402670317, 2.6386904517161742, 2.416003053310174], 'is': [1.7713866794201178, 2.231951663590473, 2.2350612810914328, 2.410338162661785, 2.249166968498665, 2.4222054607600256, 2.4965368086386306, 2.4912423242552215], 'seconds': 2616}\n"}
+,{"stream_name":"stdout","time":29140.678459383,"data":"bf16 {'az': [1.6685555169171893, 1.9631775722253868, 2.3968125076469255, 2.0120346139192167, 2.0379332928554277, 2.1162936067662734, 2.1094448231825123, 2.073263993672695], 'ky': [1.6735200794579712, 2.2018614162422923, 1.7819158114412654, 2.015213765029918, 2.3495296350766184, 2.222475415140279, 2.4440138633380855, 1.9128294649048811], 'tr': [2.2251207252103096, 2.381508928136985, 2.174124966586607, 2.733613281513053, 2.966966485346221, 2.6845464339917786, 2.8800818373209953, 2.820229851800324], 'en': [2.476076108403184, 2.1907149691715295, 2.402155168670327, 2.41004692035521, 2.46147103389295, 2.989341096642894, 2.197174577459105, 2.6051283547736688], 'ka': [1.334790518252775, 1.4858171089077097, 1.2421001851175206, 1.5451755497415878, 1.557171379692476, 1.9411174246993461, 1.3844671821120116, 1.7052795304468944], 'et': [2.252985101002562, 2.0936754132710047, 2.299318723827038, 2.5784961296681317, 2.4298322319597716, 2.3640162386865615, 2.565265498194689, 2.370955299631447], 'is': [1.7970454736572923, 2.1970299571927483, 2.234445693519157, 2.367395934463702, 2.2223070059766528, 2.3793731312321817, 2.4880408095733237, 2.475683608288417], 'seconds': 2526}\n"}
+,{"stream_name":"stderr","time":29153.621988814,"data":"/usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\\|'\n"}
+,{"stream_name":"stderr","time":29153.622029216,"data":"  cells[i][c] = re.sub('\\\\\\\\\\|', '|', cell)\n"}
+,{"stream_name":"stderr","time":29154.123895545,"data":"/usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\\_'\n"}
+,{"stream_name":"stderr","time":29154.123933943,"data":"  text = re.sub(r'_', '\\_', text) # Escape underscores in display text\n"}
+,{"stream_name":"stderr","time":29156.831523007,"data":"[NbConvertApp] Converting notebook __script__.ipynb to html\n"}
+,{"stream_name":"stderr","time":29158.413978924,"data":"[NbConvertApp] Writing 320409 bytes to __results__.html\n"}
+]

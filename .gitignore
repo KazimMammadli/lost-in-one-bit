@@ -1,0 +1,8 @@
+vendor/
+models/
+data/raw/
+results/**/*.gguf
+__pycache__/
+*.pyc
+results/**/server_*.log
+results/**/adapter_*/

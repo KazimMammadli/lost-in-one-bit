@@ -1,0 +1,141 @@
+{
+ "n": 13,
+ "seed": 0,
+ "margin": 1.2,
+ "per_group": 64,
+ "max_tokens": 4096,
+ "targets": {
+  "az": {
+   "dev": 200000,
+   "train": 4800000
+  },
+  "en": {
+   "dev": 100000,
+   "train": 1200000
+  }
+ },
+ "sources": {
+  "tokenizer": {
+   "repo": "Qwen/Qwen3.5-4B",
+   "revision": "851bf6e806efd8d0a36b00ddf55e13ccb7b8cd0a",
+   "file": "tokenizer.json",
+   "sha256": "5f9e4d4901a92b997e463c1f46055088b6cca5ca61a6522d1b9f64c4bb81cb42"
+  },
+  "az": {
+   "repo": "HuggingFaceFW/fineweb-2",
+   "revision": "af9c13333eb981300149d5ca60a8e9d659b276b9",
+   "file": "data/azj_Latn/train/000_00000.parquet",
+   "sha256": "230e0b34271f89498f04e82c5b2ff90eca88fc089d3cf47e1208d1657268a4fd"
+  },
+  "en": {
+   "repo": "HuggingFaceFW/fineweb",
+   "revision": "9bb295ddab0e05d785b879661af7260fed5140fc",
+   "file": "sample/10BT/000_00000.parquet",
+   "sha256": "6b552ea48424648dc86d00df276f93fdfc55e9ad342ce3e4affc23a3a370792b"
+  },
+  "belebele_azj_Latn": {
+   "repo": "facebook/belebele",
+   "revision": "c8e56b6fb6e58e7000e648ffb8828375ac7c059b",
+   "file": "data/azj_Latn.jsonl",
+   "sha256": "b5a02d1ab513c7aa59866621a5db9a28640de113879e0e0b0ff0f5b9a11807ac"
+  },
+  "belebele_eng_Latn": {
+   "repo": "facebook/belebele",
+   "revision": "c8e56b6fb6e58e7000e648ffb8828375ac7c059b",
+   "file": "data/eng_Latn.jsonl",
+   "sha256": "15af884c2b5994fdc71199e79d553a1864b08ce1b31894aa87f6be925a064a31"
+  },
+  "belebele_tur_Latn": {
+   "repo": "facebook/belebele",
+   "revision": "c8e56b6fb6e58e7000e648ffb8828375ac7c059b",
+   "file": "data/tur_Latn.jsonl",
+   "sha256": "0a592307498d7999eb7be60b7ac3a037545b6ce400f85c61bdb1b88b790e4567"
+  },
+  "tumlu_dev": {
+   "repo": "jafarisbarov/TUMLU-mini",
+   "revision": "3523de73e1d1d784118d328f40b49d53afd6f334",
+   "file": "azerbaijani/dev-00000-of-00001.parquet",
+   "sha256": "0cd24ce5433d36fee6e3a2af14c50c4bd8a3993a586a25dcbdfb4ecbe7fabac3"
+  },
+  "tumlu_test": {
+   "repo": "jafarisbarov/TUMLU-mini",
+   "revision": "3523de73e1d1d784118d328f40b49d53afd6f334",
+   "file": "azerbaijani/test-00000-of-00001.parquet",
+   "sha256": "e09483d6539d6a43fcc22dfa8054b37768ea7109b36f9784b96fe4e6b5f4e02b"
+  },
+  "flores": {
+   "url": "https://dl.fbaipublicfiles.com/nllb/flores200_dataset.tar.gz",
+   "sha256": "b8b0b76783024b85797e5cc75064eb83fc5288b41e9654dabc7be6ae944011f6"
+  },
+  "az_eval": {
+   "url": "https://huggingface.co/spaces/nihatgaribli/az-eval-leaderboard/resolve/main/az_eval_v2.2.jsonl",
+   "sha256": "231d191315a96cb71c37bfd9bbe732f04140a32bc9e5f1ae88aa8c542cd68cdc"
+  },
+  "ntrex_az": {
+   "url": "https://raw.githubusercontent.com/MicrosoftTranslator/NTREX/468c6b69c7f6a75d31d4743d9daba2af566cc18d/NTREX-128/newstest2019-ref.aze-Latn.txt",
+   "sha256": "90edee8c16867fbbf777687c4c59a6008aea7af0945bd331843ee69073f749a5"
+  },
+  "ntrex_en": {
+   "url": "https://raw.githubusercontent.com/MicrosoftTranslator/NTREX/468c6b69c7f6a75d31d4743d9daba2af566cc18d/NTREX-128/newstest2019-src.eng.txt",
+   "sha256": "389e8f5796c66db4f646dfad33e1ec622d74767af5ef112b42a1f2cd814df3cc"
+  }
+ },
+ "drops": {
+  "az": {
+   "too_long": 504
+  },
+  "en": {
+   "too_long": 44
+  }
+ },
+ "splits": {
+  "az_dev": {
+   "documents": 300,
+   "tokens": 240170,
+   "sha256": "aac0a49991cd10e36991ca2d9b9ca2df21fed002ac580faf9a74316cfaf0d2da",
+   "samples": [
+    "Kursumuzda ödənişsiz magistr sınaq imtahanı keçirilmişdir\n03 noyabr 2019 tarixində saat 10:00`da kursumuzda magistraturaya hazırlaşanlar üçün ödənişsiz olaraq buraxılış fənləri üzrə sınaq imtahanı keç",
+    "|Ana səhifə Sağlıq|\nKoronavirus evdə də tam müalicə oluna bilər! Qeyd etməliyəm ki, COVİD 19-un spesifik, patoqnomonik simptomu yoxdur. Bu bir atipik respirator virus infeksiyasıdır.\nAxar.az xəbər ver",
+    "Nuclear Nutrition Synthesis - sizə bəxş etdiyi güc sayəsində hər mübarizədə zəfər qazanacaqsınız. Nuclear Nutrition Synthesis -mükəmməl kreatin kompleksi hiss edə biləcəyiniz ən böyük gücdür, buna haz"
+   ]
+  },
+  "az_train": {
+   "documents": 7268,
+   "tokens": 5760127,
+   "sha256": "6e6744a76829e0d4e51ff0f995e7a75466585435fc252559e4cb8f39845e6e89",
+   "samples": [
+    "BDU-da «Beynəlxalq gömrük və Türkiyədə son vəziyyət» mövzulu kofrans keçirildi\nMayın 12-də Bakı Dövlət Universitetinin yeni tədris korpusunun akt zalında universitetin Beynəlxalq münasibətlər və beynə",
+    "“WhatsApp” qrupları ilə bağlı yenilik: Hər kəs razılıq verməlidir\n“WhatsApp” mesencerində qruplar üçün gizlilik parametrləri yeniləndirilib.\n“Finans.az” xəbər verir ki, bundan belə istifadəçilərin qru",
+    "Ağdam köçkününün ailəsində dəhşət – Şirkət bir nəfəri əlsiz qoydu (Fotolar)\nHazırda Müşfiqabad qəsəbəsində məskunlaşan Qasımovlar ailəsinin 26 yaşlı oğlu Cavanşir Qasımov kabel televiziyası və interne"
+   ]
+  },
+  "en_dev": {
+   "documents": 209,
+   "tokens": 121797,
+   "sha256": "9685f2d75af17cd602ee316c1058719a1dbbcc084eda7fa0cc8d8dcfe384027f",
+   "samples": [
+    "“Once upon a time” is the classic beginning of a fairy tale. It captures the imagination in a way that sparks creativity. Classic fairy tales have plots and characters that are woven together to enter",
+    "Sometimes a piece of furniture can be the perfect finishing touch to a room which is currently lacking. A sofa table, hand carved console, or a solid wood banco ( or “bench,” for our friends outside t",
+    "LAS VEGAS – Floyd Mayweather Jr. went through a litany of the scenarios he faced before the major matches in his 18-year career, and you got the idea that it will be “been there, done that\" when he st"
+   ]
+  },
+  "en_train": {
+   "documents": 2514,
+   "tokens": 1440390,
+   "sha256": "b31bf95b0d60e4b089c12e16b420bedcf0621c57636bb95ec6af0513ab5302ef",
+   "samples": [
+    "Another Manic Monday – Hailing Frequencies for 9/25/17\nHello my friends, and welcome to Monday! I dunno about you, but my weekend was busy as hellfire. Thankfully I did have a little time to get some ",
+    "|Home||» Services||» Transport Services||» Road Transport|\nWith the immense support of a sincere and experienced team, we are quite facilitated to carry out the services to our clients. As such, we ar",
+    "They even have anthelmintic properties and are used for stopping and treating infectious diseases and parasitic invasions. The seeds of Withania somnifera are anthelmintic and mixed with astringent an"
+   ]
+  }
+ },
+ "errors": [],
+ "contamination_13grams": {
+  "belebele": 90095,
+  "tumlu": 3453,
+  "az_eval": 1019,
+  "ntrex": 35539,
+  "flores": 34258
+ }
+}

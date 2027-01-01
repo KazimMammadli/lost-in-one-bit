@@ -1,0 +1,30 @@
+{
+  "family": "qwen35_4b",
+  "fork_commit": "30256a29ac568755d53fc5ee2eea3facd0a780a9",
+  "models": {
+    "bf16": {
+      "file": "bf16.gguf",
+      "sha256": "f52933c66849f3c5cd227ed0df2095ce92d2bd56d699dae070bc83be3e6029e7",
+      "size": 8665620352,
+      "seconds": 11914
+    },
+    "ternary": {
+      "file": "Ternary-Bonsai-2-4B-PQ2_0.gguf",
+      "sha256": "d406b1e912c0d2a4c124ad10bf38a76ae662fdc4d24b176451403dc7b7f30409",
+      "size": 1146465120,
+      "seconds": 5170
+    }
+  },
+  "errors": [],
+  "data": {
+    "facebook/belebele": "c8e56b6fb6e58e7000e648ffb8828375ac7c059b",
+    "jafarisbarov/TUMLU-mini": "3523de73e1d1d784118d328f40b49d53afd6f334",
+    "az_eval_sha256": "231d191315a96cb71c37bfd9bbe732f04140a32bc9e5f1ae88aa8c542cd68cdc"
+  },
+  "gpus": [
+    "Tesla T4, 15360 MiB",
+    "Tesla T4, 15360 MiB"
+  ],
+  "build_seconds": 2097,
+  "bf16_source": "converted Qwen/Qwen3.5-4B@851bf6e806efd8d0a36b00ddf55e13ccb7b8cd0a"
+}

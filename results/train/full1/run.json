@@ -1,0 +1,24 @@
+{
+ "base": "Qwen/Qwen3.5-4B@851bf6e806efd8d0a36b00ddf55e13ccb7b8cd0a",
+ "fork_commit": "30256a29ac568755d53fc5ee2eea3facd0a780a9",
+ "pins": "numpy==2.5.5 transformers==5.16.1 peft==0.20.0 accelerate==1.14.0",
+ "smoke": false,
+ "runs": [
+  "A",
+  "B"
+ ],
+ "teacher_sha256": {
+  "targets_dev_az_0.safetensors": "903d65026ad7290bf9568eff78208715962b211eb6ef7712de971fa03972a31c",
+  "targets_dev_az_1.safetensors": "2ff7a700a90a4e580acaa0bbd314e22b13a0cf26f93f0d30322d2ed73006c250",
+  "targets_dev_en_0.safetensors": "9d4930733dadcec74ec49aaee4af52cdb2f90d240d3250b184b697510e20eea0",
+  "targets_dev_en_1.safetensors": "f8fbcb9597a500faf6277f597f134f97280a7050f44aacb828f1803d4c8fb817",
+  "targets_train_0.safetensors": "5b9c5efcdf551bcaceaec7db25da7784bbc187194a803ebe9eeb2ff1629d2624",
+  "targets_train_1.safetensors": "7ea802b8cda1f21dc94480f9dea08345b97c447d8fbd3f9f09bf1a353fa3180e",
+  "tokens.safetensors": "0622eddfb01fdf94f10d8acbd80d71bf8fb25a6163d66e3c6812267966a30f42"
+ },
+ "code_sha256": {
+  "distill.py": "a6a19669ff0267121429891f9d597e82457a6f7e9695c2fba51baee7c2297423",
+  "student.py": "7a295a1b2fdeec5f80a2d8d45f0bfba5ed809261675e588a3c7ca57b07e9bf17",
+  "swap.py": "b93f00fe5e9e1a6c5501f5369e18d19a0d6e8f1e867fcc847990b1ea8f0d8b8c"
+ }
+}

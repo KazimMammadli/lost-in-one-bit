@@ -1,0 +1,42 @@
+{
+  "family": "qwen35_9b",
+  "fork_commit": "30256a29ac568755d53fc5ee2eea3facd0a780a9",
+  "models": {
+    "bf16": {
+      "file": "bf16.gguf",
+      "sha256": "624c71df78db3f39b1696f5d96ff486578d25149f454ca5fd0a971b6e38f1977",
+      "size": 18407321536,
+      "seconds": 8650
+    },
+    "ternary": {
+      "file": "Ternary-Bonsai-2-9B-PQ2_0.gguf",
+      "sha256": "7a89ab48f5038c704480f60781f9b8d4035351f5f6beb7d11fad80001fde23f9",
+      "size": 2416851840,
+      "seconds": 2567
+    },
+    "q4km": {
+      "file": "q4km.gguf",
+      "sha256": "dfeb56f71df964b56b0c6cf81f00726f59023c171eeed38698c9b78f89cf5716",
+      "size": 5780090816,
+      "seconds": 2746
+    }
+  },
+  "errors": [
+    {
+      "model": "q2k",
+      "file_sha256": "cbf586a02f53c6c8341686109119888b63bf3a61855604c8f2d5ac132841187a",
+      "reason": "Q2_K (no imatrix) collapsed in every language: answers start with 'Based', letter probabilities ~0.01, Belebele az/en/tr 22-23% (chance 25%). A quantization failure, not language-specific damage; excluded from scoring, raw_q2k.jsonl kept."
+    }
+  ],
+  "data": {
+    "facebook/belebele": "c8e56b6fb6e58e7000e648ffb8828375ac7c059b",
+    "jafarisbarov/TUMLU-mini": "3523de73e1d1d784118d328f40b49d53afd6f334",
+    "az_eval_sha256": "231d191315a96cb71c37bfd9bbe732f04140a32bc9e5f1ae88aa8c542cd68cdc"
+  },
+  "gpus": [
+    "Tesla T4, 15360 MiB",
+    "Tesla T4, 15360 MiB"
+  ],
+  "build_seconds": 2136,
+  "bf16_source": "converted Qwen/Qwen3.5-9B@c202236235762e1c871ad0ccb60c8ee5ba337b9a"
+}

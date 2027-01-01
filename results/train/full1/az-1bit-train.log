@@ -1,0 +1,386 @@
+[{"stream_name":"stderr","time":22.868383907,"data":"ERROR: pip's dependency resolver does not currently take into account all the packages that are installed. This behaviour is the source of the following dependency conflicts.\n"}
+,{"stream_name":"stderr","time":22.868486914,"data":"bigframes 2.51.0 requires google-cloud-bigquery-storage\u003c3.0.0,\u003e=2.30.0, which is not installed.\n"}
+,{"stream_name":"stderr","time":22.86849757,"data":"ydata-profiling 4.18.4 requires numpy\u003c2.4,\u003e=1.22, but you have numpy 2.5.5 which is incompatible.\n"}
+,{"stream_name":"stderr","time":22.868502298,"data":"dopamine-rl 4.1.2 requires gym\u003c=0.25.2, but you have gym 0.26.2 which is incompatible.\n"}
+,{"stream_name":"stderr","time":22.868508764,"data":"moviepy 1.0.3 requires decorator\u003c5.0,\u003e=4.0.2, but you have decorator 5.3.1 which is incompatible.\n"}
+,{"stream_name":"stderr","time":22.868516852,"data":"ydf 0.15.0 requires protobuf\u003c7.0.0,\u003e=5.29.1, but you have protobuf 7.36.2 which is incompatible.\n"}
+,{"stream_name":"stderr","time":22.868519745,"data":"numba 0.61.2 requires numpy\u003c2.3,\u003e=1.24, but you have numpy 2.5.5 which is incompatible.\n"}
+,{"stream_name":"stderr","time":22.868522545,"data":"gradio 6.30.0 requires pillow\u003c13.0,\u003e=8.0, but you have pillow 13.0.0 which is incompatible.\n"}
+,{"stream_name":"stdout","time":62.021135572,"data":"+ git clone -q https://github.com/PrismML-Eng/llama.cpp /tmp/w/llama.cpp \u0026\u0026 git -C /tmp/w/llama.cpp checkout -q 30256a29ac568755d53fc5ee2eea3facd0a780a9 \u0026\u0026 pip install -q numpy==2.5.5 transformers==5.16.1 peft==0.20.0 accelerate==1.14.0 /tmp/w/llama.cpp/gguf-py\n"}
+,{"stream_name":"stdout","time":103.766945569,"data":"+ cmake -S . -B build -DCMAKE_BUILD_TYPE=Release -DLLAMA_CURL=OFF \u0026\u0026 cmake --build build -j4 --target llama-perplexity\n"}
+,{"stream_name":"stdout","time":104.383037867,"data":"-- The C compiler identification is GNU 13.3.0\n"}
+,{"stream_name":"stdout","time":104.688251304,"data":"-- The CXX compiler identification is GNU 13.3.0\n"}
+,{"stream_name":"stdout","time":104.714640534,"data":"-- Detecting C compiler ABI info\n"}
+,{"stream_name":"stdout","time":104.838300561,"data":"-- Detecting C compiler ABI info - done\n"}
+,{"stream_name":"stdout","time":104.859972616,"data":"-- Check for working C compiler: /usr/bin/cc - skipped\n"}
+,{"stream_name":"stdout","time":104.861038528,"data":"-- Detecting C compile features\n"}
+,{"stream_name":"stdout","time":104.862260927,"data":"-- Detecting C compile features - done\n"}
+,{"stream_name":"stdout","time":104.886260205,"data":"-- Detecting CXX compiler ABI info\n"}
+,{"stream_name":"stdout","time":104.982549983,"data":"-- Detecting CXX compiler ABI info - done\n"}
+,{"stream_name":"stdout","time":105.005444777,"data":"-- Check for working CXX compiler: /usr/bin/c++ - skipped\n"}
+,{"stream_name":"stdout","time":105.005985592,"data":"-- Detecting CXX compile features\n"}
+,{"stream_name":"stdout","time":105.006999787,"data":"-- Detecting CXX compile features - done\n"}
+,{"stream_name":"stdout","time":105.01854139,"data":"-- llama.cpp version: 0.7.0-dev\n"}
+,{"stream_name":"stderr","time":105.018608161,"data":"CMAKE_BUILD_TYPE=Release\n"}
+,{"stream_name":"stdout","time":105.025281426,"data":"-- Found Git: /usr/bin/git (found version \"2.43.0\")\n"}
+,{"stream_name":"stdout","time":105.369859566,"data":"-- The ASM compiler identification is GNU\n"}
+,{"stream_name":"stdout","time":105.373644679,"data":"-- Found assembler: /usr/bin/cc\n"}
+,{"stream_name":"stdout","time":105.506321196,"data":"-- Performing Test CMAKE_HAVE_LIBC_PTHREAD\n"}
+,{"stream_name":"stdout","time":105.63661815,"data":"-- Performing Test CMAKE_HAVE_LIBC_PTHREAD - Success\n"}
+,{"stream_name":"stdout","time":105.638377183,"data":"-- Found Threads: TRUE\n"}
+,{"stream_name":"stdout","time":105.649465514,"data":"-- Warning: ccache not found - consider installing it for faster compilation or disable this warning with GGML_CCACHE=OFF\n"}
+,{"stream_name":"stdout","time":105.67463996,"data":"-- CMAKE_SYSTEM_PROCESSOR: x86_64\n"}
+,{"stream_name":"stdout","time":105.67481347,"data":"-- GGML_SYSTEM_ARCH: x86\n"}
+,{"stream_name":"stdout","time":105.990767707,"data":"-- Found OpenMP_C: -fopenmp (found version \"4.5\")\n"}
+,{"stream_name":"stdout","time":106.088751123,"data":"-- Found OpenMP_CXX: -fopenmp (found version \"4.5\")\n"}
+,{"stream_name":"stdout","time":106.089286969,"data":"-- Found OpenMP: TRUE (found version \"4.5\")\n"}
+,{"stream_name":"stdout","time":106.09398616,"data":"-- Including CPU backend\n"}
+,{"stream_name":"stdout","time":106.094656684,"data":"-- x86 detected\n"}
+,{"stream_name":"stdout","time":106.094688295,"data":"-- Adding CPU backend variant ggml-cpu: -march=native \n"}
+,{"stream_name":"stdout","time":106.103908901,"data":"-- ggml version: 0.27.0\n"}
+,{"stream_name":"stdout","time":106.103923144,"data":"-- ggml commit:  30256a29a\n"}
+,{"stream_name":"stdout","time":106.183326089,"data":"-- Found OpenSSL: /usr/lib/x86_64-linux-gnu/libcrypto.so (found version \"3.0.13\")\n"}
+,{"stream_name":"stdout","time":106.184139976,"data":"-- Performing Test OPENSSL_VERSION_SUPPORTED\n"}
+,{"stream_name":"stdout","time":106.258381958,"data":"-- Performing Test OPENSSL_VERSION_SUPPORTED - Success\n"}
+,{"stream_name":"stdout","time":106.258473146,"data":"-- OpenSSL found: 3.0.13\n"}
+,{"stream_name":"stdout","time":106.339997449,"data":"-- Generating embedded license file for target: llama-app\n"}
+,{"stream_name":"stdout","time":106.351897114,"data":"-- Configuring done (2.3s)\n"}
+,{"stream_name":"stdout","time":106.858487735,"data":"-- Generating done (0.5s)\n"}
+,{"stream_name":"stdout","time":106.859339725,"data":"-- Build files have been written to: /tmp/w/llama.cpp/build\n"}
+,{"stream_name":"stdout","time":107.141462306,"data":"[  0%] Building C object ggml/src/CMakeFiles/ggml-base.dir/ggml.c.o\n"}
+,{"stream_name":"stdout","time":107.141488338,"data":"[  0%] Building CXX object common/CMakeFiles/llama-common-base.dir/build-info.cpp.o\n"}
+,{"stream_name":"stdout","time":107.141492952,"data":"[  0%] Building CXX object ggml/src/CMakeFiles/ggml-base.dir/ggml.cpp.o\n"}
+,{"stream_name":"stdout","time":107.141650303,"data":"[  0%] Building CXX object vendor/cpp-httplib/CMakeFiles/cpp-httplib.dir/httplib.cpp.o\n"}
+,{"stream_name":"stdout","time":107.701372212,"data":"[  0%] Building C object ggml/src/CMakeFiles/ggml-base.dir/ggml-alloc.c.o\n"}
+,{"stream_name":"stdout","time":107.812797593,"data":"[  0%] Linking CXX static library libllama-common-base.a\n"}
+,{"stream_name":"stdout","time":107.85189938,"data":"[  0%] Built target llama-common-base\n"}
+,{"stream_name":"stdout","time":107.857095368,"data":"[  0%] Building CXX object ggml/src/CMakeFiles/ggml-base.dir/ggml-backend.cpp.o\n"}
+,{"stream_name":"stdout","time":108.585710545,"data":"[  3%] Building CXX object ggml/src/CMakeFiles/ggml-base.dir/ggml-backend-meta.cpp.o\n"}
+,{"stream_name":"stdout","time":111.503083325,"data":"[  3%] Building CXX object ggml/src/CMakeFiles/ggml-base.dir/ggml-opt.cpp.o\n"}
+,{"stream_name":"stdout","time":111.892655087,"data":"[  3%] Building CXX object ggml/src/CMakeFiles/ggml-base.dir/ggml-threading.cpp.o\n"}
+,{"stream_name":"stdout","time":112.195321671,"data":"[  3%] Building C object ggml/src/CMakeFiles/ggml-base.dir/ggml-quants.c.o\n"}
+,{"stream_name":"stdout","time":113.954132171,"data":"[  3%] Building CXX object ggml/src/CMakeFiles/ggml-base.dir/gguf.cpp.o\n"}
+,{"stream_name":"stdout","time":124.790380949,"data":"[  7%] Linking CXX shared library ../../bin/libggml-base.so\n"}
+,{"stream_name":"stdout","time":124.902770364,"data":"[  7%] Built target ggml-base\n"}
+,{"stream_name":"stdout","time":124.91776059,"data":"[  7%] Building C object ggml/src/CMakeFiles/ggml-cpu.dir/ggml-cpu/ggml-cpu.c.o\n"}
+,{"stream_name":"stdout","time":124.918630066,"data":"[  7%] Building CXX object ggml/src/CMakeFiles/ggml-cpu.dir/ggml-cpu/ggml-cpu.cpp.o\n"}
+,{"stream_name":"stdout","time":124.91946497,"data":"[  7%] Building CXX object ggml/src/CMakeFiles/ggml-cpu.dir/ggml-cpu/repack.cpp.o\n"}
+,{"stream_name":"stdout","time":127.002737744,"data":"[  7%] Building CXX object ggml/src/CMakeFiles/ggml-cpu.dir/ggml-cpu/hbm.cpp.o\n"}
+,{"stream_name":"stdout","time":127.032965263,"data":"[ 10%] Building C object ggml/src/CMakeFiles/ggml-cpu.dir/ggml-cpu/quants.c.o\n"}
+,{"stream_name":"stdout","time":127.216355022,"data":"[ 10%] Building CXX object ggml/src/CMakeFiles/ggml-cpu.dir/ggml-cpu/traits.cpp.o\n"}
+,{"stream_name":"stdout","time":128.503531011,"data":"[ 10%] Building CXX object ggml/src/CMakeFiles/ggml-cpu.dir/ggml-cpu/amx/amx.cpp.o\n"}
+,{"stream_name":"stdout","time":129.894548976,"data":"[ 10%] Building CXX object ggml/src/CMakeFiles/ggml-cpu.dir/ggml-cpu/amx/mmq.cpp.o\n"}
+,{"stream_name":"stdout","time":130.384937724,"data":"[ 10%] Building CXX object ggml/src/CMakeFiles/ggml-cpu.dir/ggml-cpu/tiled/tiled.cpp.o\n"}
+,{"stream_name":"stdout","time":131.35319152,"data":"[ 14%] Building CXX object ggml/src/CMakeFiles/ggml-cpu.dir/ggml-cpu/tiled/tiled-kernel.cpp.o\n"}
+,{"stream_name":"stdout","time":133.627845274,"data":"[ 14%] Building CXX object ggml/src/CMakeFiles/ggml-cpu.dir/ggml-cpu/binary-ops.cpp.o\n"}
+,{"stream_name":"stdout","time":137.628562669,"data":"[ 14%] Building CXX object ggml/src/CMakeFiles/ggml-cpu.dir/ggml-cpu/unary-ops.cpp.o\n"}
+,{"stream_name":"stdout","time":139.918829733,"data":"[ 14%] Building CXX object ggml/src/CMakeFiles/ggml-cpu.dir/ggml-cpu/vec.cpp.o\n"}
+,{"stream_name":"stdout","time":141.622085767,"data":"[ 14%] Building CXX object ggml/src/CMakeFiles/ggml-cpu.dir/ggml-cpu/ops.cpp.o\n"}
+,{"stream_name":"stdout","time":141.729319676,"data":"[ 17%] Building CXX object ggml/src/CMakeFiles/ggml-cpu.dir/ggml-cpu/llamafile/sgemm.cpp.o\n"}
+,{"stream_name":"stdout","time":143.921722196,"data":"[ 17%] Building C object ggml/src/CMakeFiles/ggml-cpu.dir/ggml-cpu/arch/x86/quants.c.o\n"}
+,{"stream_name":"stdout","time":146.178964814,"data":"[ 17%] Building CXX object ggml/src/CMakeFiles/ggml-cpu.dir/ggml-cpu/arch/x86/repack.cpp.o\n"}
+,{"stream_name":"stdout","time":146.870997994,"data":"[ 17%] Linking CXX static library libcpp-httplib.a\n"}
+,{"stream_name":"stdout","time":146.913857486,"data":"[ 17%] Built target cpp-httplib\n"}
+,{"stream_name":"stdout","time":156.328150675,"data":"[ 17%] Linking CXX shared library ../../bin/libggml-cpu.so\n"}
+,{"stream_name":"stdout","time":156.442650804,"data":"[ 17%] Built target ggml-cpu\n"}
+,{"stream_name":"stdout","time":156.454449626,"data":"[ 17%] Building CXX object ggml/src/CMakeFiles/ggml.dir/ggml-backend-dl.cpp.o\n"}
+,{"stream_name":"stdout","time":156.455440065,"data":"[ 17%] Building CXX object ggml/src/CMakeFiles/ggml.dir/ggml-backend-reg.cpp.o\n"}
+,{"stream_name":"stdout","time":158.148962707,"data":"[ 21%] Linking CXX shared library ../../bin/libggml.so\n"}
+,{"stream_name":"stdout","time":158.234372652,"data":"[ 21%] Built target ggml\n"}
+,{"stream_name":"stdout","time":158.250701392,"data":"[ 21%] Building CXX object src/CMakeFiles/llama.dir/Unity/unity_9_cxx.cxx.o\n"}
+,{"stream_name":"stdout","time":158.250724337,"data":"[ 21%] Building CXX object src/CMakeFiles/llama.dir/Unity/unity_10_cxx.cxx.o\n"}
+,{"stream_name":"stdout","time":158.251266884,"data":"[ 21%] Building CXX object src/CMakeFiles/llama.dir/Unity/unity_8_cxx.cxx.o\n"}
+,{"stream_name":"stdout","time":158.253580954,"data":"[ 21%] Building CXX object src/CMakeFiles/llama.dir/Unity/unity_7_cxx.cxx.o\n"}
+,{"stream_name":"stdout","time":162.825777714,"data":"[ 25%] Building CXX object src/CMakeFiles/llama.dir/Unity/unity_6_cxx.cxx.o\n"}
+,{"stream_name":"stdout","time":163.508513523,"data":"[ 25%] Building CXX object src/CMakeFiles/llama.dir/Unity/unity_5_cxx.cxx.o\n"}
+,{"stream_name":"stdout","time":165.826127609,"data":"[ 25%] Building CXX object src/CMakeFiles/llama.dir/Unity/unity_4_cxx.cxx.o\n"}
+,{"stream_name":"stdout","time":166.380433787,"data":"[ 25%] Building CXX object src/CMakeFiles/llama.dir/Unity/unity_3_cxx.cxx.o\n"}
+,{"stream_name":"stdout","time":170.505070521,"data":"[ 25%] Building CXX object src/CMakeFiles/llama.dir/Unity/unity_2_cxx.cxx.o\n"}
+,{"stream_name":"stdout","time":170.817971671,"data":"[ 28%] Building CXX object src/CMakeFiles/llama.dir/Unity/unity_1_cxx.cxx.o\n"}
+,{"stream_name":"stdout","time":172.362841798,"data":"[ 28%] Building CXX object src/CMakeFiles/llama.dir/Unity/unity_0_cxx.cxx.o\n"}
+,{"stream_name":"stdout","time":176.550258636,"data":"[ 28%] Building CXX object src/CMakeFiles/llama.dir/llama.cpp.o\n"}
+,{"stream_name":"stdout","time":177.778385767,"data":"[ 28%] Building CXX object src/CMakeFiles/llama.dir/llama-adapter.cpp.o\n"}
+,{"stream_name":"stdout","time":179.875357473,"data":"[ 28%] Building CXX object src/CMakeFiles/llama.dir/llama-arch.cpp.o\n"}
+,{"stream_name":"stdout","time":179.887904169,"data":"[ 32%] Building CXX object src/CMakeFiles/llama.dir/llama-batch.cpp.o\n"}
+,{"stream_name":"stdout","time":181.884022107,"data":"[ 32%] Building CXX object src/CMakeFiles/llama.dir/llama-chat.cpp.o\n"}
+,{"stream_name":"stdout","time":184.646999988,"data":"[ 32%] Building CXX object src/CMakeFiles/llama.dir/llama-context.cpp.o\n"}
+,{"stream_name":"stdout","time":185.171672765,"data":"[ 32%] Building CXX object src/CMakeFiles/llama.dir/llama-cparams.cpp.o\n"}
+,{"stream_name":"stdout","time":185.797446555,"data":"[ 32%] Building CXX object src/CMakeFiles/llama.dir/llama-grammar.cpp.o\n"}
+,{"stream_name":"stdout","time":186.24945152,"data":"[ 35%] Building CXX object src/CMakeFiles/llama.dir/llama-graph.cpp.o\n"}
+,{"stream_name":"stdout","time":186.374350114,"data":"[ 35%] Building CXX object src/CMakeFiles/llama.dir/llama-hparams.cpp.o\n"}
+,{"stream_name":"stdout","time":187.335118489,"data":"[ 35%] Building CXX object src/CMakeFiles/llama.dir/llama-impl.cpp.o\n"}
+,{"stream_name":"stdout","time":188.607374188,"data":"[ 35%] Building CXX object src/CMakeFiles/llama.dir/llama-io.cpp.o\n"}
+,{"stream_name":"stdout","time":189.071343308,"data":"[ 39%] Building CXX object src/CMakeFiles/llama.dir/llama-kv-cache.cpp.o\n"}
+,{"stream_name":"stdout","time":196.100563618,"data":"[ 39%] Building CXX object src/CMakeFiles/llama.dir/llama-kv-cache-iswa.cpp.o\n"}
+,{"stream_name":"stdout","time":198.321204869,"data":"[ 39%] Building CXX object src/CMakeFiles/llama.dir/llama-kv-cache-dsa.cpp.o\n"}
+,{"stream_name":"stdout","time":199.025369525,"data":"[ 39%] Building CXX object src/CMakeFiles/llama.dir/llama-kv-cache-dsa-iswa.cpp.o\n"}
+,{"stream_name":"stdout","time":199.243287242,"data":"[ 39%] Building CXX object src/CMakeFiles/llama.dir/llama-kv-cache-msa.cpp.o\n"}
+,{"stream_name":"stdout","time":201.250327101,"data":"[ 42%] Building CXX object src/CMakeFiles/llama.dir/llama-kv-cache-dsv4.cpp.o\n"}
+,{"stream_name":"stdout","time":202.352820751,"data":"[ 42%] Building CXX object src/CMakeFiles/llama.dir/llama-memory.cpp.o\n"}
+,{"stream_name":"stdout","time":202.414562862,"data":"[ 42%] Building CXX object src/CMakeFiles/llama.dir/llama-moe-cache.cpp.o\n"}
+,{"stream_name":"stdout","time":203.826396662,"data":"[ 42%] Building CXX object src/CMakeFiles/llama.dir/llama-memory-hybrid.cpp.o\n"}
+,{"stream_name":"stdout","time":203.999003791,"data":"[ 42%] Building CXX object src/CMakeFiles/llama.dir/llama-memory-hybrid-iswa.cpp.o\n"}
+,{"stream_name":"stdout","time":206.850177302,"data":"[ 46%] Building CXX object src/CMakeFiles/llama.dir/llama-memory-hybrid-idx.cpp.o\n"}
+,{"stream_name":"stdout","time":207.312020641,"data":"[ 46%] Building CXX object src/CMakeFiles/llama.dir/llama-memory-recurrent.cpp.o\n"}
+,{"stream_name":"stdout","time":207.614831492,"data":"[ 46%] Building CXX object src/CMakeFiles/llama.dir/llama-mmap.cpp.o\n"}
+,{"stream_name":"stdout","time":209.569257363,"data":"[ 46%] Building CXX object src/CMakeFiles/llama.dir/llama-model-loader.cpp.o\n"}
+,{"stream_name":"stdout","time":211.921609773,"data":"[ 46%] Building CXX object src/CMakeFiles/llama.dir/llama-model-saver.cpp.o\n"}
+,{"stream_name":"stdout","time":212.234322759,"data":"[ 50%] Building CXX object src/CMakeFiles/llama.dir/llama-model.cpp.o\n"}
+,{"stream_name":"stdout","time":212.455449854,"data":"[ 50%] Building CXX object src/CMakeFiles/llama.dir/llama-quant.cpp.o\n"}
+,{"stream_name":"stdout","time":215.277553849,"data":"[ 50%] Building CXX object src/CMakeFiles/llama.dir/llama-sampler.cpp.o\n"}
+,{"stream_name":"stdout","time":225.0840708,"data":"[ 50%] Building CXX object src/CMakeFiles/llama.dir/llama-vocab.cpp.o\n"}
+,{"stream_name":"stdout","time":226.025457865,"data":"[ 50%] Building CXX object src/CMakeFiles/llama.dir/unicode-data.cpp.o\n"}
+,{"stream_name":"stdout","time":229.783355519,"data":"[ 53%] Building CXX object src/CMakeFiles/llama.dir/unicode.cpp.o\n"}
+,{"stream_name":"stdout","time":243.512478321,"data":"[ 53%] Linking CXX shared library ../bin/libllama.so\n"}
+,{"stream_name":"stdout","time":243.754832217,"data":"[ 53%] Built target llama\n"}
+,{"stream_name":"stdout","time":243.770088554,"data":"[ 53%] Building CXX object common/CMakeFiles/llama-common.dir/parsers/parsers.cpp.o\n"}
+,{"stream_name":"stdout","time":243.77188806,"data":"[ 53%] Building CXX object common/CMakeFiles/llama-common.dir/parsers/cohere2moe.cpp.o\n"}
+,{"stream_name":"stdout","time":243.773125053,"data":"[ 57%] Building CXX object common/CMakeFiles/llama-common.dir/parsers/functionary-v3-2.cpp.o\n"}
+,{"stream_name":"stdout","time":243.773837726,"data":"[ 57%] Building CXX object common/CMakeFiles/llama-common.dir/parsers/deepseek.cpp.o\n"}
+,{"stream_name":"stdout","time":247.561836251,"data":"[ 57%] Building CXX object common/CMakeFiles/llama-common.dir/parsers/gemma4.cpp.o\n"}
+,{"stream_name":"stdout","time":249.206619986,"data":"[ 57%] Building CXX object common/CMakeFiles/llama-common.dir/parsers/gigachat-v3.cpp.o\n"}
+,{"stream_name":"stdout","time":249.644325308,"data":"[ 57%] Building CXX object common/CMakeFiles/llama-common.dir/parsers/gpt-oss.cpp.o\n"}
+,{"stream_name":"stdout","time":251.275196273,"data":"[ 57%] Building CXX object common/CMakeFiles/llama-common.dir/parsers/harmony-xml.cpp.o\n"}
+,{"stream_name":"stdout","time":254.077512307,"data":"[ 60%] Building CXX object common/CMakeFiles/llama-common.dir/parsers/k2-horizon.cpp.o\n"}
+,{"stream_name":"stdout","time":254.66903521,"data":"[ 60%] Building CXX object common/CMakeFiles/llama-common.dir/parsers/kimi-k2.cpp.o\n"}
+,{"stream_name":"stdout","time":255.668690505,"data":"[ 60%] Building CXX object common/CMakeFiles/llama-common.dir/parsers/kimi-k3.cpp.o\n"}
+,{"stream_name":"stdout","time":258.266042717,"data":"[ 60%] Building CXX object common/CMakeFiles/llama-common.dir/parsers/ling3.cpp.o\n"}
+,{"stream_name":"stdout","time":260.275108452,"data":"[ 64%] Building CXX object common/CMakeFiles/llama-common.dir/parsers/lfm2.cpp.o\n"}
+,{"stream_name":"stdout","time":261.029245916,"data":"[ 64%] Building CXX object common/CMakeFiles/llama-common.dir/parsers/llm-jp-harmony.cpp.o\n"}
+,{"stream_name":"stdout","time":262.142867412,"data":"[ 64%] Building CXX object common/CMakeFiles/llama-common.dir/parsers/minicpm5.cpp.o\n"}
+,{"stream_name":"stdout","time":264.904421984,"data":"[ 64%] Building CXX object common/CMakeFiles/llama-common.dir/parsers/minimax-m3.cpp.o\n"}
+,{"stream_name":"stdout","time":266.130258155,"data":"[ 64%] Building CXX object common/CMakeFiles/llama-common.dir/parsers/ministral3.cpp.o\n"}
+,{"stream_name":"stdout","time":267.16412197,"data":"[ 67%] Building CXX object common/CMakeFiles/llama-common.dir/parsers/muse-glimmer.cpp.o\n"}
+,{"stream_name":"stdout","time":268.552513342,"data":"[ 67%] Building CXX object common/CMakeFiles/llama-common.dir/parsers/muse-spark.cpp.o\n"}
+,{"stream_name":"stdout","time":272.202721565,"data":"[ 67%] Building CXX object common/CMakeFiles/llama-common.dir/parsers/qwen3-coder.cpp.o\n"}
+,{"stream_name":"stdout","time":272.257835375,"data":"[ 67%] Building CXX object common/CMakeFiles/llama-common.dir/parsers/translate-gemma.cpp.o\n"}
+,{"stream_name":"stdout","time":273.660368152,"data":"[ 67%] Building CXX object common/CMakeFiles/llama-common.dir/arg.cpp.o\n"}
+,{"stream_name":"stdout","time":275.21985733,"data":"[ 71%] Building CXX object common/CMakeFiles/llama-common.dir/chat-auto-parser-generator.cpp.o\n"}
+,{"stream_name":"stdout","time":277.652742587,"data":"[ 71%] Building CXX object common/CMakeFiles/llama-common.dir/chat-auto-parser-helpers.cpp.o\n"}
+,{"stream_name":"stdout","time":278.6114966,"data":"[ 71%] Building CXX object common/CMakeFiles/llama-common.dir/chat-diff-analyzer.cpp.o\n"}
+,{"stream_name":"stdout","time":282.570518865,"data":"[ 71%] Building CXX object common/CMakeFiles/llama-common.dir/chat-peg-parser.cpp.o\n"}
+,{"stream_name":"stdout","time":283.133173746,"data":"[ 71%] Building CXX object common/CMakeFiles/llama-common.dir/chat.cpp.o\n"}
+,{"stream_name":"stdout","time":291.135033968,"data":"[ 75%] Building CXX object common/CMakeFiles/llama-common.dir/common.cpp.o\n"}
+,{"stream_name":"stdout","time":291.373225316,"data":"[ 75%] Building CXX object common/CMakeFiles/llama-common.dir/console.cpp.o\n"}
+,{"stream_name":"stdout","time":294.271272671,"data":"[ 75%] Building CXX object common/CMakeFiles/llama-common.dir/debug.cpp.o\n"}
+,{"stream_name":"stdout","time":297.377569458,"data":"[ 75%] Building CXX object common/CMakeFiles/llama-common.dir/download.cpp.o\n"}
+,{"stream_name":"stdout","time":302.455475612,"data":"[ 75%] Building CXX object common/CMakeFiles/llama-common.dir/fit.cpp.o\n"}
+,{"stream_name":"stdout","time":304.245698017,"data":"[ 78%] Building CXX object common/CMakeFiles/llama-common.dir/file-lock.cpp.o\n"}
+,{"stream_name":"stdout","time":305.577121581,"data":"[ 78%] Building CXX object common/CMakeFiles/llama-common.dir/hf-cache.cpp.o\n"}
+,{"stream_name":"stdout","time":307.190879123,"data":"[ 78%] Building CXX object common/CMakeFiles/llama-common.dir/imatrix-loader.cpp.o\n"}
+,{"stream_name":"stdout","time":307.878437606,"data":"[ 78%] Building CXX object common/CMakeFiles/llama-common.dir/json-schema-to-grammar.cpp.o\n"}
+,{"stream_name":"stdout","time":309.860940115,"data":"[ 78%] Building CXX object common/CMakeFiles/llama-common.dir/json-schema.cpp.o\n"}
+,{"stream_name":"stdout","time":313.09723915,"data":"[ 82%] Building CXX object common/CMakeFiles/llama-common.dir/json.cpp.o\n"}
+,{"stream_name":"stdout","time":313.10438255,"data":"[ 82%] Building CXX object common/CMakeFiles/llama-common.dir/kv-mean-center.cpp.o\n"}
+,{"stream_name":"stdout","time":313.813362103,"data":"[ 82%] Building CXX object common/CMakeFiles/llama-common.dir/llguidance.cpp.o\n"}
+,{"stream_name":"stdout","time":315.156809551,"data":"[ 82%] Building CXX object common/CMakeFiles/llama-common.dir/log.cpp.o\n"}
+,{"stream_name":"stdout","time":315.223114147,"data":"[ 82%] Building CXX object common/CMakeFiles/llama-common.dir/ngram-cache.cpp.o\n"}
+,{"stream_name":"stdout","time":317.726463106,"data":"[ 85%] Building CXX object common/CMakeFiles/llama-common.dir/ngram-map.cpp.o\n"}
+,{"stream_name":"stdout","time":317.843728939,"data":"[ 85%] Building CXX object common/CMakeFiles/llama-common.dir/ngram-mod.cpp.o\n"}
+,{"stream_name":"stdout","time":318.271684135,"data":"[ 85%] Building CXX object common/CMakeFiles/llama-common.dir/peg-parser.cpp.o\n"}
+,{"stream_name":"stdout","time":319.790523196,"data":"[ 85%] Building CXX object common/CMakeFiles/llama-common.dir/preset.cpp.o\n"}
+,{"stream_name":"stdout","time":321.812317034,"data":"[ 85%] Building CXX object common/CMakeFiles/llama-common.dir/reasoning-budget.cpp.o\n"}
+,{"stream_name":"stdout","time":324.193835495,"data":"[ 89%] Building CXX object common/CMakeFiles/llama-common.dir/sampling.cpp.o\n"}
+,{"stream_name":"stdout","time":326.713996044,"data":"[ 89%] Building CXX object common/CMakeFiles/llama-common.dir/speculative.cpp.o\n"}
+,{"stream_name":"stdout","time":329.494972808,"data":"[ 89%] Building CXX object common/CMakeFiles/llama-common.dir/subproc.cpp.o\n"}
+,{"stream_name":"stdout","time":330.393589301,"data":"[ 89%] Building CXX object common/CMakeFiles/llama-common.dir/trie.cpp.o\n"}
+,{"stream_name":"stdout","time":330.57522492,"data":"[ 89%] Building CXX object common/CMakeFiles/llama-common.dir/unicode.cpp.o\n"}
+,{"stream_name":"stdout","time":331.273434457,"data":"[ 92%] Building CXX object common/CMakeFiles/llama-common.dir/jinja/lexer.cpp.o\n"}
+,{"stream_name":"stdout","time":331.890996461,"data":"[ 92%] Building CXX object common/CMakeFiles/llama-common.dir/jinja/parser.cpp.o\n"}
+,{"stream_name":"stdout","time":333.266833587,"data":"[ 92%] Building CXX object common/CMakeFiles/llama-common.dir/jinja/runtime.cpp.o\n"}
+,{"stream_name":"stdout","time":334.41484358,"data":"[ 92%] Building CXX object common/CMakeFiles/llama-common.dir/jinja/value.cpp.o\n"}
+,{"stream_name":"stdout","time":338.547555631,"data":"[ 92%] Building CXX object common/CMakeFiles/llama-common.dir/jinja/string.cpp.o\n"}
+,{"stream_name":"stdout","time":340.721322192,"data":"[ 96%] Building CXX object common/CMakeFiles/llama-common.dir/jinja/caps.cpp.o\n"}
+,{"stream_name":"stdout","time":345.951565593,"data":"[ 96%] Linking CXX shared library ../bin/libllama-common.so\n"}
+,{"stream_name":"stdout","time":346.287182225,"data":"[ 96%] Built target llama-common\n"}
+,{"stream_name":"stdout","time":346.298697591,"data":"[ 96%] Building CXX object tools/perplexity/CMakeFiles/llama-perplexity-impl.dir/perplexity.cpp.o\n"}
+,{"stream_name":"stdout","time":351.458314149,"data":"[100%] Linking CXX shared library ../../bin/libllama-perplexity-impl.so\n"}
+,{"stream_name":"stdout","time":351.578104339,"data":"[100%] Built target llama-perplexity-impl\n"}
+,{"stream_name":"stdout","time":351.589567716,"data":"[100%] Building CXX object tools/perplexity/CMakeFiles/llama-perplexity.dir/main.cpp.o\n"}
+,{"stream_name":"stdout","time":351.61565781,"data":"[100%] Linking CXX executable ../../bin/llama-perplexity\n"}
+,{"stream_name":"stdout","time":351.761826016,"data":"[100%] Built target llama-perplexity\n"}
+,{"stream_name":"stderr","time":352.070007994,"data":"Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.\n"}
+,{"stream_name":"stderr","time":390.275901179,"data":"\rFetching 14 files:   0%|          | 0/14 [00:00\u003c?, ?it/s]\rFetching 14 files:   7%|▋         | 1/14 [00:00\u003c00:01,  7.50it/s]\rFetching 14 files:  14%|█▍        | 2/14 [00:00\u003c00:01,  7.92it/s]\rFetching 14 files:  36%|███▌      | 5/14 [00:00\u003c00:00, 15.30it/s]\rFetching 14 files:  50%|█████     | 7/14 [00:00\u003c00:00, 16.01it/s]\rFetching 14 files:  64%|██████▍   | 9/14 [00:01\u003c00:01,  4.23it/s]\rFetching 14 files:  79%|███████▊  | 11/14 [00:01\u003c00:00,  5.77it/s]\rFetching 14 files:  86%|████████▌ | 12/14 [00:12\u003c00:00,  5.77it/s]\rFetching 14 files:  93%|█████████▎| 13/14 [00:30\u003c00:04,  4.84s/it]\rFetching 14 files: 100%|██████████| 14/14 [00:30\u003c00:00,  3.94s/it]\rFetching 14 files: 100%|██████████| 14/14 [00:30\u003c00:00,  2.18s/it]\n"}
+,{"stream_name":"stdout","time":662.874855195,"data":"G4 student torch.float16 {'az': 0.00020366706848129468, 'en': 0.00016798439025889067}\n"}
+,{"stream_name":"stdout","time":662.897697738,"data":"G4 student torch.float16 {'az': 0.00020366706848129468, 'en': 0.00016798439025889067}\n"}
+,{"stream_name":"stdout","time":663.156212798,"data":"A LoRA modules 18 trainable 15144960\n"}
+,{"stream_name":"stdout","time":663.452107551,"data":"B LoRA modules 200 trainable 15237120\n"}
+,{"stream_name":"stderr","time":696.344660725,"data":"/kaggle/src/script.py:129: UserWarning: Detected call of `lr_scheduler.step()` before `optimizer.step()`. In PyTorch 1.1.0 and later, you should call them in the opposite order: `optimizer.step()` before `lr_scheduler.step()`.  Failure to do this will result in PyTorch skipping the first value of the learning rate schedule. See more details at https://pytorch.org/docs/stable/optim.html#how-to-adjust-learning-rate\n"}
+,{"stream_name":"stderr","time":696.344714369,"data":"  schedule.step()\n"}
+,{"stream_name":"stderr","time":700.479364735,"data":"/kaggle/src/script.py:129: UserWarning: Detected call of `lr_scheduler.step()` before `optimizer.step()`. In PyTorch 1.1.0 and later, you should call them in the opposite order: `optimizer.step()` before `lr_scheduler.step()`.  Failure to do this will result in PyTorch skipping the first value of the learning rate schedule. See more details at https://pytorch.org/docs/stable/optim.html#how-to-adjust-learning-rate\n"}
+,{"stream_name":"stderr","time":700.47943271,"data":"  schedule.step()\n"}
+,{"stream_name":"stdout","time":1019.791130159,"data":"A 10/733 {'step': 10, 'loss': 0.8876087740063667, 'grad_norm': 0.5891270637512207, 'lr': 6.666666666666667e-05, 'seconds': 357} peak GiB 9.673061847686768\n"}
+,{"stream_name":"stdout","time":1060.846900893,"data":"B 10/733 {'step': 10, 'loss': 0.8547239936888218, 'grad_norm': 0.852191150188446, 'lr': 6.666666666666667e-05, 'seconds': 397} peak GiB 9.868099689483643\n"}
+,{"stream_name":"stdout","time":1380.808121043,"data":"A 20/733 {'step': 20, 'loss': 0.935583308339119, 'grad_norm': 0.6261159181594849, 'lr': 0.00013333333333333334, 'seconds': 718} peak GiB 9.673061847686768\n"}
+,{"stream_name":"stdout","time":1465.596639117,"data":"B 20/733 {'step': 20, 'loss': 0.8211970925331116, 'grad_norm': 1.176403284072876, 'lr': 0.00013333333333333334, 'seconds': 802} peak GiB 9.868099689483643\n"}
+,{"stream_name":"stdout","time":1740.721163526,"data":"A 30/733 {'step': 30, 'loss': 0.823642373085022, 'grad_norm': nan, 'lr': 0.0002, 'seconds': 1078} peak GiB 9.673061847686768\n"}
+,{"stream_name":"stdout","time":1869.667226785,"data":"B 30/733 {'step': 30, 'loss': 0.6418785229325294, 'grad_norm': 1.2966593503952026, 'lr': 0.0002, 'seconds': 1206} peak GiB 9.868099689483643\n"}
+,{"stream_name":"stdout","time":2100.742643797,"data":"A 40/733 {'step': 40, 'loss': 0.712256595492363, 'grad_norm': nan, 'lr': 0.0001999191303479577, 'seconds': 1438} peak GiB 9.673061847686768\n"}
+,{"stream_name":"stdout","time":2274.024325889,"data":"B 40/733 {'step': 40, 'loss': 0.5217945948243141, 'grad_norm': nan, 'lr': 0.0001999191303479577, 'seconds': 1611} peak GiB 9.868099689483643\n"}
+,{"stream_name":"stdout","time":2460.465952517,"data":"A 50/733 {'step': 50, 'loss': 0.8008326441049576, 'grad_norm': 0.5750627517700195, 'lr': 0.00019963974885425266, 'seconds': 1797} peak GiB 9.673061847686768\n"}
+,{"stream_name":"stdout","time":2678.112549795,"data":"B 50/733 {'step': 50, 'loss': 0.552148625254631, 'grad_norm': 1.238607406616211, 'lr': 0.00019963974885425266, 'seconds': 2015} peak GiB 9.868099689483643\n"}
+,{"stream_name":"stdout","time":2819.689279,"data":"A 60/733 {'step': 60, 'loss': 0.8696414828300476, 'grad_norm': 0.6414228677749634, 'lr': 0.00019916141484135297, 'seconds': 2157} peak GiB 9.673061847686768\n"}
+,{"stream_name":"stdout","time":3082.154382566,"data":"B 60/733 {'step': 60, 'loss': 0.5700887143611908, 'grad_norm': 1.2530102729797363, 'lr': 0.00019916141484135297, 'seconds': 2419} peak GiB 9.868099689483643\n"}
+,{"stream_name":"stdout","time":3178.670564556,"data":"A 70/733 {'step': 70, 'loss': 0.6698807924985886, 'grad_norm': 0.5171383023262024, 'lr': 0.0001984850834075801, 'seconds': 2516} peak GiB 9.673061847686768\n"}
+,{"stream_name":"stdout","time":3485.733644125,"data":"B 70/733 {'step': 70, 'loss': 0.458788700401783, 'grad_norm': 1.1764696836471558, 'lr': 0.0001984850834075801, 'seconds': 2822} peak GiB 9.868099689483643\n"}
+,{"stream_name":"stdout","time":3537.58008966,"data":"A 80/733 {'step': 80, 'loss': 0.8025444746017456, 'grad_norm': 0.5286338925361633, 'lr': 0.00019761210499634753, 'seconds': 2874} peak GiB 9.673061847686768\n"}
+,{"stream_name":"stdout","time":3889.351891329,"data":"B 80/733 {'step': 80, 'loss': 0.49800367653369904, 'grad_norm': 1.154811978340149, 'lr': 0.00019761210499634753, 'seconds': 3226} peak GiB 9.868099689483643\n"}
+,{"stream_name":"stdout","time":3896.513969948,"data":"A 90/733 {'step': 90, 'loss': 0.6285162568092346, 'grad_norm': 0.45672881603240967, 'lr': 0.00019654422269970546, 'seconds': 3233} peak GiB 9.673061847686768\n"}
+,{"stream_name":"stdout","time":4255.150462912,"data":"A 100/733 {'step': 100, 'loss': 0.7703472971916199, 'grad_norm': 0.5649339556694031, 'lr': 0.00019528356877787702, 'seconds': 3592} peak GiB 9.673061847686768\n"}
+,{"stream_name":"stdout","time":4292.414071902,"data":"B 90/733 {'step': 90, 'loss': 0.41239313781261444, 'grad_norm': 0.9329584836959839, 'lr': 0.00019654422269970546, 'seconds': 3629} peak GiB 9.868099689483643\n"}
+,{"stream_name":"stdout","time":4355.735545825,"data":"A dev {'step': 100, 'dev_az': 0.7726410776376724, 'dev_az_sequences': 64, 'dev_en': 0.24450553581118584, 'dev_en_sequences': 32}\n"}
+,{"stream_name":"stdout","time":4695.89291951,"data":"B 100/733 {'step': 100, 'loss': 0.492627814412117, 'grad_norm': 1.0958162546157837, 'lr': 0.00019528356877787702, 'seconds': 4032} peak GiB 9.868099689483643\n"}
+,{"stream_name":"stdout","time":4714.809723808,"data":"A 110/733 {'step': 110, 'loss': 0.5704148188233376, 'grad_norm': 0.4711354076862335, 'lr': 0.0001938326604017349, 'seconds': 4052} peak GiB 9.673061847686768\n"}
+,{"stream_name":"stdout","time":4809.632073088,"data":"B dev {'step': 100, 'dev_az': 0.4671141356229782, 'dev_az_sequences': 64, 'dev_en': 0.2393619753420353, 'dev_en_sequences': 32}\n"}
+,{"stream_name":"stdout","time":5073.490972904,"data":"A 120/733 {'step': 120, 'loss': 0.6885050684213638, 'grad_norm': 0.5768637657165527, 'lr': 0.00019219439462672008, 'seconds': 4410} peak GiB 9.673061847686768\n"}
+,{"stream_name":"stdout","time":5212.871155861,"data":"B 110/733 {'step': 110, 'loss': 0.37367256730794907, 'grad_norm': 0.907561182975769, 'lr': 0.0001938326604017349, 'seconds': 4549} peak GiB 9.868099689483643\n"}
+,{"stream_name":"stdout","time":5432.231150663,"data":"A 130/733 {'step': 130, 'loss': 0.6411888897418976, 'grad_norm': 0.5605774521827698, 'lr': 0.00019037204260823786, 'seconds': 4769} peak GiB 9.673061847686768\n"}
+,{"stream_name":"stdout","time":5615.788622885,"data":"B 120/733 {'step': 120, 'loss': 0.4680362269282341, 'grad_norm': 1.2175899744033813, 'lr': 0.00019219439462672008, 'seconds': 4952} peak GiB 9.868099689483643\n"}
+,{"stream_name":"stdout","time":5790.986256476,"data":"A 140/733 {'step': 140, 'loss': 0.7283932417631149, 'grad_norm': 0.5633503198623657, 'lr': 0.0001883692430700818, 'seconds': 5128} peak GiB 9.673061847686768\n"}
+,{"stream_name":"stdout","time":6019.283214878,"data":"B 130/733 {'step': 130, 'loss': 0.3812400847673416, 'grad_norm': 0.9965879321098328, 'lr': 0.00019037204260823786, 'seconds': 5356} peak GiB 9.868099689483643\n"}
+,{"stream_name":"stdout","time":6150.438012839,"data":"A 150/733 {'step': 150, 'loss': 0.6239407807588577, 'grad_norm': 0.4871031641960144, 'lr': 0.0001861899950389269, 'seconds': 5487} peak GiB 9.673061847686768\n"}
+,{"stream_name":"stdout","time":6422.472089098,"data":"B 140/733 {'step': 140, 'loss': 0.40693146735429764, 'grad_norm': 1.0584675073623657, 'lr': 0.0001883692430700818, 'seconds': 5759} peak GiB 9.868099689483643\n"}
+,{"stream_name":"stdout","time":6509.701453843,"data":"A 160/733 {'step': 160, 'loss': 0.5880846530199051, 'grad_norm': 0.4737827181816101, 'lr': 0.00018383864985939942, 'seconds': 5847} peak GiB 9.673061847686768\n"}
+,{"stream_name":"stdout","time":6826.200906561,"data":"B 150/733 {'step': 150, 'loss': 0.37288765609264374, 'grad_norm': 0.8779217600822449, 'lr': 0.0001861899950389269, 'seconds': 6163} peak GiB 9.868099689483643\n"}
+,{"stream_name":"stdout","time":6869.00536275,"data":"A 170/733 {'step': 170, 'loss': 0.6517045125365257, 'grad_norm': 0.5007827281951904, 'lr': 0.00018131990250566733, 'seconds': 6206} peak GiB 9.673061847686768\n"}
+,{"stream_name":"stdout","time":7227.799277276,"data":"A 180/733 {'step': 180, 'loss': 0.6084476709365845, 'grad_norm': 0.47647014260292053, 'lr': 0.00017863878220689868, 'seconds': 6565} peak GiB 9.673061847686768\n"}
+,{"stream_name":"stdout","time":7229.296206425,"data":"B 160/733 {'step': 160, 'loss': 0.34385137259960175, 'grad_norm': 0.8106994032859802, 'lr': 0.00018383864985939942, 'seconds': 6566} peak GiB 9.868099689483643\n"}
+,{"stream_name":"stdout","time":7586.918128987,"data":"A 190/733 {'step': 190, 'loss': 0.6148478165268898, 'grad_norm': 0.4848131835460663, 'lr': 0.00017580064240530743, 'seconds': 6924} peak GiB 9.673061847686768\n"}
+,{"stream_name":"stdout","time":7632.420591585,"data":"B 170/733 {'step': 170, 'loss': 0.3896266669034958, 'grad_norm': 0.9433121681213379, 'lr': 0.00018131990250566733, 'seconds': 6969} peak GiB 9.868099689483643\n"}
+,{"stream_name":"stdout","time":7946.043159926,"data":"A 200/733 {'step': 200, 'loss': 0.6759679168462753, 'grad_norm': 0.5312478542327881, 'lr': 0.00017281115006683687, 'seconds': 7283} peak GiB 9.673061847686768\n"}
+,{"stream_name":"stdout","time":8035.527629447,"data":"B 180/733 {'step': 180, 'loss': 0.3528651222586632, 'grad_norm': 0.8917840719223022, 'lr': 0.00017863878220689868, 'seconds': 7372} peak GiB 9.868099689483643\n"}
+,{"stream_name":"stdout","time":8046.349165035,"data":"A dev {'step': 200, 'dev_az': 0.6634595971554518, 'dev_az_sequences': 64, 'dev_en': 0.24404071178287268, 'dev_en_sequences': 32}\n"}
+,{"stream_name":"stdout","time":8405.249934508,"data":"A 210/733 {'step': 210, 'loss': 0.5203134343028069, 'grad_norm': 0.45689821243286133, 'lr': 0.00016967627436582445, 'seconds': 7742} peak GiB 9.673061847686768\n"}
+,{"stream_name":"stdout","time":8439.099297441,"data":"B 190/733 {'step': 190, 'loss': 0.3485158681869507, 'grad_norm': 0.9273045063018799, 'lr': 0.00017580064240530743, 'seconds': 7776} peak GiB 9.868099689483643\n"}
+,{"stream_name":"stdout","time":8763.438822789,"data":"A 220/733 {'step': 220, 'loss': 0.5956253856420517, 'grad_norm': 0.4758381247520447, 'lr': 0.00016640227476624164, 'seconds': 8100} peak GiB 9.673061847686768\n"}
+,{"stream_name":"stdout","time":8842.307337646,"data":"B 200/733 {'step': 200, 'loss': 0.3875034973025322, 'grad_norm': 0.9544177651405334, 'lr': 0.00017281115006683687, 'seconds': 8179} peak GiB 9.868099689483643\n"}
+,{"stream_name":"stdout","time":8956.160123245,"data":"B dev {'step': 200, 'dev_az': 0.3597340974956751, 'dev_az_sequences': 64, 'dev_en': 0.23887206241488457, 'dev_en_sequences': 32}\n"}
+,{"stream_name":"stdout","time":9121.532722367,"data":"A 230/733 {'step': 230, 'loss': 0.5089171305298805, 'grad_norm': 0.4171925485134125, 'lr': 0.00016299568852330703, 'seconds': 8458} peak GiB 9.673061847686768\n"}
+,{"stream_name":"stdout","time":9359.260343199,"data":"B 210/733 {'step': 210, 'loss': 0.30427637696266174, 'grad_norm': 0.7420157194137573, 'lr': 0.00016967627436582445, 'seconds': 8696} peak GiB 9.868099689483643\n"}
+,{"stream_name":"stdout","time":9479.8729526,"data":"A 240/733 {'step': 240, 'loss': 0.5593795925378799, 'grad_norm': 0.47373339533805847, 'lr': 0.00015946331763042867, 'seconds': 8817} peak GiB 9.673061847686768\n"}
+,{"stream_name":"stdout","time":9762.209682291,"data":"B 220/733 {'step': 220, 'loss': 0.3238986060023308, 'grad_norm': 0.8304030299186707, 'lr': 0.00016640227476624164, 'seconds': 9099} peak GiB 9.868099689483643\n"}
+,{"stream_name":"stdout","time":9837.778285811,"data":"A 250/733 {'step': 250, 'loss': 0.6061736419796944, 'grad_norm': 0.4907979667186737, 'lr': 0.0001558122152375387, 'seconds': 9175} peak GiB 9.673061847686768\n"}
+,{"stream_name":"stdout","time":10165.352057305,"data":"B 230/733 {'step': 230, 'loss': 0.3351183086633682, 'grad_norm': 0.693809449672699, 'lr': 0.00016299568852330703, 'seconds': 9502} peak GiB 9.868099689483643\n"}
+,{"stream_name":"stdout","time":10196.108928361,"data":"A 260/733 {'step': 260, 'loss': 0.5637483522295952, 'grad_norm': 0.4538131654262543, 'lr': 0.0001520496715679391, 'seconds': 9533} peak GiB 9.673061847686768\n"}
+,{"stream_name":"stdout","time":10554.377375622,"data":"A 270/733 {'step': 270, 'loss': 0.5884224623441696, 'grad_norm': 0.511573851108551, 'lr': 0.00014818319936177888, 'seconds': 9891} peak GiB 9.673061847686768\n"}
+,{"stream_name":"stdout","time":10568.621766802,"data":"B 240/733 {'step': 240, 'loss': 0.3229333460330963, 'grad_norm': 0.7428596019744873, 'lr': 0.00015946331763042867, 'seconds': 9905} peak GiB 9.868099689483643\n"}
+,{"stream_name":"stdout","time":10912.472480905,"data":"A 280/733 {'step': 280, 'loss': 0.584438644349575, 'grad_norm': 0.44696757197380066, 'lr': 0.00014422051887522734, 'seconds': 10249} peak GiB 9.673061847686768\n"}
+,{"stream_name":"stdout","time":10971.833467883,"data":"B 250/733 {'step': 250, 'loss': 0.326750747859478, 'grad_norm': 0.8211576342582703, 'lr': 0.0001558122152375387, 'seconds': 10308} peak GiB 9.868099689483643\n"}
+,{"stream_name":"stdout","time":11270.886829906,"data":"A 290/733 {'step': 290, 'loss': 0.5501925870776176, 'grad_norm': 0.49089357256889343, 'lr': 0.00014016954246529696, 'seconds': 10608} peak GiB 9.673061847686768\n"}
+,{"stream_name":"stdout","time":11375.164379355,"data":"B 260/733 {'step': 260, 'loss': 0.29329293966293335, 'grad_norm': 0.7761949300765991, 'lr': 0.0001520496715679391, 'seconds': 10712} peak GiB 9.868099689483643\n"}
+,{"stream_name":"stdout","time":11629.146541513,"data":"A 300/733 {'step': 300, 'loss': 0.5043050423264503, 'grad_norm': 0.4961257576942444, 'lr': 0.0001360383587910944, 'seconds': 10966} peak GiB 9.673061847686768\n"}
+,{"stream_name":"stdout","time":11729.478127045,"data":"A dev {'step': 300, 'dev_az': 0.6102593783289194, 'dev_az_sequences': 64, 'dev_en': 0.24382314924150705, 'dev_en_sequences': 32}\n"}
+,{"stream_name":"stdout","time":11778.18437835,"data":"B 270/733 {'step': 270, 'loss': 0.3376341536641121, 'grad_norm': 0.859275758266449, 'lr': 0.00014818319936177888, 'seconds': 11115} peak GiB 9.868099689483643\n"}
+,{"stream_name":"stdout","time":12088.201387429,"data":"A 310/733 {'step': 310, 'loss': 0.49564412236213684, 'grad_norm': 0.41301584243774414, 'lr': 0.0001318352166630461, 'seconds': 11425} peak GiB 9.673061847686768\n"}
+,{"stream_name":"stdout","time":12181.154469084,"data":"B 280/733 {'step': 280, 'loss': 0.3032500743865967, 'grad_norm': 0.7331903576850891, 'lr': 0.00014422051887522734, 'seconds': 11518} peak GiB 9.868099689483643\n"}
+,{"stream_name":"stdout","time":12446.718274842,"data":"A 320/733 {'step': 320, 'loss': 0.5675763189792633, 'grad_norm': 0.43831032514572144, 'lr': 0.00012756850857234686, 'seconds': 11784} peak GiB 9.673061847686768\n"}
+,{"stream_name":"stdout","time":12584.061648624,"data":"B 290/733 {'step': 290, 'loss': 0.337328165769577, 'grad_norm': 0.7290806174278259, 'lr': 0.00014016954246529696, 'seconds': 11921} peak GiB 9.868099689483643\n"}
+,{"stream_name":"stdout","time":12805.128796621,"data":"A 330/733 {'step': 330, 'loss': 0.5229009538888931, 'grad_norm': 0.4263753294944763, 'lr': 0.0001232467539335182, 'seconds': 12142} peak GiB 9.673061847686768\n"}
+,{"stream_name":"stdout","time":12987.146000127,"data":"B 300/733 {'step': 300, 'loss': 0.3059592917561531, 'grad_norm': 0.6611727476119995, 'lr': 0.0001360383587910944, 'seconds': 12324} peak GiB 9.868099689483643\n"}
+,{"stream_name":"stdout","time":13101.137250492,"data":"B dev {'step': 300, 'dev_az': 0.3114794776774943, 'dev_az_sequences': 64, 'dev_en': 0.23989840224385262, 'dev_en_sequences': 32}\n"}
+,{"stream_name":"stdout","time":13163.950563711,"data":"A 340/733 {'step': 340, 'loss': 0.4578089043498039, 'grad_norm': 0.3999396860599518, 'lr': 0.00011887858207353677, 'seconds': 12501} peak GiB 9.673061847686768\n"}
+,{"stream_name":"stdout","time":13504.408264536,"data":"B 310/733 {'step': 310, 'loss': 0.2581694833934307, 'grad_norm': 0.6389321684837341, 'lr': 0.0001318352166630461, 'seconds': 12841} peak GiB 9.868099689483643\n"}
+,{"stream_name":"stdout","time":13522.751075907,"data":"A 350/733 {'step': 350, 'loss': 0.5723356828093529, 'grad_norm': 0.45657920837402344, 'lr': 0.00011447271500149848, 'seconds': 12860} peak GiB 9.673061847686768\n"}
+,{"stream_name":"stdout","time":13881.58487085,"data":"A 360/733 {'step': 360, 'loss': 0.4591797664761543, 'grad_norm': 0.3895069658756256, 'lr': 0.00011003794999322245, 'seconds': 13218} peak GiB 9.673061847686768\n"}
+,{"stream_name":"stdout","time":13907.656420914,"data":"B 320/733 {'step': 320, 'loss': 0.3021790012717247, 'grad_norm': 0.7465354204177856, 'lr': 0.00012756850857234686, 'seconds': 13244} peak GiB 9.868099689483643\n"}
+,{"stream_name":"stdout","time":14240.369074162,"data":"A 370/733 {'step': 370, 'loss': 0.5297823846340179, 'grad_norm': 0.5032599568367004, 'lr': 0.00010558314202556864, 'seconds': 13577} peak GiB 9.673061847686768\n"}
+,{"stream_name":"stdout","time":14310.854888586,"data":"B 330/733 {'step': 330, 'loss': 0.29634420573711395, 'grad_norm': 0.6764332056045532, 'lr': 0.0001232467539335182, 'seconds': 13647} peak GiB 9.868099689483643\n"}
+,{"stream_name":"stdout","time":14599.019826715,"data":"A 380/733 {'step': 380, 'loss': 0.5756333768367767, 'grad_norm': 0.47098031640052795, 'lr': 0.00010111718609554255, 'seconds': 13936} peak GiB 9.673061847686768\n"}
+,{"stream_name":"stdout","time":14714.155704453,"data":"B 340/733 {'step': 340, 'loss': 0.3143840730190277, 'grad_norm': 0.6332688331604004, 'lr': 0.00011887858207353677, 'seconds': 14051} peak GiB 9.868099689483643\n"}
+,{"stream_name":"stdout","time":14958.046707971,"data":"A 390/733 {'step': 390, 'loss': 0.46253927797079086, 'grad_norm': 0.3811466693878174, 'lr': 9.664899945949128e-05, 'seconds': 14295} peak GiB 9.673061847686768\n"}
+,{"stream_name":"stdout","time":15117.438170968,"data":"B 350/733 {'step': 350, 'loss': 0.3100230470299721, 'grad_norm': 0.7898817658424377, 'lr': 0.00011447271500149848, 'seconds': 14454} peak GiB 9.868099689483643\n"}
+,{"stream_name":"stdout","time":15316.687190553,"data":"A 400/733 {'step': 400, 'loss': 0.486076183617115, 'grad_norm': 0.47981196641921997, 'lr': 9.21875038278536e-05, 'seconds': 14654} peak GiB 9.673061847686768\n"}
+,{"stream_name":"stdout","time":15416.99348415,"data":"A dev {'step': 400, 'dev_az': 0.5755449533462524, 'dev_az_sequences': 64, 'dev_en': 0.2437281208112836, 'dev_en_sequences': 32}\n"}
+,{"stream_name":"stdout","time":15520.62235894,"data":"B 360/733 {'step': 360, 'loss': 0.26068489253520966, 'grad_norm': 0.597601592540741, 'lr': 0.00011003794999322245, 'seconds': 14857} peak GiB 9.868099689483643\n"}
+,{"stream_name":"stdout","time":15775.80769649,"data":"A 410/733 {'step': 410, 'loss': 0.5851039290428162, 'grad_norm': 0.47657889127731323, 'lr': 8.774160755101685e-05, 'seconds': 15113} peak GiB 9.673061847686768\n"}
+,{"stream_name":"stdout","time":15923.737897136,"data":"B 370/733 {'step': 370, 'loss': 0.2865776866674423, 'grad_norm': 0.745049774646759, 'lr': 0.00010558314202556864, 'seconds': 15260} peak GiB 9.868099689483643\n"}
+,{"stream_name":"stdout","time":16134.371884516,"data":"A 420/733 {'step': 420, 'loss': 0.5196772366762161, 'grad_norm': 0.43402862548828125, 'lr': 8.332018783184953e-05, 'seconds': 15471} peak GiB 9.673061847686768\n"}
+,{"stream_name":"stdout","time":16326.558846679,"data":"B 380/733 {'step': 380, 'loss': 0.31611117720603943, 'grad_norm': 0.7540091276168823, 'lr': 0.00010111718609554255, 'seconds': 15663} peak GiB 9.868099689483643\n"}
+,{"stream_name":"stdout","time":16493.06315343,"data":"A 430/733 {'step': 430, 'loss': 0.5415462702512741, 'grad_norm': 0.47868862748146057, 'lr': 7.893207300042738e-05, 'seconds': 15830} peak GiB 9.673061847686768\n"}
+,{"stream_name":"stdout","time":16729.662534588,"data":"B 390/733 {'step': 390, 'loss': 0.2500765137374401, 'grad_norm': 0.6245028376579285, 'lr': 9.664899945949128e-05, 'seconds': 16066} peak GiB 9.868099689483643\n"}
+,{"stream_name":"stdout","time":16851.262281199,"data":"A 440/733 {'step': 440, 'loss': 0.4780343845486641, 'grad_norm': 0.41003918647766113, 'lr': 7.458602488634416e-05, 'seconds': 16188} peak GiB 9.673061847686768\n"}
+,{"stream_name":"stdout","time":17132.805224229,"data":"B 400/733 {'step': 400, 'loss': 0.2696935385465622, 'grad_norm': 0.6575424075126648, 'lr': 9.21875038278536e-05, 'seconds': 16469} peak GiB 9.868099689483643\n"}
+,{"stream_name":"stdout","time":17210.019766477,"data":"A 450/733 {'step': 450, 'loss': 0.5080043077468872, 'grad_norm': 0.518372118473053, 'lr': 7.029072132380543e-05, 'seconds': 16547} peak GiB 9.673061847686768\n"}
+,{"stream_name":"stdout","time":17246.363948388,"data":"B dev {'step': 400, 'dev_az': 0.2813461609184742, 'dev_az_sequences': 64, 'dev_en': 0.23956590704619884, 'dev_en_sequences': 32}\n"}
+,{"stream_name":"stdout","time":17568.480515284,"data":"A 460/733 {'step': 460, 'loss': 0.5474335476756096, 'grad_norm': 0.5003308057785034, 'lr': 6.605473882443725e-05, 'seconds': 16905} peak GiB 9.673061847686768\n"}
+,{"stream_name":"stdout","time":17649.428569019,"data":"B 410/733 {'step': 410, 'loss': 0.2945925146341324, 'grad_norm': 0.7562863230705261, 'lr': 8.774160755101685e-05, 'seconds': 16986} peak GiB 9.868099689483643\n"}
+,{"stream_name":"stdout","time":17926.865687779,"data":"A 470/733 {'step': 470, 'loss': 0.44484052062034607, 'grad_norm': 0.3725787401199341, 'lr': 6.188653545240793e-05, 'seconds': 17264} peak GiB 9.673061847686768\n"}
+,{"stream_name":"stdout","time":18052.117344017,"data":"B 420/733 {'step': 420, 'loss': 0.2682439126074314, 'grad_norm': 0.6600936055183411, 'lr': 8.332018783184953e-05, 'seconds': 17389} peak GiB 9.868099689483643\n"}
+,{"stream_name":"stdout","time":18285.507324456,"data":"A 480/733 {'step': 480, 'loss': 0.4950467497110367, 'grad_norm': 0.44852113723754883, 'lr': 5.779443393605536e-05, 'seconds': 17622} peak GiB 9.673061847686768\n"}
+,{"stream_name":"stdout","time":18455.189255991,"data":"B 430/733 {'step': 430, 'loss': 0.27454784139990807, 'grad_norm': 0.6813435554504395, 'lr': 7.893207300042738e-05, 'seconds': 17792} peak GiB 9.868099689483643\n"}
+,{"stream_name":"stdout","time":18644.103827035,"data":"A 490/733 {'step': 490, 'loss': 0.5653968900442123, 'grad_norm': 0.476248562335968, 'lr': 5.378660504974271e-05, 'seconds': 17981} peak GiB 9.673061847686768\n"}
+,{"stream_name":"stdout","time":18858.234096877,"data":"B 440/733 {'step': 440, 'loss': 0.2527981288731098, 'grad_norm': 0.6772314310073853, 'lr': 7.458602488634416e-05, 'seconds': 18195} peak GiB 9.868099689483643\n"}
+,{"stream_name":"stdout","time":19002.974590941,"data":"A 500/733 {'step': 500, 'loss': 0.43323515728116035, 'grad_norm': 0.3961707353591919, 'lr': 4.987105129912252e-05, 'seconds': 18340} peak GiB 9.673061847686768\n"}
+,{"stream_name":"stdout","time":19103.333638237,"data":"A dev {'step': 500, 'dev_az': 0.5520113138481975, 'dev_az_sequences': 64, 'dev_en': 0.24337750114500523, 'dev_en_sequences': 32}\n"}
+,{"stream_name":"stdout","time":19261.542282373,"data":"B 450/733 {'step': 450, 'loss': 0.2827925905585289, 'grad_norm': 0.6908247470855713, 'lr': 7.029072132380543e-05, 'seconds': 18598} peak GiB 9.868099689483643\n"}
+,{"stream_name":"stdout","time":19462.207504789,"data":"A 510/733 {'step': 510, 'loss': 0.48341289907693863, 'grad_norm': 0.42510727047920227, 'lr': 4.6055590942386806e-05, 'seconds': 18799} peak GiB 9.673061847686768\n"}
+,{"stream_name":"stdout","time":19664.743990467,"data":"B 460/733 {'step': 460, 'loss': 0.29061075299978256, 'grad_norm': 0.7495312094688416, 'lr': 6.605473882443725e-05, 'seconds': 19001} peak GiB 9.868099689483643\n"}
+,{"stream_name":"stdout","time":19820.861864769,"data":"A 520/733 {'step': 520, 'loss': 0.483854278922081, 'grad_norm': 0.470146507024765, 'lr': 4.234784237940701e-05, 'seconds': 19158} peak GiB 9.673061847686768\n"}
+,{"stream_name":"stdout","time":20067.885573328,"data":"B 470/733 {'step': 470, 'loss': 0.25798868015408516, 'grad_norm': 0.5992480516433716, 'lr': 6.188653545240793e-05, 'seconds': 19404} peak GiB 9.868099689483643\n"}
+,{"stream_name":"stdout","time":20179.166459022,"data":"A 530/733 {'step': 530, 'loss': 0.5092966854572296, 'grad_norm': 0.43734225630760193, 'lr': 3.8755208939934816e-05, 'seconds': 19516} peak GiB 9.673061847686768\n"}
+,{"stream_name":"stdout","time":20470.772872057,"data":"B 480/733 {'step': 480, 'loss': 0.26028119027614594, 'grad_norm': 0.6531776785850525, 'lr': 5.779443393605536e-05, 'seconds': 19807} peak GiB 9.868099689483643\n"}
+,{"stream_name":"stdout","time":20537.729054618,"data":"A 540/733 {'step': 540, 'loss': 0.5605699941515923, 'grad_norm': 0.4788531959056854, 'lr': 3.528486410123758e-05, 'seconds': 19875} peak GiB 9.673061847686768\n"}
+,{"stream_name":"stdout","time":20874.067267196,"data":"B 490/733 {'step': 490, 'loss': 0.2704149819910526, 'grad_norm': 0.6735156178474426, 'lr': 5.378660504974271e-05, 'seconds': 20211} peak GiB 9.868099689483643\n"}
+,{"stream_name":"stdout","time":20896.613599339,"data":"A 550/733 {'step': 550, 'loss': 0.434414342045784, 'grad_norm': 0.4640089273452759, 'lr': 3.1943737164684094e-05, 'seconds': 20233} peak GiB 9.673061847686768\n"}
+,{"stream_name":"stdout","time":21255.192091324,"data":"A 560/733 {'step': 560, 'loss': 0.5163855478167534, 'grad_norm': 0.43992215394973755, 'lr': 2.8738499419881516e-05, 'seconds': 20592} peak GiB 9.673061847686768\n"}
+,{"stream_name":"stdout","time":21277.159893407,"data":"B 500/733 {'step': 500, 'loss': 0.25379300490021706, 'grad_norm': 0.5636647343635559, 'lr': 4.987105129912252e-05, 'seconds': 20614} peak GiB 9.868099689483643\n"}
+,{"stream_name":"stdout","time":21391.158513144,"data":"B dev {'step': 500, 'dev_az': 0.26312353694811463, 'dev_az_sequences': 64, 'dev_en': 0.2384657170623541, 'dev_en_sequences': 32}\n"}
+,{"stream_name":"stdout","time":21613.832021574,"data":"A 570/733 {'step': 570, 'loss': 0.5449840277433395, 'grad_norm': 0.4683370292186737, 'lr': 2.567555082398818e-05, 'seconds': 20951} peak GiB 9.673061847686768\n"}
+,{"stream_name":"stdout","time":21794.657570771,"data":"B 510/733 {'step': 510, 'loss': 0.28333671018481255, 'grad_norm': 0.6232733130455017, 'lr': 4.6055590942386806e-05, 'seconds': 21131} peak GiB 9.868099689483643\n"}
+,{"stream_name":"stdout","time":21972.271675971,"data":"A 580/733 {'step': 580, 'loss': 0.49126818031072617, 'grad_norm': 0.43505197763442993, 'lr': 2.2761007222801866e-05, 'seconds': 21309} peak GiB 9.673061847686768\n"}
+,{"stream_name":"stdout","time":22197.97127278,"data":"B 520/733 {'step': 520, 'loss': 0.3224223107099533, 'grad_norm': 0.7141790390014648, 'lr': 4.234784237940701e-05, 'seconds': 21535} peak GiB 9.868099689483643\n"}
+,{"stream_name":"stdout","time":22330.825090007,"data":"A 590/733 {'step': 590, 'loss': 0.5245034545660019, 'grad_norm': 0.4929649531841278, 'lr': 2.000068813913777e-05, 'seconds': 21668} peak GiB 9.673061847686768\n"}
+,{"stream_name":"stdout","time":22600.997952123,"data":"B 530/733 {'step': 530, 'loss': 0.26375406980514526, 'grad_norm': 0.6323522925376892, 'lr': 3.8755208939934816e-05, 'seconds': 21938} peak GiB 9.868099689483643\n"}
+,{"stream_name":"stdout","time":22688.910579181,"data":"A 600/733 {'step': 600, 'loss': 0.4694088473916054, 'grad_norm': 0.39686039090156555, 'lr': 1.740010515288033e-05, 'seconds': 22026} peak GiB 9.673061847686768\n"}
+,{"stream_name":"stdout","time":22789.533732,"data":"A dev {'step': 600, 'dev_az': 0.5401176363229752, 'dev_az_sequences': 64, 'dev_en': 0.24312532413750887, 'dev_en_sequences': 32}\n"}
+,{"stream_name":"stdout","time":23004.049454856,"data":"B 540/733 {'step': 540, 'loss': 0.2829388678073883, 'grad_norm': 0.7123464941978455, 'lr': 3.528486410123758e-05, 'seconds': 22341} peak GiB 9.868099689483643\n"}
+,{"stream_name":"stdout","time":23148.075219206,"data":"A 610/733 {'step': 610, 'loss': 0.5394214987754822, 'grad_norm': 0.4846687614917755, 'lr': 1.496445089591031e-05, 'seconds': 22485} peak GiB 9.673061847686768\n"}
+,{"stream_name":"stdout","time":23407.329808415,"data":"B 550/733 {'step': 550, 'loss': 0.2654726877808571, 'grad_norm': 0.6708630919456482, 'lr': 3.1943737164684094e-05, 'seconds': 22744} peak GiB 9.868099689483643\n"}
+,{"stream_name":"stdout","time":23506.551576884,"data":"A 620/733 {'step': 620, 'loss': 0.47830818593502045, 'grad_norm': 0.4450227618217468, 'lr': 1.2698588683881186e-05, 'seconds': 22843} peak GiB 9.673061847686768\n"}
+,{"stream_name":"stdout","time":23810.614237091,"data":"B 560/733 {'step': 560, 'loss': 0.269608736038208, 'grad_norm': 0.6611546874046326, 'lr': 2.8738499419881516e-05, 'seconds': 23147} peak GiB 9.868099689483643\n"}
+,{"stream_name":"stdout","time":23865.407302814,"data":"A 630/733 {'step': 630, 'loss': 0.568829357624054, 'grad_norm': 0.538367748260498, 'lr': 1.0607042805547329e-05, 'seconds': 23202} peak GiB 9.673061847686768\n"}
+,{"stream_name":"stdout","time":24213.913336505,"data":"B 570/733 {'step': 570, 'loss': 0.32788488641381264, 'grad_norm': 0.6766642928123474, 'lr': 2.567555082398818e-05, 'seconds': 23550} peak GiB 9.868099689483643\n"}
+,{"stream_name":"stdout","time":24224.137635282,"data":"A 640/733 {'step': 640, 'loss': 0.44352276623249054, 'grad_norm': 0.42195770144462585, 'lr': 8.693989489033495e-06, 'seconds': 23561} peak GiB 9.673061847686768\n"}
+,{"stream_name":"stdout","time":24582.828905771,"data":"A 650/733 {'step': 650, 'loss': 0.4365733154118061, 'grad_norm': 0.40108367800712585, 'lr': 6.96324856308318e-06, 'seconds': 23920} peak GiB 9.673061847686768\n"}
+,{"stream_name":"stdout","time":24616.949860741,"data":"B 580/733 {'step': 580, 'loss': 0.27390214428305626, 'grad_norm': 0.6360720992088318, 'lr': 2.2761007222801866e-05, 'seconds': 23953} peak GiB 9.868099689483643\n"}
+,{"stream_name":"stdout","time":24941.261597362,"data":"A 660/733 {'step': 660, 'loss': 0.4638587683439255, 'grad_norm': 0.4139275550842285, 'lr': 5.418275829936537e-06, 'seconds': 24278} peak GiB 9.673061847686768\n"}
+,{"stream_name":"stdout","time":25020.127235097,"data":"B 590/733 {'step': 590, 'loss': 0.25560079142451286, 'grad_norm': 0.7012012004852295, 'lr': 2.000068813913777e-05, 'seconds': 24357} peak GiB 9.868099689483643\n"}
+,{"stream_name":"stdout","time":25299.830215363,"data":"A 670/733 {'step': 670, 'loss': 0.47801266610622406, 'grad_norm': 0.43388262391090393, 'lr': 4.062156165066211e-06, 'seconds': 24637} peak GiB 9.673061847686768\n"}
+,{"stream_name":"stdout","time":25423.101159159,"data":"B 600/733 {'step': 600, 'loss': 0.24651411175727844, 'grad_norm': 0.6130225658416748, 'lr': 1.740010515288033e-05, 'seconds': 24760} peak GiB 9.868099689483643\n"}
+,{"stream_name":"stdout","time":25537.036177223,"data":"B dev {'step': 600, 'dev_az': 0.2531923637725413, 'dev_az_sequences': 64, 'dev_en': 0.23779997043311596, 'dev_en_sequences': 32}\n"}
+,{"stream_name":"stdout","time":25658.592856047,"data":"A 680/733 {'step': 680, 'loss': 0.4898788332939148, 'grad_norm': 0.4383297264575958, 'lr': 2.8975973575499527e-06, 'seconds': 24995} peak GiB 9.673061847686768\n"}
+,{"stream_name":"stdout","time":25940.236609776,"data":"B 610/733 {'step': 610, 'loss': 0.25579217821359634, 'grad_norm': 0.7123944759368896, 'lr': 1.496445089591031e-05, 'seconds': 25277} peak GiB 9.868099689483643\n"}
+,{"stream_name":"stdout","time":26017.12063871,"data":"A 690/733 {'step': 690, 'loss': 0.4227043688297272, 'grad_norm': 0.40839359164237976, 'lr': 1.9269247033782744e-06, 'seconds': 25354} peak GiB 9.673061847686768\n"}
+,{"stream_name":"stdout","time":26343.52007976,"data":"B 620/733 {'step': 620, 'loss': 0.24401331692934036, 'grad_norm': 0.6270301342010498, 'lr': 1.2698588683881186e-05, 'seconds': 25680} peak GiB 9.868099689483643\n"}
+,{"stream_name":"stdout","time":26376.384600544,"data":"A 700/733 {'step': 700, 'loss': 0.5318930670619011, 'grad_norm': 0.49466651678085327, 'lr': 1.1520763624931597e-06, 'seconds': 25713} peak GiB 9.673061847686768\n"}
+,{"stream_name":"stdout","time":26476.901672337,"data":"A dev {'step': 700, 'dev_az': 0.5360232377424836, 'dev_az_sequences': 64, 'dev_en': 0.2431034417822957, 'dev_en_sequences': 32}\n"}
+,{"stream_name":"stdout","time":26746.870283043,"data":"B 630/733 {'step': 630, 'loss': 0.2795574888586998, 'grad_norm': 0.7632550001144409, 'lr': 1.0607042805547329e-05, 'seconds': 26083} peak GiB 9.868099689483643\n"}
+,{"stream_name":"stdout","time":26835.722096361,"data":"A 710/733 {'step': 710, 'loss': 0.39145199209451675, 'grad_norm': 0.36348646879196167, 'lr': 5.7459948882852e-07, 'seconds': 26173} peak GiB 9.673061847686768\n"}
+,{"stream_name":"stdout","time":27149.978191604,"data":"B 640/733 {'step': 640, 'loss': 0.2396574355661869, 'grad_norm': 0.6583117246627808, 'lr': 8.693989489033495e-06, 'seconds': 26487} peak GiB 9.868099689483643\n"}
+,{"stream_name":"stdout","time":27194.002033367,"data":"A 720/733 {'step': 720, 'loss': 0.515108622610569, 'grad_norm': 0.5382199883460999, 'lr': 1.9564714107945803e-07, 'seconds': 26531} peak GiB 9.673061847686768\n"}
+,{"stream_name":"stdout","time":27552.181671221,"data":"A 730/733 {'step': 730, 'loss': 0.5160864070057869, 'grad_norm': 0.4629392623901367, 'lr': 1.5975980368709843e-08, 'seconds': 26889} peak GiB 9.673061847686768\n"}
+,{"stream_name":"stdout","time":27552.826815758,"data":"B 650/733 {'step': 650, 'loss': 0.2604295089840889, 'grad_norm': 0.5692176818847656, 'lr': 6.96324856308318e-06, 'seconds': 26889} peak GiB 9.868099689483643\n"}
+,{"stream_name":"stdout","time":27733.424154981,"data":"A dev {'step': 733, 'dev_az': 0.5359238376840949, 'dev_az_sequences': 64, 'dev_en': 0.24311321880668402, 'dev_en_sequences': 32}\n"}
+,{"stream_name":"stdout","time":27956.05068149,"data":"B 660/733 {'step': 660, 'loss': 0.2527097128331661, 'grad_norm': 0.5970869660377502, 'lr': 5.418275829936537e-06, 'seconds': 27293} peak GiB 9.868099689483643\n"}
+,{"stream_name":"stdout","time":28039.119131011,"data":"A dev {'step': 733, 'dev_az': 0.5421196943674332, 'dev_az_sequences': 195, 'dev_en': 0.25660575526891294, 'dev_en_sequences': 97}\n"}
+,{"stream_name":"stdout","time":28039.240206422,"data":"+ /usr/bin/python3 /tmp/w/llama.cpp/convert_lora_to_gguf.py --base /tmp/w/base --outtype f16 --outfile /kaggle/working/lora_A.gguf /tmp/w/A/adapter \u003e /kaggle/working/convert_lora_A.log 2\u003e\u00261\n"}
+,{"stream_name":"stdout","time":28359.900773621,"data":"B 670/733 {'step': 670, 'loss': 0.2696019634604454, 'grad_norm': 0.6373105645179749, 'lr': 4.062156165066211e-06, 'seconds': 27696} peak GiB 9.868099689483643\n"}
+,{"stream_name":"stdout","time":28596.431277354,"data":"A export {'gguf_bytes': 30292768, 'limit_bytes': 57323256.0, 'size_passed': True, 'sha256': '8d6614ece89cbf44c942f87b13b44e9f0ff45814b555846a9f1b2915f0dae8d8', 'peft_bytes': 60584720, 'ntrex_nll': {'az': {'torch': 2.6926493048667908, 'llama': 2.693362868350333, 'diff': -0.0007135634835422344}, 'en': {'torch': 2.6621405482292175, 'llama': 2.6630737554547355, 'diff': -0.0009332072255179291}}}\n"}
+,{"stream_name":"stdout","time":28764.06688953,"data":"B 680/733 {'step': 680, 'loss': 0.267710879445076, 'grad_norm': 0.6271563768386841, 'lr': 2.8975973575499527e-06, 'seconds': 28101} peak GiB 9.868099689483643\n"}
+,{"stream_name":"stdout","time":29166.93479155,"data":"B 690/733 {'step': 690, 'loss': 0.24198483675718307, 'grad_norm': 0.60381019115448, 'lr': 1.9269247033782744e-06, 'seconds': 28503} peak GiB 9.868099689483643\n"}
+,{"stream_name":"stdout","time":29569.576682505,"data":"B 700/733 {'step': 700, 'loss': 0.2652941793203354, 'grad_norm': 0.7526012659072876, 'lr': 1.1520763624931597e-06, 'seconds': 28906} peak GiB 9.868099689483643\n"}
+,{"stream_name":"stdout","time":29683.507964674,"data":"B dev {'step': 700, 'dev_az': 0.2502585812471807, 'dev_az_sequences': 64, 'dev_en': 0.23762967623770237, 'dev_en_sequences': 32}\n"}
+,{"stream_name":"stdout","time":30086.23084962,"data":"B 710/733 {'step': 710, 'loss': 0.23522090911865234, 'grad_norm': 0.4941275417804718, 'lr': 5.7459948882852e-07, 'seconds': 29423} peak GiB 9.868099689483643\n"}
+,{"stream_name":"stdout","time":30488.783228208,"data":"B 720/733 {'step': 720, 'loss': 0.2590945363044739, 'grad_norm': 0.7324745059013367, 'lr': 1.9564714107945803e-07, 'seconds': 29825} peak GiB 9.868099689483643\n"}
+,{"stream_name":"stdout","time":30891.417865756,"data":"B 730/733 {'step': 730, 'loss': 0.24871423467993736, 'grad_norm': 0.6709674000740051, 'lr': 1.5975980368709843e-08, 'seconds': 30228} peak GiB 9.868099689483643\n"}
+,{"stream_name":"stdout","time":31095.800721472,"data":"B dev {'step': 733, 'dev_az': 0.25020070979371667, 'dev_az_sequences': 64, 'dev_en': 0.23762847017496824, 'dev_en_sequences': 32}\n"}
+,{"stream_name":"stdout","time":31441.414292814,"data":"B dev {'step': 733, 'dev_az': 0.25500850249559454, 'dev_az_sequences': 195, 'dev_en': 0.252619005816499, 'dev_en_sequences': 97}\n"}
+,{"stream_name":"stdout","time":31441.563901093,"data":"+ /usr/bin/python3 /tmp/w/llama.cpp/convert_lora_to_gguf.py --base /tmp/w/base --outtype f16 --outfile /kaggle/working/lora_B.gguf /tmp/w/B/adapter \u003e /kaggle/working/convert_lora_B.log 2\u003e\u00261\n"}
+,{"stream_name":"stdout","time":31888.782248585,"data":"B export {'gguf_bytes': 30501952, 'limit_bytes': 57323256.0, 'size_passed': True, 'sha256': 'be2232282d42d3bcd5b3d3c18a1b20b43be7b69e0acfa4c686f4f98a374a7876', 'peft_bytes': 61001912, 'ntrex_nll': {'az': {'torch': 2.3406792879104614, 'llama': 2.3415750102852417, 'diff': -0.0008957223747803056}, 'en': {'torch': 2.672728180885315, 'llama': 2.6727821990168796, 'diff': -5.4018131564692595e-05}}}\n"}
+,{"stream_name":"stderr","time":31893.932422371,"data":"/usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\\|'\n"}
+,{"stream_name":"stderr","time":31893.932457286,"data":"  cells[i][c] = re.sub('\\\\\\\\\\|', '|', cell)\n"}
+,{"stream_name":"stderr","time":31894.19588944,"data":"/usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\\_'\n"}
+,{"stream_name":"stderr","time":31894.195914098,"data":"  text = re.sub(r'_', '\\_', text) # Escape underscores in display text\n"}
+,{"stream_name":"stderr","time":31895.096266527,"data":"[NbConvertApp] Converting notebook __script__.ipynb to html\n"}
+,{"stream_name":"stderr","time":31896.239040698,"data":"[NbConvertApp] Writing 340273 bytes to __results__.html\n"}
+]

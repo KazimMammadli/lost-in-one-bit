@@ -1,0 +1,76 @@
+{
+ "run": "A",
+ "smoke": true,
+ "rank": 85,
+ "alpha": 16,
+ "lr": 0.0002,
+ "sequences_per_step": 2,
+ "micro_batch": 2,
+ "g4": {
+  "torch.float32": {
+   "az": -4.756650924697681e-05,
+   "en": 1.2058639526468795e-05
+  }
+ },
+ "steps": [
+  {
+   "step": 1,
+   "loss": 1.977372169494629,
+   "grad_norm": 4.279007911682129,
+   "lr": 6.666666666666667e-06,
+   "seconds": 76
+  },
+  {
+   "step": 2,
+   "loss": 1.9290281534194946,
+   "grad_norm": 3.548449754714966,
+   "lr": 1.3333333333333333e-05,
+   "seconds": 147
+  },
+  {
+   "step": 3,
+   "loss": 1.8492200374603271,
+   "grad_norm": 3.3037660121917725,
+   "lr": 2e-05,
+   "seconds": 217
+  },
+  {
+   "step": 4,
+   "loss": 1.7396965026855469,
+   "grad_norm": 3.0061941146850586,
+   "lr": 2.6666666666666667e-05,
+   "seconds": 286
+  }
+ ],
+ "dev": [
+  {
+   "step": 4,
+   "dev_az": 1.7935166358947754,
+   "dev_az_sequences": 1,
+   "dev_en": 0.29259490966796875,
+   "dev_en_sequences": 1
+  }
+ ],
+ "dtype": "torch.float32",
+ "trainable": 15144960,
+ "peak_gpu_gib": null,
+ "export": {
+  "gguf_bytes": 30292768,
+  "limit_bytes": 57323256.0,
+  "size_passed": true,
+  "sha256": "4ebdae1718f1add25c18e3626f22cd82ce69dc9cf42a4f0026b53f280cbf9c0a",
+  "peft_bytes": 60584720,
+  "ntrex_nll": {
+   "az": {
+    "torch": 3.424605906009674,
+    "llama": 3.4257208742614904,
+    "diff": -0.0011149682518163395
+   },
+   "en": {
+    "torch": 2.8342512249946594,
+    "llama": 2.834823811263353,
+    "diff": -0.000572586268693609
+   }
+  }
+ }
+}

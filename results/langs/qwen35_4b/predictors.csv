@@ -1,0 +1,11 @@
+outcome,predictor,rho,lo,hi,p,p_holm
+drop,log10_docs,-0.6469,-0.9167,-0.1924,0.0106,0.0318
+drop,token_ratio,0.6266,0.1650,0.8788,0.0126,0.0318
+drop,baseline_split_half,-0.4621,-0.7480,0.0108,0.0560,0.0560
+drop,log10_docs | token_ratio,-0.2623,-0.7670,0.2396,0.2784,
+drop,token_ratio | log10_docs,0.1655,-0.3567,0.6625,0.6177,
+kept,log10_docs,0.7474,0.3598,0.9471,0.0018,0.0054
+kept,token_ratio,-0.7143,-0.9180,-0.2976,0.0042,0.0084
+kept,baseline_split_half,0.5877,0.1804,0.8181,0.0070,0.0084
+kept,log10_docs | token_ratio,0.3622,-0.1211,0.8202,0.1294,
+kept,token_ratio | log10_docs,-0.1897,-0.7015,0.3403,0.5183,

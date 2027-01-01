@@ -1,0 +1,14 @@
+{
+  "id": "<kaggle-user>/az-1bit-text",
+  "title": "az-1bit-text",
+  "code_file": "make_text.py",
+  "language": "python",
+  "kernel_type": "script",
+  "is_private": true,
+  "enable_gpu": false,
+  "enable_tpu": false,
+  "enable_internet": true,
+  "dataset_sources": [],
+  "competition_sources": [],
+  "kernel_sources": []
+}

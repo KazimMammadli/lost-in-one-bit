@@ -1,0 +1,51 @@
+{
+  "family": "qwen3_8b",
+  "fork_commit": "30256a29ac568755d53fc5ee2eea3facd0a780a9",
+  "models": {
+    "bf16": {
+      "file": "bf16.gguf",
+      "sha256": "718f3bae81cf1f13e40acc31d888b9fb8ae1f708516ef872e97b0f61b0797747",
+      "size": 16388044192,
+      "seconds": 5262
+    },
+    "q4km": {
+      "file": "q4km.gguf",
+      "sha256": "050ace49d0139ed66dca6f62f81eb9a6f9e4b72cde96c201bb56bb94a16c2c05",
+      "size": 5027784096,
+      "seconds": 1047
+    },
+    "q2k": {
+      "file": "q2k.gguf",
+      "sha256": "ca37951220f0a741826e84adef0242bcf93c50dd53781b58ee886c100e1717a9",
+      "size": 3281733024,
+      "seconds": 1564
+    },
+    "1bit": {
+      "file": "Bonsai-8B-Q1_0.gguf",
+      "sha256": "284a335aa3fb2ced3b1b01fcb40b08aa783e3b70832767f0dd2e3fdfa134bd54",
+      "size": 1158654496,
+      "seconds": 874
+    },
+    "ternary": {
+      "file": "Ternary-Bonsai-8B-PQ2_0.gguf",
+      "sha256": "1376f942aa90e60f7b570c1d81b3916fea1315ff85aa1c4d19006af68fb4b922",
+      "size": 2182184672,
+      "seconds": 942,
+      "kernel": "<kaggle-user>/az-1bit-eval-qwen3-8b-rerun"
+    }
+  },
+  "errors": [
+    "ternary: .timeout, self.source_address)\n        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/usr/lib/python3.13/socket.py\", line 868, in create_connection\n    raise exceptions[0]\n  File \"/usr/lib/python3.13/socket.py\", line 853, in create_connection\n    sock.connect(sa)\n    ~~~~~~~~~~~~^^^^\nConnectionRefusedError: [Errno 111] Connection refused\n\nDuring handling of the above exception, another exception occurred:\n\nTraceback (most recent call last):\n  File \"/kaggle/src/script.py\", line 145, in run_model\n    urllib.request.urlopen(\"http://127.0.0.1:8080/health\", timeout=5)\n    ~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/usr/lib/python3.13/urllib/request.py\", line 189, in urlopen\n    return opener.open(url, data, timeout)\n           ~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^\n  File \"/usr/lib/python3.13/urllib/request.py\", line 489, in open\n    response = self._open(req, data)\n  File \"/usr/lib/python3.13/urllib/request.py\", line 506, in _open\n    result = self._call_chain(self.handle_open, protocol, protocol +\n                              '_open', req)\n  File \"/usr/lib/python3.13/urllib/request.py\", line 466, in _call_chain\n    result = func(*args)\n  File \"/usr/lib/python3.13/urllib/request.py\", line 1360, in http_open\n    return self.do_open(http.client.HTTPConnection, req)\n           ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/usr/lib/python3.13/urllib/request.py\", line 1334, in do_open\n    raise URLError(err)\nurllib.error.URLError: <urlopen error [Errno 111] Connection refused>\n\nDuring handling of the above exception, another exception occurred:\n\nTraceback (most recent call last):\n  File \"/kaggle/src/script.py\", line 205, in main\n    run_model(name, path, items)\n    ~~~~~~~~~^^^^^^^^^^^^^^^^^^^\n  File \"/kaggle/src/script.py\", line 148, in run_model\n    assert srv.poll() is None, f\"server for {name} exited, see server_{name}.log\"\n           ^^^^^^^^^^^^^^^^^^\nAssertionError: server for ternary exited, see server_ternary.log\n"
+  ],
+  "data": {
+    "facebook/belebele": "c8e56b6fb6e58e7000e648ffb8828375ac7c059b",
+    "jafarisbarov/TUMLU-mini": "3523de73e1d1d784118d328f40b49d53afd6f334",
+    "az_eval_sha256": "231d191315a96cb71c37bfd9bbe732f04140a32bc9e5f1ae88aa8c542cd68cdc"
+  },
+  "gpus": [
+    "Tesla T4, 15360 MiB",
+    "Tesla T4, 15360 MiB"
+  ],
+  "build_seconds": 2132,
+  "bf16_source": "converted Qwen/Qwen3-8B@b968826d9c46dd6066d109eabc6255188de91218"
+}

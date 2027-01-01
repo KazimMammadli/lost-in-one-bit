@@ -1,0 +1,160 @@
+{"model": "qwen35_4b_bf16", "lang": "az", "id": "az-1066", "output": "Məmməd Əli Rəhimov", "reasoning": null, "finish": "stop", "prompt_tps": 10.947227367739181, "gen_tps": 2.2923566182513304}
+{"model": "qwen35_4b_bf16", "lang": "az", "id": "az-580", "output": "Gülistan", "reasoning": null, "finish": "stop", "prompt_tps": 10.850735756029772, "gen_tps": 2.2983301482308027}
+{"model": "qwen35_4b_bf16", "lang": "az", "id": "az-054", "output": "Polşada", "reasoning": null, "finish": "stop", "prompt_tps": 10.819838863090677, "gen_tps": 2.3038325021617627}
+{"model": "qwen35_4b_bf16", "lang": "az", "id": "az-1477", "output": "Bam", "reasoning": null, "finish": "stop", "prompt_tps": 10.882406376721242, "gen_tps": 2.205764766216507}
+{"model": "qwen35_4b_bf16", "lang": "az", "id": "az-1541", "output": "Dolar", "reasoning": null, "finish": "stop", "prompt_tps": 10.612980918625208, "gen_tps": 2.275504422442845}
+{"model": "qwen35_4b_bf16", "lang": "az", "id": "az-1535", "output": "Təbriz", "reasoning": null, "finish": "stop", "prompt_tps": 10.948020363317877, "gen_tps": 2.297241185629148}
+{"model": "qwen35_4b_bf16", "lang": "az", "id": "az-823", "output": "1993-cü il", "reasoning": null, "finish": "stop", "prompt_tps": 10.849351793318352, "gen_tps": 2.2044543203997997}
+{"model": "qwen35_4b_bf16", "lang": "az", "id": "az-810", "output": "1828-ci il", "reasoning": null, "finish": "stop", "prompt_tps": 10.9061476167764, "gen_tps": 2.264520102899793}
+{"model": "qwen35_4b_bf16", "lang": "az", "id": "az-967", "output": "1990", "reasoning": null, "finish": "stop", "prompt_tps": 10.9846452966495, "gen_tps": 2.338364910028487}
+{"model": "qwen35_4b_bf16", "lang": "az", "id": "az-1048", "output": "Latin alfabəsi", "reasoning": null, "finish": "stop", "prompt_tps": 10.595404374580012, "gen_tps": 2.390143050061546}
+{"model": "qwen35_4b_bf16", "lang": "az", "id": "az-1559", "output": "Türkmən dili", "reasoning": null, "finish": "stop", "prompt_tps": 11.023520192406277, "gen_tps": 2.3784346379998698}
+{"model": "qwen35_4b_bf16", "lang": "az", "id": "az-987", "output": "Şərq dili", "reasoning": null, "finish": "stop", "prompt_tps": 10.986736633372894, "gen_tps": 2.3533260144894284}
+{"model": "qwen35_4b_bf16", "lang": "az", "id": "az-1178", "output": "18", "reasoning": null, "finish": "stop", "prompt_tps": 10.963336980470102, "gen_tps": 2.3213813147375215}
+{"model": "qwen35_4b_bf16", "lang": "az", "id": "az-935", "output": "Bakı", "reasoning": null, "finish": "stop", "prompt_tps": 10.955082162639913, "gen_tps": 2.3915415956843833}
+{"model": "qwen35_4b_bf16", "lang": "az", "id": "az-1138", "output": "465", "reasoning": null, "finish": "stop", "prompt_tps": 11.005825058441381, "gen_tps": 2.3897013430918115}
+{"model": "qwen35_4b_bf16", "lang": "az", "id": "az-1240", "output": "72", "reasoning": null, "finish": "stop", "prompt_tps": 11.029064013809135, "gen_tps": 2.358980165694767}
+{"model": "qwen35_4b_bf16", "lang": "az", "id": "az-1203", "output": "78", "reasoning": null, "finish": "stop", "prompt_tps": 7.988388481521059, "gen_tps": 1.5040149679569612}
+{"model": "qwen35_4b_bf16", "lang": "az", "id": "az-1192", "output": "15", "reasoning": null, "finish": "stop", "prompt_tps": 6.367213383666695, "gen_tps": 2.0644287570797}
+{"model": "qwen35_4b_bf16", "lang": "az", "id": "az-695", "output": "Helsinki", "reasoning": null, "finish": "stop", "prompt_tps": 10.990075759936012, "gen_tps": 2.3992149768595716}
+{"model": "qwen35_4b_bf16", "lang": "az", "id": "az-1296", "output": "+58", "reasoning": null, "finish": "stop", "prompt_tps": 11.021436080875299, "gen_tps": 2.347652973067725}
+{"model": "qwen35_4b_bf16", "lang": "en", "id": "az-1066", "output": "Auguste Rodin", "reasoning": null, "finish": "stop", "prompt_tps": 10.901221975683605, "gen_tps": 2.3675601641429465}
+{"model": "qwen35_4b_bf16", "lang": "en", "id": "az-580", "output": "Shahnameh", "reasoning": null, "finish": "stop", "prompt_tps": 10.853262342661171, "gen_tps": 2.2704838798482636}
+{"model": "qwen35_4b_bf16", "lang": "en", "id": "az-054", "output": "Minsk", "reasoning": null, "finish": "stop", "prompt_tps": 10.96562753755868, "gen_tps": 2.404548443836361}
+{"model": "qwen35_4b_bf16", "lang": "en", "id": "az-1477", "output": "Bangui", "reasoning": null, "finish": "stop", "prompt_tps": 10.829028794387565, "gen_tps": 2.399687080804663}
+{"model": "qwen35_4b_bf16", "lang": "en", "id": "az-1541", "output": "Eastern Caribbean dollar", "reasoning": null, "finish": "stop", "prompt_tps": 10.854750160071859, "gen_tps": 2.3869082854360406}
+{"model": "qwen35_4b_bf16", "lang": "en", "id": "az-1535", "output": "Tehran", "reasoning": null, "finish": "stop", "prompt_tps": 10.849690749039, "gen_tps": 2.3859932651363436}
+{"model": "qwen35_4b_bf16", "lang": "en", "id": "az-823", "output": "1993", "reasoning": null, "finish": "stop", "prompt_tps": 10.872040895388258, "gen_tps": 2.3837902264600714}
+{"model": "qwen35_4b_bf16", "lang": "en", "id": "az-810", "output": "Answer: 1813", "reasoning": null, "finish": "stop", "prompt_tps": 10.74548849967582, "gen_tps": 2.36299283169246}
+{"model": "qwen35_4b_bf16", "lang": "en", "id": "az-967", "output": "1989", "reasoning": null, "finish": "stop", "prompt_tps": 10.738903692169327, "gen_tps": 2.353799621038261}
+{"model": "qwen35_4b_bf16", "lang": "en", "id": "az-1048", "output": "Answer: Syriac", "reasoning": null, "finish": "stop", "prompt_tps": 10.977479497524172, "gen_tps": 2.2873925783260405}
+{"model": "qwen35_4b_bf16", "lang": "en", "id": "az-1559", "output": "Turkmen", "reasoning": null, "finish": "stop", "prompt_tps": 10.90633638314158, "gen_tps": 2.210882849739558}
+{"model": "qwen35_4b_bf16", "lang": "en", "id": "az-987", "output": "Shqip", "reasoning": null, "finish": "stop", "prompt_tps": 10.923349297500964, "gen_tps": 2.3500188589013424}
+{"model": "qwen35_4b_bf16", "lang": "en", "id": "az-1178", "output": "18", "reasoning": null, "finish": "stop", "prompt_tps": 10.900293907798138, "gen_tps": 2.400565573249058}
+{"model": "qwen35_4b_bf16", "lang": "en", "id": "az-935", "output": "Baku", "reasoning": null, "finish": "stop", "prompt_tps": 10.857317952937146, "gen_tps": 2.3813039067671897}
+{"model": "qwen35_4b_bf16", "lang": "en", "id": "az-1138", "output": "465", "reasoning": null, "finish": "stop", "prompt_tps": 10.852626556698743, "gen_tps": 2.3449719502271886}
+{"model": "qwen35_4b_bf16", "lang": "en", "id": "az-1240", "output": "90", "reasoning": null, "finish": "stop", "prompt_tps": 10.835955565998308, "gen_tps": 2.3721359423665853}
+{"model": "qwen35_4b_bf16", "lang": "en", "id": "az-1203", "output": "78", "reasoning": null, "finish": "stop", "prompt_tps": 10.983644630536931, "gen_tps": 2.38039128872004}
+{"model": "qwen35_4b_bf16", "lang": "en", "id": "az-1192", "output": "15", "reasoning": null, "finish": "stop", "prompt_tps": 10.883786918597403, "gen_tps": 2.36359403381594}
+{"model": "qwen35_4b_bf16", "lang": "en", "id": "az-695", "output": "Helsinki", "reasoning": null, "finish": "stop", "prompt_tps": 10.873493857998259, "gen_tps": 2.3730000059325}
+{"model": "qwen35_4b_bf16", "lang": "en", "id": "az-1296", "output": "58", "reasoning": null, "finish": "stop", "prompt_tps": 10.84595293256015, "gen_tps": 2.377601095598585}
+{"model": "qwen35_4b_q4km", "lang": "az", "id": "az-1066", "output": "Mehdi Əliyev", "reasoning": null, "finish": "stop", "prompt_tps": 13.74918021805166, "gen_tps": 5.676432021888322}
+{"model": "qwen35_4b_q4km", "lang": "az", "id": "az-580", "output": "Gülşən", "reasoning": null, "finish": "stop", "prompt_tps": 13.689245716556963, "gen_tps": 4.986772585716388}
+{"model": "qwen35_4b_q4km", "lang": "az", "id": "az-054", "output": "Polşa", "reasoning": null, "finish": "stop", "prompt_tps": 13.900980284492409, "gen_tps": 5.6094845164203635}
+{"model": "qwen35_4b_q4km", "lang": "az", "id": "az-1477", "output": "Qarinqal", "reasoning": null, "finish": "stop", "prompt_tps": 13.88639796721963, "gen_tps": 5.608477775004697}
+{"model": "qwen35_4b_q4km", "lang": "az", "id": "az-1541", "output": "Dolar", "reasoning": null, "finish": "stop", "prompt_tps": 13.784641673828057, "gen_tps": 5.634929802861981}
+{"model": "qwen35_4b_q4km", "lang": "az", "id": "az-1535", "output": "Təbriz", "reasoning": null, "finish": "stop", "prompt_tps": 13.89236025619001, "gen_tps": 5.619690270770726}
+{"model": "qwen35_4b_q4km", "lang": "az", "id": "az-823", "output": "1993-cü il", "reasoning": null, "finish": "stop", "prompt_tps": 14.162566237467656, "gen_tps": 5.5831923577263005}
+{"model": "qwen35_4b_q4km", "lang": "az", "id": "az-810", "output": "1826-cı il", "reasoning": null, "finish": "stop", "prompt_tps": 14.200959740034293, "gen_tps": 5.666740604139311}
+{"model": "qwen35_4b_q4km", "lang": "az", "id": "az-967", "output": "1990-cı il", "reasoning": null, "finish": "stop", "prompt_tps": 13.817307559448965, "gen_tps": 5.629788336043675}
+{"model": "qwen35_4b_q4km", "lang": "az", "id": "az-1048", "output": "Cyril", "reasoning": null, "finish": "stop", "prompt_tps": 13.78568421196413, "gen_tps": 5.482736689742897}
+{"model": "qwen35_4b_q4km", "lang": "az", "id": "az-1559", "output": "Türkmən dili", "reasoning": null, "finish": "stop", "prompt_tps": 13.45359818269272, "gen_tps": 5.110676817152249}
+{"model": "qwen35_4b_q4km", "lang": "az", "id": "az-987", "output": "Albanca", "reasoning": null, "finish": "stop", "prompt_tps": 13.32762926809823, "gen_tps": 4.552662928424551}
+{"model": "qwen35_4b_q4km", "lang": "az", "id": "az-1178", "output": "18", "reasoning": null, "finish": "stop", "prompt_tps": 13.255417604439435, "gen_tps": 5.0378341343489605}
+{"model": "qwen35_4b_q4km", "lang": "az", "id": "az-935", "output": "Şəki", "reasoning": null, "finish": "stop", "prompt_tps": 13.108471001725418, "gen_tps": 5.141458666099964}
+{"model": "qwen35_4b_q4km", "lang": "az", "id": "az-1138", "output": "465", "reasoning": null, "finish": "stop", "prompt_tps": 13.465964994230605, "gen_tps": 3.605682555707796}
+{"model": "qwen35_4b_q4km", "lang": "az", "id": "az-1240", "output": "90", "reasoning": null, "finish": "stop", "prompt_tps": 13.773180233151928, "gen_tps": 5.489242457094709}
+{"model": "qwen35_4b_q4km", "lang": "az", "id": "az-1203", "output": "78", "reasoning": null, "finish": "stop", "prompt_tps": 13.633303679874308, "gen_tps": 5.4926947160276836}
+{"model": "qwen35_4b_q4km", "lang": "az", "id": "az-1192", "output": "15", "reasoning": null, "finish": "stop", "prompt_tps": 13.795349727898417, "gen_tps": 5.430355688297583}
+{"model": "qwen35_4b_q4km", "lang": "az", "id": "az-695", "output": "Helsinki", "reasoning": null, "finish": "stop", "prompt_tps": 13.62860646998712, "gen_tps": 5.4535538992910375}
+{"model": "qwen35_4b_q4km", "lang": "az", "id": "az-1296", "output": "+58", "reasoning": null, "finish": "stop", "prompt_tps": 13.645526124738808, "gen_tps": 5.471257659760723}
+{"model": "qwen35_4b_q4km", "lang": "en", "id": "az-1066", "output": "Giuseppe Capogrossi", "reasoning": null, "finish": "stop", "prompt_tps": 13.592549108280805, "gen_tps": 4.993205080086848}
+{"model": "qwen35_4b_q4km", "lang": "en", "id": "az-580", "output": "Shahnameh", "reasoning": null, "finish": "stop", "prompt_tps": 13.422587146147047, "gen_tps": 5.573701048970538}
+{"model": "qwen35_4b_q4km", "lang": "en", "id": "az-054", "output": "Minsk", "reasoning": null, "finish": "stop", "prompt_tps": 13.190885301193571, "gen_tps": 5.549358771593942}
+{"model": "qwen35_4b_q4km", "lang": "en", "id": "az-1477", "output": "Bangui", "reasoning": null, "finish": "stop", "prompt_tps": 13.414328360057084, "gen_tps": 5.551962202241327}
+{"model": "qwen35_4b_q4km", "lang": "en", "id": "az-1541", "output": "Eastern Caribbean dollar", "reasoning": null, "finish": "stop", "prompt_tps": 13.01389250148076, "gen_tps": 5.449512087017808}
+{"model": "qwen35_4b_q4km", "lang": "en", "id": "az-1535", "output": "Tehran", "reasoning": null, "finish": "stop", "prompt_tps": 13.051616969846249, "gen_tps": 5.5835040955002535}
+{"model": "qwen35_4b_q4km", "lang": "en", "id": "az-823", "output": "1993", "reasoning": null, "finish": "stop", "prompt_tps": 13.427548263962484, "gen_tps": 5.613940537141831}
+{"model": "qwen35_4b_q4km", "lang": "en", "id": "az-810", "output": "Answer: 1813", "reasoning": null, "finish": "stop", "prompt_tps": 13.33810040506252, "gen_tps": 5.497219584865682}
+{"model": "qwen35_4b_q4km", "lang": "en", "id": "az-967", "output": "1986", "reasoning": null, "finish": "stop", "prompt_tps": 13.386578449114685, "gen_tps": 5.555864214678593}
+{"model": "qwen35_4b_q4km", "lang": "en", "id": "az-1048", "output": "Assyrian Neo-Aramaic uses the Syriac alphabet.", "reasoning": null, "finish": "stop", "prompt_tps": 13.587232295878254, "gen_tps": 5.325569160694104}
+{"model": "qwen35_4b_q4km", "lang": "en", "id": "az-1559", "output": "Turkmen", "reasoning": null, "finish": "stop", "prompt_tps": 13.431877963190026, "gen_tps": 5.5670814760930964}
+{"model": "qwen35_4b_q4km", "lang": "en", "id": "az-987", "output": "Shqip", "reasoning": null, "finish": "stop", "prompt_tps": 13.24886408196814, "gen_tps": 5.632914244513541}
+{"model": "qwen35_4b_q4km", "lang": "en", "id": "az-1178", "output": "18", "reasoning": null, "finish": "stop", "prompt_tps": 13.474650004494393, "gen_tps": 5.521887381106862}
+{"model": "qwen35_4b_q4km", "lang": "en", "id": "az-935", "output": "Tbilisi", "reasoning": null, "finish": "stop", "prompt_tps": 13.278890973255821, "gen_tps": 5.435186309128033}
+{"model": "qwen35_4b_q4km", "lang": "en", "id": "az-1138", "output": "465", "reasoning": null, "finish": "stop", "prompt_tps": 13.373561888056352, "gen_tps": 5.632586389793753}
+{"model": "qwen35_4b_q4km", "lang": "en", "id": "az-1240", "output": "90", "reasoning": null, "finish": "stop", "prompt_tps": 13.396038096297506, "gen_tps": 5.555447532964637}
+{"model": "qwen35_4b_q4km", "lang": "en", "id": "az-1203", "output": "78", "reasoning": null, "finish": "stop", "prompt_tps": 13.3263498584163, "gen_tps": 5.544174597146414}
+{"model": "qwen35_4b_q4km", "lang": "en", "id": "az-1192", "output": "15", "reasoning": null, "finish": "stop", "prompt_tps": 13.269565512432827, "gen_tps": 5.5211861716371144}
+{"model": "qwen35_4b_q4km", "lang": "en", "id": "az-695", "output": "Helsinki", "reasoning": null, "finish": "stop", "prompt_tps": 13.31376387560471, "gen_tps": 5.5683937968093105}
+{"model": "qwen35_4b_q4km", "lang": "en", "id": "az-1296", "output": "58", "reasoning": null, "finish": "stop", "prompt_tps": 13.290570340343525, "gen_tps": 5.602099666955175}
+{"model": "ternary_bonsai2_4b", "lang": "az", "id": "az-1066", "output": "Müəmin Xəlid", "reasoning": null, "finish": "stop", "prompt_tps": 14.142044180384007, "gen_tps": 5.378624424487186}
+{"model": "ternary_bonsai2_4b", "lang": "az", "id": "az-580", "output": "Ferdowsi", "reasoning": null, "finish": "stop", "prompt_tps": 14.882145159399524, "gen_tps": 5.4883311219932525}
+{"model": "ternary_bonsai2_4b", "lang": "az", "id": "az-054", "output": "Moskva", "reasoning": null, "finish": "stop", "prompt_tps": 14.910818395178438, "gen_tps": 5.496680005276813}
+{"model": "ternary_bonsai2_4b", "lang": "az", "id": "az-1477", "output": "Lusaka", "reasoning": null, "finish": "stop", "prompt_tps": 14.892709387707708, "gen_tps": 4.632210228228998}
+{"model": "ternary_bonsai2_4b", "lang": "az", "id": "az-1541", "output": "Dolar", "reasoning": null, "finish": "stop", "prompt_tps": 12.754325267467394, "gen_tps": 1.0913986328049328}
+{"model": "ternary_bonsai2_4b", "lang": "az", "id": "az-1535", "output": "Pars", "reasoning": null, "finish": "stop", "prompt_tps": 9.183709280499016, "gen_tps": 1.146370276452924}
+{"model": "ternary_bonsai2_4b", "lang": "az", "id": "az-823", "output": "1990", "reasoning": null, "finish": "stop", "prompt_tps": 7.595588848680285, "gen_tps": 5.465839867289408}
+{"model": "ternary_bonsai2_4b", "lang": "az", "id": "az-810", "output": "1937", "reasoning": null, "finish": "stop", "prompt_tps": 14.804803137597244, "gen_tps": 5.447787721503643}
+{"model": "ternary_bonsai2_4b", "lang": "az", "id": "az-967", "output": "Rəşad Sadıqovun doğum ili 1924-dür.", "reasoning": null, "finish": "stop", "prompt_tps": 14.87964326446843, "gen_tps": 5.305629458552556}
+{"model": "ternary_bonsai2_4b", "lang": "az", "id": "az-1048", "output": "Arabi", "reasoning": null, "finish": "stop", "prompt_tps": 15.063431557502163, "gen_tps": 5.474892144624751}
+{"model": "ternary_bonsai2_4b", "lang": "az", "id": "az-1559", "output": "Türkmen", "reasoning": null, "finish": "stop", "prompt_tps": 14.86966736554103, "gen_tps": 5.495441531249828}
+{"model": "ternary_bonsai2_4b", "lang": "az", "id": "az-987", "output": "Türkçe", "reasoning": null, "finish": "stop", "prompt_tps": 14.843273088811582, "gen_tps": 5.44562453144939}
+{"model": "ternary_bonsai2_4b", "lang": "az", "id": "az-1178", "output": "18", "reasoning": null, "finish": "stop", "prompt_tps": 14.582335288718825, "gen_tps": 5.310871885837498}
+{"model": "ternary_bonsai2_4b", "lang": "az", "id": "az-935", "output": "1940", "reasoning": null, "finish": "stop", "prompt_tps": 14.80662991961545, "gen_tps": 5.432251002589826}
+{"model": "ternary_bonsai2_4b", "lang": "az", "id": "az-1138", "output": "Həmi", "reasoning": null, "finish": "stop", "prompt_tps": 14.44391062486962, "gen_tps": 5.105088241450254}
+{"model": "ternary_bonsai2_4b", "lang": "az", "id": "az-1240", "output": "92", "reasoning": null, "finish": "stop", "prompt_tps": 14.70774648282316, "gen_tps": 5.421596931376137}
+{"model": "ternary_bonsai2_4b", "lang": "az", "id": "az-1203", "output": "78", "reasoning": null, "finish": "stop", "prompt_tps": 14.958367225489706, "gen_tps": 5.4936754061886255}
+{"model": "ternary_bonsai2_4b", "lang": "az", "id": "az-1192", "output": "15", "reasoning": null, "finish": "stop", "prompt_tps": 14.68745713565211, "gen_tps": 5.456906806945551}
+{"model": "ternary_bonsai2_4b", "lang": "az", "id": "az-695", "output": "Helsinki", "reasoning": null, "finish": "stop", "prompt_tps": 14.936749034387137, "gen_tps": 5.439083623191165}
+{"model": "ternary_bonsai2_4b", "lang": "az", "id": "az-1296", "output": "+52", "reasoning": null, "finish": "stop", "prompt_tps": 14.928773164479693, "gen_tps": 5.464679951910816}
+{"model": "ternary_bonsai2_4b", "lang": "en", "id": "az-1066", "output": "John F. Kennedy", "reasoning": null, "finish": "stop", "prompt_tps": 15.369857539502794, "gen_tps": 5.4854635216675804}
+{"model": "ternary_bonsai2_4b", "lang": "en", "id": "az-580", "output": "The Book of the Thousand and One Nights", "reasoning": null, "finish": "stop", "prompt_tps": 15.152573625272918, "gen_tps": 5.5110424067824395}
+{"model": "ternary_bonsai2_4b", "lang": "en", "id": "az-054", "output": "Kiev", "reasoning": null, "finish": "stop", "prompt_tps": 15.3765207231144, "gen_tps": 5.450155601942436}
+{"model": "ternary_bonsai2_4b", "lang": "en", "id": "az-1477", "output": "Bangui", "reasoning": null, "finish": "stop", "prompt_tps": 15.153313650862602, "gen_tps": 5.427791377410618}
+{"model": "ternary_bonsai2_4b", "lang": "en", "id": "az-1541", "output": "Dominican peso", "reasoning": null, "finish": "stop", "prompt_tps": 15.505448022779953, "gen_tps": 4.42052123839429}
+{"model": "ternary_bonsai2_4b", "lang": "en", "id": "az-1535", "output": "Tehran", "reasoning": null, "finish": "stop", "prompt_tps": 15.504057789586481, "gen_tps": 5.418487880648774}
+{"model": "ternary_bonsai2_4b", "lang": "en", "id": "az-823", "output": "1993", "reasoning": null, "finish": "stop", "prompt_tps": 15.217993910105575, "gen_tps": 5.446756592618011}
+{"model": "ternary_bonsai2_4b", "lang": "en", "id": "az-810", "output": "1975", "reasoning": null, "finish": "stop", "prompt_tps": 15.509918794496599, "gen_tps": 5.493411339774358}
+{"model": "ternary_bonsai2_4b", "lang": "en", "id": "az-967", "output": "1979", "reasoning": null, "finish": "stop", "prompt_tps": 15.28436756917036, "gen_tps": 5.502411431809991}
+{"model": "ternary_bonsai2_4b", "lang": "en", "id": "az-1048", "output": "Aramaic script", "reasoning": null, "finish": "stop", "prompt_tps": 15.419493018491398, "gen_tps": 5.4695095354061865}
+{"model": "ternary_bonsai2_4b", "lang": "en", "id": "az-1559", "output": "Turkmen", "reasoning": null, "finish": "stop", "prompt_tps": 15.145089961834373, "gen_tps": 5.509571043163817}
+{"model": "ternary_bonsai2_4b", "lang": "en", "id": "az-987", "output": "Shqip", "reasoning": null, "finish": "stop", "prompt_tps": 15.021977934080049, "gen_tps": 5.431402741228964}
+{"model": "ternary_bonsai2_4b", "lang": "en", "id": "az-1178", "output": "18", "reasoning": null, "finish": "stop", "prompt_tps": 15.5374512561636, "gen_tps": 5.440400413470432}
+{"model": "ternary_bonsai2_4b", "lang": "en", "id": "az-935", "output": "Tehran", "reasoning": null, "finish": "stop", "prompt_tps": 15.221904357956047, "gen_tps": 5.424699742869233}
+{"model": "ternary_bonsai2_4b", "lang": "en", "id": "az-1138", "output": "465", "reasoning": null, "finish": "stop", "prompt_tps": 15.618718166015405, "gen_tps": 5.392880319402325}
+{"model": "ternary_bonsai2_4b", "lang": "en", "id": "az-1240", "output": "92", "reasoning": null, "finish": "stop", "prompt_tps": 15.494057440589605, "gen_tps": 5.470025627070062}
+{"model": "ternary_bonsai2_4b", "lang": "en", "id": "az-1203", "output": "78", "reasoning": null, "finish": "stop", "prompt_tps": 15.595818760990179, "gen_tps": 5.503183591707804}
+{"model": "ternary_bonsai2_4b", "lang": "en", "id": "az-1192", "output": "15", "reasoning": null, "finish": "stop", "prompt_tps": 15.419089887243514, "gen_tps": 5.50794245301725}
+{"model": "ternary_bonsai2_4b", "lang": "en", "id": "az-695", "output": "Helsinki", "reasoning": null, "finish": "stop", "prompt_tps": 15.7534695441324, "gen_tps": 5.4590367529649395}
+{"model": "ternary_bonsai2_4b", "lang": "en", "id": "az-1296", "output": "+51", "reasoning": null, "finish": "stop", "prompt_tps": 15.485162361927364, "gen_tps": 5.532717726274322}
+{"model": "bonsai_4b_1bit", "lang": "az", "id": "az-1066", "output": "Cavab: **İsmail İbn Hazm**", "reasoning": null, "finish": "stop", "prompt_tps": 15.986654070984573, "gen_tps": 10.04641443468826}
+{"model": "bonsai_4b_1bit", "lang": "az", "id": "az-580", "output": "Firdovsi hansı əsərin müəllifidir?  \nCavab: **Firdovsi**", "reasoning": null, "finish": "stop", "prompt_tps": 15.499209540313442, "gen_tps": 10.213515298261061}
+{"model": "bonsai_4b_1bit", "lang": "az", "id": "az-054", "output": "Biraz daha doğru ve doğru bir cevap:\n\nMariya Stadnikin doğulduğu yer — **Baku**  \n\nCavab:", "reasoning": null, "finish": "length", "prompt_tps": 14.599029543028745, "gen_tps": 10.26750153598511}
+{"model": "bonsai_4b_1bit", "lang": "az", "id": "az-1477", "output": "Hansı şəhər Mərkəzi Afrika Respublikasının paytaxtıdır?  \nCavab: **Q", "reasoning": null, "finish": "length", "prompt_tps": 15.653669749029367, "gen_tps": 10.212711003668998}
+{"model": "bonsai_4b_1bit", "lang": "az", "id": "az-1541", "output": "Bir vahidi işlənir — **pul** vahidi işlənir.", "reasoning": null, "finish": "stop", "prompt_tps": 15.031369932213888, "gen_tps": 10.234737980046525}
+{"model": "bonsai_4b_1bit", "lang": "az", "id": "az-1535", "output": "Pəhləvilər: Qaynak, Qaynak, Qaynak, Qaynak, Qaynak, Qaynak,", "reasoning": null, "finish": "length", "prompt_tps": 15.678811437963267, "gen_tps": 10.209761190392285}
+{"model": "bonsai_4b_1bit", "lang": "az", "id": "az-823", "output": "Sual: Heydər Əliyev hakimiyyətə nə vaxt gəlib?  \nCavab:", "reasoning": null, "finish": "length", "prompt_tps": 15.126112944641289, "gen_tps": 10.173377321704178}
+{"model": "bonsai_4b_1bit", "lang": "az", "id": "az-810", "output": "Sual: Gülüstan müqaviləsi nə vaxt imzalanmışdır?  \nCavab: 202", "reasoning": null, "finish": "length", "prompt_tps": 15.763964723113125, "gen_tps": 10.19695584685225}
+{"model": "bonsai_4b_1bit", "lang": "az", "id": "az-967", "output": "Bir tür dərjəli bir qavim, 1970’lerde bir dərjəli bir q", "reasoning": null, "finish": "length", "prompt_tps": 14.96107626657978, "gen_tps": 10.171241045616704}
+{"model": "bonsai_4b_1bit", "lang": "az", "id": "az-1048", "output": "Biraz hatalı, ama doğru cevap:\n\n**Sual: Asoru dilinin yazı sistemi hansıdır?**  \n**Cav", "reasoning": null, "finish": "length", "prompt_tps": 15.430690704551917, "gen_tps": 10.29024464890681}
+{"model": "bonsai_4b_1bit", "lang": "az", "id": "az-1559", "output": "Sual: Türkmənistarda hansı dil rəsmi dildir?  \nCavab: Qahirə", "reasoning": null, "finish": "stop", "prompt_tps": 15.67627730577768, "gen_tps": 9.759236032545244}
+{"model": "bonsai_4b_1bit", "lang": "az", "id": "az-987", "output": "Albanian language is known as **Albanian**.", "reasoning": null, "finish": "stop", "prompt_tps": 15.656173725078634, "gen_tps": 10.2036411300925}
+{"model": "bonsai_4b_1bit", "lang": "az", "id": "az-1178", "output": "324 ədədinin kvadrat kökü 18 ədədir.", "reasoning": null, "finish": "stop", "prompt_tps": 15.731357983258974, "gen_tps": 9.99315251810064}
+{"model": "bonsai_4b_1bit", "lang": "az", "id": "az-935", "output": "Sual: Akademik Azad Mirzəcanzadə harada anadan olmuşdur?  \nCavab: Qahirə", "reasoning": null, "finish": "stop", "prompt_tps": 15.457690128380948, "gen_tps": 10.233780481315163}
+{"model": "bonsai_4b_1bit", "lang": "az", "id": "az-1138", "output": "Cavab: **Kimi**", "reasoning": null, "finish": "stop", "prompt_tps": 15.649030815489192, "gen_tps": 10.166527724121105}
+{"model": "bonsai_4b_1bit", "lang": "az", "id": "az-1240", "output": "Sual: Dövri cədvəldə Torium hansı nömrə ilə durur?  \nCavab: ", "reasoning": null, "finish": "length", "prompt_tps": 15.079974129466606, "gen_tps": 10.202338705138919}
+{"model": "bonsai_4b_1bit", "lang": "az", "id": "az-1203", "output": "Platin elementinin atom nömrəsi **78**.", "reasoning": null, "finish": "stop", "prompt_tps": 15.707596361896286, "gen_tps": 10.171084420678763}
+{"model": "bonsai_4b_1bit", "lang": "az", "id": "az-1192", "output": "Sual: Dövri cədvəldə fosfor hansı nömrə ilə durur?  \nCavab: ", "reasoning": null, "finish": "length", "prompt_tps": 15.559775904649694, "gen_tps": 9.63184299723069}
+{"model": "bonsai_4b_1bit", "lang": "az", "id": "az-695", "output": "Finlandiyanın paytaxtı haradadır?  \nCavab: **Helsinki**", "reasoning": null, "finish": "stop", "prompt_tps": 15.530004901269546, "gen_tps": 10.242738945640388}
+{"model": "bonsai_4b_1bit", "lang": "az", "id": "az-1296", "output": "(Not: Venesuelanın telefon kodu 555 olur, ancak bu bilgi doğrudan \"cavab\" olarak", "reasoning": null, "finish": "length", "prompt_tps": 15.508665622002951, "gen_tps": 9.76699725326832}
+{"model": "bonsai_4b_1bit", "lang": "en", "id": "az-1066", "output": "Answer: The monument was created by architect and engineer **M. S. Youssef**.", "reasoning": null, "finish": "stop", "prompt_tps": 16.140394463068326, "gen_tps": 10.323092137726565}
+{"model": "bonsai_4b_1bit", "lang": "en", "id": "az-580", "output": "Firdowsi's work is \"The Book of the New World\"", "reasoning": null, "finish": "stop", "prompt_tps": 15.641851651114756, "gen_tps": 9.49055942418878}
+{"model": "bonsai_4b_1bit", "lang": "en", "id": "az-054", "output": "Answer: Mariya Stadnik's birthplace is not publicly known.", "reasoning": null, "finish": "stop", "prompt_tps": 15.582524340611318, "gen_tps": 10.382304123989627}
+{"model": "bonsai_4b_1bit", "lang": "en", "id": "az-1477", "output": "Bujumbura", "reasoning": null, "finish": "stop", "prompt_tps": 15.537681467171467, "gen_tps": 10.417616188975558}
+{"model": "bonsai_4b_1bit", "lang": "en", "id": "az-1541", "output": "Domingos", "reasoning": null, "finish": "stop", "prompt_tps": 15.699709904249213, "gen_tps": 10.315623699801595}
+{"model": "bonsai_4b_1bit", "lang": "en", "id": "az-1535", "output": "Tehran", "reasoning": null, "finish": "stop", "prompt_tps": 15.567975340327061, "gen_tps": 10.485257727634945}
+{"model": "bonsai_4b_1bit", "lang": "en", "id": "az-823", "output": "1991", "reasoning": null, "finish": "stop", "prompt_tps": 14.758800941343157, "gen_tps": 10.488034463681247}
+{"model": "bonsai_4b_1bit", "lang": "en", "id": "az-810", "output": "1919", "reasoning": null, "finish": "stop", "prompt_tps": 15.74634788323503, "gen_tps": 10.339604303343311}
+{"model": "bonsai_4b_1bit", "lang": "en", "id": "az-967", "output": "1970", "reasoning": null, "finish": "stop", "prompt_tps": 15.633411455076374, "gen_tps": 10.399577777142248}
+{"model": "bonsai_4b_1bit", "lang": "en", "id": "az-1048", "output": "The writing system of Assyrian Neo-Aramaic is cuneiform.", "reasoning": null, "finish": "stop", "prompt_tps": 15.495816833810181, "gen_tps": 10.355525915739157}
+{"model": "bonsai_4b_1bit", "lang": "en", "id": "az-1559", "output": "Turkmenistan's official language is Turkmen.", "reasoning": null, "finish": "stop", "prompt_tps": 15.652207939582476, "gen_tps": 10.397034387718644}
+{"model": "bonsai_4b_1bit", "lang": "en", "id": "az-987", "output": "Albanian", "reasoning": null, "finish": "stop", "prompt_tps": 14.714310623511555, "gen_tps": 10.433403584917471}
+{"model": "bonsai_4b_1bit", "lang": "en", "id": "az-1178", "output": "18", "reasoning": null, "finish": "stop", "prompt_tps": 15.706633159182593, "gen_tps": 10.38211369452707}
+{"model": "bonsai_4b_1bit", "lang": "en", "id": "az-935", "output": "Answer: Iran", "reasoning": null, "finish": "stop", "prompt_tps": 15.748248499487199, "gen_tps": 10.405285885229697}
+{"model": "bonsai_4b_1bit", "lang": "en", "id": "az-1138", "output": "465", "reasoning": null, "finish": "stop", "prompt_tps": 15.74590311283383, "gen_tps": 10.368818887840487}
+{"model": "bonsai_4b_1bit", "lang": "en", "id": "az-1240", "output": "Answer: 92", "reasoning": null, "finish": "stop", "prompt_tps": 15.575033787203978, "gen_tps": 10.301822804527031}
+{"model": "bonsai_4b_1bit", "lang": "en", "id": "az-1203", "output": "78", "reasoning": null, "finish": "stop", "prompt_tps": 15.70064110951197, "gen_tps": 10.361298477925253}
+{"model": "bonsai_4b_1bit", "lang": "en", "id": "az-1192", "output": "15", "reasoning": null, "finish": "stop", "prompt_tps": 14.78563990489313, "gen_tps": 10.414768141224256}
+{"model": "bonsai_4b_1bit", "lang": "en", "id": "az-695", "output": " Helsinki", "reasoning": null, "finish": "stop", "prompt_tps": 15.64064064064064, "gen_tps": 10.488777008600797}
+{"model": "bonsai_4b_1bit", "lang": "en", "id": "az-1296", "output": "+58", "reasoning": null, "finish": "stop", "prompt_tps": 15.729530719281946, "gen_tps": 10.300146262076922}

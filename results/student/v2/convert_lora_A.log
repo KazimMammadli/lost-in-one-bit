@@ -1,0 +1,51 @@
+INFO:lora-to-gguf:Loading base model: base
+INFO:lora-to-gguf:Using model architecture: Qwen3_5ForConditionalGeneration
+INFO:hf-to-gguf:gguf: loading model weight map from 'model.safetensors.index.json'
+INFO:hf-to-gguf:gguf: indexing model part 'model.safetensors-00001-of-00002.safetensors'
+INFO:hf-to-gguf:gguf: indexing model part 'model.safetensors-00002-of-00002.safetensors'
+INFO:gguf.gguf_writer:gguf: This GGUF file is for Little Endian only
+INFO:lora-to-gguf:Exporting model...
+INFO:hf-to-gguf:blk.0.attn_qkv.weight.lora_a,         torch.float32 --> F32, shape = {2560, 4}
+INFO:hf-to-gguf:blk.0.attn_qkv.weight.lora_b,         torch.float32 --> F32, shape = {4, 8192}
+INFO:hf-to-gguf:blk.0.attn_gate.weight.lora_a,        torch.float32 --> F32, shape = {2560, 4}
+INFO:hf-to-gguf:blk.0.attn_gate.weight.lora_b,        torch.float32 --> F32, shape = {4, 4096}
+INFO:hf-to-gguf:blk.0.ssm_out.weight.lora_a,          torch.float32 --> F32, shape = {4096, 4}
+INFO:hf-to-gguf:blk.0.ssm_out.weight.lora_b,          torch.float32 --> F32, shape = {4, 2560}
+INFO:hf-to-gguf:blk.0.ffn_down.weight.lora_a,         torch.float32 --> F32, shape = {9216, 4}
+INFO:hf-to-gguf:blk.0.ffn_down.weight.lora_b,         torch.float32 --> F32, shape = {4, 2560}
+INFO:hf-to-gguf:blk.0.ffn_gate.weight.lora_a,         torch.float32 --> F32, shape = {2560, 4}
+INFO:hf-to-gguf:blk.0.ffn_gate.weight.lora_b,         torch.float32 --> F32, shape = {4, 9216}
+INFO:hf-to-gguf:blk.0.ffn_up.weight.lora_a,           torch.float32 --> F32, shape = {2560, 4}
+INFO:hf-to-gguf:blk.0.ffn_up.weight.lora_b,           torch.float32 --> F32, shape = {4, 9216}
+INFO:hf-to-gguf:blk.1.attn_qkv.weight.lora_a,         torch.float32 --> F32, shape = {2560, 4}
+INFO:hf-to-gguf:blk.1.attn_qkv.weight.lora_b,         torch.float32 --> F32, shape = {4, 8192}
+INFO:hf-to-gguf:blk.1.attn_gate.weight.lora_a,        torch.float32 --> F32, shape = {2560, 4}
+INFO:hf-to-gguf:blk.1.attn_gate.weight.lora_b,        torch.float32 --> F32, shape = {4, 4096}
+INFO:hf-to-gguf:blk.1.ssm_out.weight.lora_a,          torch.float32 --> F32, shape = {4096, 4}
+INFO:hf-to-gguf:blk.1.ssm_out.weight.lora_b,          torch.float32 --> F32, shape = {4, 2560}
+INFO:hf-to-gguf:blk.1.ffn_down.weight.lora_a,         torch.float32 --> F32, shape = {9216, 4}
+INFO:hf-to-gguf:blk.1.ffn_down.weight.lora_b,         torch.float32 --> F32, shape = {4, 2560}
+INFO:hf-to-gguf:blk.1.ffn_gate.weight.lora_a,         torch.float32 --> F32, shape = {2560, 4}
+INFO:hf-to-gguf:blk.1.ffn_gate.weight.lora_b,         torch.float32 --> F32, shape = {4, 9216}
+INFO:hf-to-gguf:blk.1.ffn_up.weight.lora_a,           torch.float32 --> F32, shape = {2560, 4}
+INFO:hf-to-gguf:blk.1.ffn_up.weight.lora_b,           torch.float32 --> F32, shape = {4, 9216}
+INFO:hf-to-gguf:blk.2.attn_qkv.weight.lora_a,         torch.float32 --> F32, shape = {2560, 4}
+INFO:hf-to-gguf:blk.2.attn_qkv.weight.lora_b,         torch.float32 --> F32, shape = {4, 8192}
+INFO:hf-to-gguf:blk.2.attn_gate.weight.lora_a,        torch.float32 --> F32, shape = {2560, 4}
+INFO:hf-to-gguf:blk.2.attn_gate.weight.lora_b,        torch.float32 --> F32, shape = {4, 4096}
+INFO:hf-to-gguf:blk.2.ssm_out.weight.lora_a,          torch.float32 --> F32, shape = {4096, 4}
+INFO:hf-to-gguf:blk.2.ssm_out.weight.lora_b,          torch.float32 --> F32, shape = {4, 2560}
+INFO:hf-to-gguf:blk.2.ffn_down.weight.lora_a,         torch.float32 --> F32, shape = {9216, 4}
+INFO:hf-to-gguf:blk.2.ffn_down.weight.lora_b,         torch.float32 --> F32, shape = {4, 2560}
+INFO:hf-to-gguf:blk.2.ffn_gate.weight.lora_a,         torch.float32 --> F32, shape = {2560, 4}
+INFO:hf-to-gguf:blk.2.ffn_gate.weight.lora_b,         torch.float32 --> F32, shape = {4, 9216}
+INFO:hf-to-gguf:blk.2.ffn_up.weight.lora_a,           torch.float32 --> F32, shape = {2560, 4}
+INFO:hf-to-gguf:blk.2.ffn_up.weight.lora_b,           torch.float32 --> F32, shape = {4, 9216}
+INFO:hf-to-gguf:Set meta model
+INFO:hf-to-gguf:Set model parameters
+INFO:hf-to-gguf:Set model quantization version
+INFO:hf-to-gguf:Set model tokenizer
+INFO:gguf.gguf_writer:Writing the following files:
+INFO:gguf.gguf_writer:/tmp/w/lora_A.gguf: n_tensors = 36, total_size = 2.9M
+Writing:   0%|          | 0.00/2.85M [00:00<?, ?byte/s]Writing: 100%|██████████| 2.85M/2.85M [00:00<00:00, 178Mbyte/s]
+INFO:lora-to-gguf:Model successfully exported to /tmp/w/lora_A.gguf

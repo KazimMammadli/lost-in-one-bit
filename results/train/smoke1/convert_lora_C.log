@@ -1,0 +1,36 @@
+INFO:lora-to-gguf:Loading base model: base
+INFO:lora-to-gguf:Using model architecture: Qwen3_5ForConditionalGeneration
+INFO:hf-to-gguf:gguf: loading model weight map from 'model.safetensors.index.json'
+INFO:hf-to-gguf:gguf: indexing model part 'model.safetensors-00001-of-00002.safetensors'
+Traceback (most recent call last):
+  File "/tmp/w/llama.cpp/convert_lora_to_gguf.py", line 533, in <module>
+    model_instance = LoraModel(
+        dir_base_model,
+    ...<9 lines>...
+        remote_hf_model_id=base_model_id,
+    )
+  File "/tmp/w/llama.cpp/convert_lora_to_gguf.py", line 417, in __init__
+    super().__init__(*args, **kwargs)
+    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "/tmp/w/llama.cpp/conversion/qwen.py", line 686, in __init__
+    super().__init__(dir_model, *args, hparams=hparams, **kwargs)
+    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/tmp/w/llama.cpp/conversion/qwen.py", line 307, in __init__
+    super().__init__(*args, **kwargs)
+    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "/tmp/w/llama.cpp/conversion/base.py", line 1515, in __init__
+    super().__init__(*args, **kwargs)
+    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "/tmp/w/llama.cpp/conversion/base.py", line 168, in __init__
+    self.model_tensors = self.index_tensors(remote_hf_model_id=remote_hf_model_id)
+                         ~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/tmp/w/llama.cpp/conversion/qwen.py", line 323, in index_tensors
+    return super().index_tensors(remote_hf_model_id=remote_hf_model_id)  # ty: ignore[unresolved-attribute]
+           ~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/tmp/w/llama.cpp/conversion/base.py", line 269, in index_tensors
+    ctx = cast(ContextManager[Any], gguf.utility.SafetensorsLocal(self.dir_model / part_name))
+                                    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/tmp/w/llama.cpp/gguf-py/gguf/utility.py", line 301, in __init__
+    with open(filename, "rb") as f:
+         ~~~~^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: '/tmp/w/base/model.safetensors-00001-of-00002.safetensors'
